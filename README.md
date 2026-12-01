@@ -4,7 +4,7 @@ This project contains the language localization files used to translate the hint
 
 Each language directory is named using the ISO 639-1 language code for the language it contains (e.g. en, de, fr, ru). If there are regional variations the two letter country code can be added after (e.g. fr-CA, pt-BR, zh-TW).
 
-*English and Simplified Chinese translations will be updated each day* for the duration of the Finder's Feast (all of December). We will endeavour to approve pull requests as promptly as we can.
+**English and Simplified Chinese translations will be updated each day** for the duration of the Finder's Feast (all of December). We will endeavour to approve pull requests as promptly as we can.
 
 ## New Languages
 
