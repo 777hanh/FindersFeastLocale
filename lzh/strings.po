@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: advent2026\n"
+"Language: lzh\n"
+"X-Language-Name: 文言文\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. beachcrates-hint
+msgctxt "beachcrates-hint"
+msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
+msgstr "木屑與木板！\n巨匣巍然！\n吾等信君必能覓之，\n沙地處處皆有！"
