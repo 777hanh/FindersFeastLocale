@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: advent2026\n"
+"Language: ko\n"
+"X-Language-Name: 한국어\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. beachcrates-hint
+msgctxt "beachcrates-hint"
+msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
+msgstr "나무 조각과 판자!\n정말 커다란 나무 상자!\n모래사장 곳곳에서,\n분명 찾을 수 있을 거야!"
