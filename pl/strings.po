@@ -10,3 +10,8 @@ msgstr ""
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
 msgstr "Drzazgi i deski!\nPojemnik wspaniały!\nNa pewno je znajdziesz,\nprzeszukując piasek cały!"
+
+#. pickableberries-hint
+msgctxt "pickableberries-hint"
+msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
+msgstr "Małe kuleczki wśród zieleni,\nIch zbieranie trudności nie sprawi,\nSzesnaście sztuk się tam czerwieni,\nNiech ich szukanie Cię zabawi!"
