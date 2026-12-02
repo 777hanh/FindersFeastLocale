@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: advent2026\n"
 "Language: ru\n"
-"X-Language-Name: Russian\n"
+"X-Language-Name: Русский\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
