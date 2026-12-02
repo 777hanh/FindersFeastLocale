@@ -9,4 +9,4 @@ msgstr ""
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
-msgstr "Щепки и доски,\nИ ящик большой!\nНайди их, где пляж\nГраничит с водой!"
+msgstr "Подарок твой спрятан\nНевдалеке!\nОн в доски закатан,\nЛежит на песке."
