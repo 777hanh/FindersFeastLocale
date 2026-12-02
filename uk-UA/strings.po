@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: advent2026\n"
+"Language: en\n"
+"X-Language-Name: Українська\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. beachcrates-hint
+msgctxt "beachcrates-hint"
+msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
+msgstr "Тріски і дошки!\nЯщик — гора!\nМи певні: знайдеш їх,\nсеред усього піска!"
