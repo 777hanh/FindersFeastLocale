@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: advent2026\n"
+"Language: es\n"
+"X-Language-Name: Español\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. beachcrates-hint
+msgctxt "beachcrates-hint"
+msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
+msgstr "¡Astillas y tablones!\n¡Un contenedor tan grandioso!\n¡Estamos seguros de que puedes encontrarlos,\npor toda la arena!"
+
+#. pickableberries-hint
+msgctxt "pickableberries-hint"
+msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
+msgstr "Pequeñas esferas redondas\nTodas acogidas en verdor\n¡Tan fáciles de recoger,\nel número es dieciséis!"
