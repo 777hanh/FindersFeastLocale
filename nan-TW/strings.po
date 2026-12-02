@@ -14,4 +14,4 @@ msgstr "碎木佮木枋！\n大箱仔真氣派！\n阮相信你揣會著，\n沙
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
-msgstr "圓圓細粒的果仔\n攏藏佇樹叢內\n輕輕鬆鬆就挽著，\n攏總十六粒！"
+msgstr "圓圓細粒的果子\n攏藏佇樹叢內\n輕輕鬆鬆就挽著，\n攏總十六粒！"
