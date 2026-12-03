@@ -12,7 +12,7 @@ msgstr "Klei 官方翻譯："
 
 msgctxt "locale-group-community"
 msgid "Community translations:"
-msgstr "社群翻譯："
+msgstr "社區翻譯："
 
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
