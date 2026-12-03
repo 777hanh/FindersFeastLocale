@@ -15,3 +15,8 @@ msgstr "Farpas e tábuas!\nUm recipiente sem igual!\nVocê vai achar vários,\ne
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "Bolinhas redondinhas,\naninhadas no verdor.\nFáceis de colher, juntinhas:\ndezesseis, por favor!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Tão frios no chão,\num caso complicado.\nLevem-nos de volta ao lar,\nsob o olhar materno e preocupado!"
