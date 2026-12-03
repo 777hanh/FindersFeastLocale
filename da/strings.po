@@ -15,3 +15,8 @@ msgstr "Splinter og planker\nEn kasse på land\nDu kan helt sikkert se dem\nOmgi
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "Små runde kugler\nPå grønt vi har valgt\nSå nemme at plukke,\n16 i alt!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Så kolde på jorden,\nMed skrøbelige skaller,\nVil hjem til de reder,\nhvor høje mor kalder!"
