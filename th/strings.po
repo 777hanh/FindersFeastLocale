@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: advent2026\n"
+"Language: th\n"
+"X-Language-Name: ไทย\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "locale-group-klei"
+msgid "Klei translations:"
+msgstr "Klei translations:"
+
+msgctxt "locale-group-community"
+msgid "Community translations:"
+msgstr "Community translations:"
+
+#. beachcrates-hint
+msgctxt "beachcrates-hint"
+msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
+msgstr "เสี้ยนและไม้กระดาน\nใช้เก็บของได้ดีเยี่ยม!\nเราเชื่อว่าคุณหาเจอ\nทั่วผืนทรายทั้งหลายนั้น!"
+
+#. pickableberries-hint
+msgctxt "pickableberries-hint"
+msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
+msgstr "ลูกทรงกลมจิ๋ว\nห่อหุ้มไปด้วยสีเขียวขจี\nเด็ดเก็บได้ง่ายนัก\nมีอยู่สิบหกที่!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "บนพื้นช่างหนาวเหน็บ\nเปราะบางเหลือเกินนะ\nขนพวกมันกลับบ้าน\nหาคุณแม่ ผู้สูงส่ง!"
