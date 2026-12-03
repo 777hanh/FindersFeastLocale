@@ -9,7 +9,7 @@ msgstr ""
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
-msgstr "text1\ntext2\ntext3\ntext4"
+msgstr "Pod palmami v písku\nskrývají se dárky\nz prken a hřebíků\njsou jejich obálky!"
 
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
