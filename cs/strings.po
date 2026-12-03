@@ -14,4 +14,4 @@ msgstr "Pod palmami v písku\nskrývají se dárky\nz prken a hřebíků\njsou j
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
-msgstr "text1\ntext2\ntext3\ntext4"
+msgstr "Malinkých kuliček\nukrytých v zelené\nšestnáct teď posbírej\na odměna tě nemine!"
