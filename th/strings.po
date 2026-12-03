@@ -8,11 +8,11 @@ msgstr ""
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
-msgstr "Klei translations:"
+msgstr "ภาษาที่แปลโดย Klei:"
 
 msgctxt "locale-group-community"
 msgid "Community translations:"
-msgstr "Community translations:"
+msgstr "ภาษาที่แปลโดยชุมชน:"
 
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
