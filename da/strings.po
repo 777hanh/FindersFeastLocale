@@ -19,4 +19,4 @@ msgstr "Små runde kugler\nPå grønt vi har valgt\nSå nemme at plukke,\n16 i a
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
-msgstr "Så kolde på jorden,\nEn skrøbelig fyr!\Skal hjem til sin mor,\nDet tårnhøje dyr!"
+msgstr "Så kolde på jorden,\nEn skrøbelig fyr!\nSkal hjem til sin mor,\nDet tårnhøje dyr!"
