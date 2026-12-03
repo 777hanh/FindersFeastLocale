@@ -23,3 +23,8 @@ msgstr "Splinters and planks!\nA container so grand!\nWe're sure you can find th
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
