@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: advent2026\n"
+"Language: vi\n"
+"X-Language-Name: Tiếng Việt\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. beachcrates-hint
+msgctxt "beachcrates-hint"
+msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
+msgstr "Ván gỗ, dăm gai!\nChiếc thùng thật oai!\nTìm khắp bãi cát,\nChắc chắn thấy ngay!"
+
+#. pickableberries-hint
+msgctxt "pickableberries-hint"
+msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
+msgstr "Quả nhỏ tròn vo\nLá xanh ẩn náu\nHái vào dễ ợt,\nĐủ đúng mười sáu!"
