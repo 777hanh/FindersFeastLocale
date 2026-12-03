@@ -6,6 +6,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgctxt "locale-group-klei"
+msgid "Klei translations:"
+msgstr "Tłumaczenia Klei:"
+
+msgctxt "locale-group-community"
+msgid "Community translations:"
+msgstr "Tłumaczenia społeczności:"
+
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
@@ -15,3 +23,8 @@ msgstr "Drzazgi i deski!\nPojemnik wspaniały!\nNa pewno je znajdziesz,\nprzeszu
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "Małe kuleczki wśród zieleni,\nIch zbieranie trudności nie sprawi,\nSzesnaście sztuk się tam czerwieni,\nNiech ich szukanie Cię zabawi!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Na zimnej ziemi kruchość ich zdradza,\nNiech znów do gniazda powrócą,\nGdzie matka z wysoka wzrokiem odprowadza,\nNim chłód i samotność je zasmucą!"
