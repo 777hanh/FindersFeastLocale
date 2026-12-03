@@ -6,6 +6,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgctxt "locale-group-klei"
+msgid "Klei translations:"
+msgstr "Офіційні переклади Klei:"
+
+msgctxt "locale-group-community"
+msgid "Community translations:"
+msgstr "Переклади спільноти:"
+
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
@@ -15,3 +23,8 @@ msgstr "Зі скалок і дощок\nЯщиків чимало!\nДесь с
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "Кругленькі намистинки\nМіж листків ховаються.\nЗнайди всі шістнадцять —\nТак легко зриваються!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Їм зимно на голій землі,\nКрихкі — обережно бери.\nНеси їх до гнізд, де в теплі\nЇх мати пильнує згори!"
