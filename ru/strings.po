@@ -19,4 +19,4 @@ msgstr "Пушистые, колючие\nЗелёные они\nСладост�
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
-msgstr "Так холодно им,\na так хрупки они.\nВерни их домой,\nВверх к маме скорей!"
+msgstr "Так холодно им,\nа так хрупки они.\nВерни их домой,\nВверх к маме скорей!"
