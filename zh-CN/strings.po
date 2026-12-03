@@ -23,3 +23,8 @@ msgstr "碎木片，木板条！\n这箱子派头真大！\n相信你找得到�
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "圆溜溜的小球球\n藏在叶间绿油油\n摘起来很轻松，\n数一数，共十六！"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "躺在地上冷冰冰，\n一碰就碎得小心。\n快送它们回到家，\n妈妈在高处瞪眼睛！"
