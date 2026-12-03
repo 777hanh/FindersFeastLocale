@@ -20,7 +20,7 @@ msgstr "Klei fordítás:"
 
 msgctxt "locale-group-community"
 msgid "Community translations:"
-msgstr "közösség fordítás:"
+msgstr "Közösségi fordítás:"
 
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
@@ -31,8 +31,8 @@ msgid ""
 "throughout all the sand!"
 msgstr ""
 "Szögek és Deszkák!\n"
-"A tároló ami olyan nagy!\n"
-"Biztosak lehetsz benne,\n"
+"tároló ami olyan nagy!\n"
+"Biztos lehetsz benne,\n"
 "homokban vannak rejtve..\n"
 
 #. pickableberries-hint
