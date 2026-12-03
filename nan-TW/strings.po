@@ -15,3 +15,8 @@ msgstr "碎木佮木枋！\n大箱仔真氣派！\n阮相信你揣會著，\n沙
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "圓圓細粒的果子\n攏藏佇樹叢內\n輕輕鬆鬆就挽著，\n攏總十六粒！"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "佇塗跤冷吱吱，\n一挵就破著細膩。\n趕緊送轉去厝裡，\n予阿母踮頂懸看顧你！"
