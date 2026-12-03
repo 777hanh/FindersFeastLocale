@@ -15,3 +15,8 @@ msgstr "碎片與木板！\n好大一個木箱！\n相信你一定找得到，\n
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "圓滾滾的小果子\n藏在綠葉中\n觸手可及，\n數一數，共十六！"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "躺在地上冷冰冰，\n脆弱易碎要小心。\n快把它們送回家，\n媽媽正在高處看！"
