@@ -15,3 +15,8 @@ msgstr "Подарок твой спрятан\nНевдалеке!\nОн в д�
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "Пушистые, колючие\nЗелёные они\nСладость собирать тебе,\nс шестнадцати таких!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Так холодно им,\na так хрупки они.\nВерни их домой,\nВверх к маме скорей!"
