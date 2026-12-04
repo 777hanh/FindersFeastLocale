@@ -28,3 +28,8 @@ msgstr "Шарики малюсеньки,\nСобрать их так легк�
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "Хрупкие бедняжки,\nИ все как на подбор!\nВерни скорей домой их\nПод маменькин надзор!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Ушастые воры!\nОбъелись морковок!\nСпаси урожай,\nотправь их всех в нору!"
