@@ -43,3 +43,8 @@ msgstr "甜甜蜜蜜小屋子，\n软糖多得数不清！\n做客可别失礼�
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "噢，闪闪发光的石头，\n采下来真是美妙！\n不过动工之前，\n得先把工具找到！"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "这里头黑漆漆\n它曾高高耸立\n请找出我藏在哪儿，\n它倒下后横躺在地。"
