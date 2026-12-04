@@ -29,3 +29,8 @@ msgstr "Apró gömbök\nMind zöldbe bújva\nmily könnyed leszedni,\ntizenhat v
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "Hú de hideg a földön,\ntörékeny egy lét.\nKöltöztessük haza,\nmamája magas tekintete alá!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Ezek a hosszú fülű tolvajok!\nrépákkal dugig tömve!\nminden gyökeret megvédve,\ntömjed vissza a lyukba őket !"
