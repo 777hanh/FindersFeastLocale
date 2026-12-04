@@ -32,4 +32,4 @@ msgstr "Tan fríos en el suelo,\nun asunto frágil.\n¡Muévelos de vuelta a cas
 #. rabbitholes-hint
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
-msgstr "¡Esos ladrones de orejas largas! ¡Hartos de zanahorias hasta reventar! Para proteger todas tus raíces, ¡mándalos de vuelta a su agujero!"
+msgstr "¡Esos ladrones de orejas largas!\n¡Hartos de zanahorias hasta reventar!\nPara proteger todas tus raíces,\n¡mándalos de vuelta a su agujero!"
