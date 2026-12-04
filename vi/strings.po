@@ -15,3 +15,8 @@ msgstr "Ván gỗ, dăm gai!\nChiếc thùng thật oai!\nTìm khắp bãi cát,
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "Quả nhỏ tròn vo\nLá xanh ẩn náu\nHái vào dễ ợt,\nĐủ đúng mười sáu!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Nằm lạnh trên đất,\nMỏng manh làm sao.\nĐưa chúng về tổ,\nDưới mắt mẹ cao!"
