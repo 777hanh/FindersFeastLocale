@@ -8,7 +8,7 @@ msgstr ""
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
-msgstr "Klei oversættelser:"
+msgstr "Oversættelser fra Klei:"
 
 msgctxt "locale-group-community"
 msgid "Community translations:"
