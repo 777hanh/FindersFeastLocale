@@ -58,3 +58,8 @@ msgstr "这仗没法打，\n弹药远远不够！\n快把弹药全找来，\n就
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "屋里黑得看不清，\n摇摇晃晃木板房。\n咱们把它们点亮，\n换来一片感谢声！"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "分工有序又香甜！\n橙黑相间有翅膀！\n每个大蜂窝那里，\n都凑两只来歌唱！"
