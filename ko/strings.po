@@ -28,3 +28,8 @@ msgstr "작고 동그란 열매들이\n푸른 잎 사이에 옹기종기!\n손�
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "차가운 땅 위에 놓인,\n깨지기 쉬운 것들!\n다시 집으로 돌려보내 줘,\n높은 곳에서 엄마가 노려보고 있어!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "귀가 긴 저 도둑들!\n당근을 먹고 배가 불렀네!\n우리의 뿌리채소를 지키려면,\n굴속으로 돌려보내!"

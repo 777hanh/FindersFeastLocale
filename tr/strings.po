@@ -20,3 +20,8 @@ msgstr "Yusyuvarlak boncuklar,\nyeşillere dalmış.\nToplaması pek kolay,\ntam
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "Yerde üşüyorlar,\nkırılgan mı kırılgan!\nTaşı onları yuvaya,\nanne bakarken yukarıdan!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Uzun kulaklı hırsızlar!\nHavuca doydu karınları!\nKöklerimizi korumak için,\ndeliğe geri yolla onları!"

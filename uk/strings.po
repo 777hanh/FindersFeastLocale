@@ -28,3 +28,8 @@ msgstr "Кругленькі намистинки\nМіж листків хов�
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "Їм зимно на голій землі,\nКрихкі — обережно бери.\nНеси їх до гнізд, де в теплі\nЇх мати пильнує згори!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Вухаті злодюжки!\nМоркву попоїли!\nЖеніть їх до нірок,\nщоб грядки вціліли!"
