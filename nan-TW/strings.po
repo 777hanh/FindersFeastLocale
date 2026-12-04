@@ -28,3 +28,8 @@ msgstr "圓圓細粒的果子\n攏藏佇樹叢內\n輕輕鬆鬆就挽著，\n攏
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "佇塗跤冷吱吱，\n一挵就破著細膩。\n趕緊送轉去厝裡，\n予阿母踮頂懸看顧你！"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "彼長耳仔的賊仔！\n食紅菜頭食恰飽！\n若要保護紅菜頭，\n趕緊趕去空仔內！"
