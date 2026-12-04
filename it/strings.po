@@ -14,7 +14,7 @@ msgstr "Schegge e assi di legno!\nUna cassa fatta con ingegno!\nSe con cura cerc
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
-msgstr "Piccole sfere tondeggianti,\ntra cespugli vedeggianti!\nRaccoglierle sarà un piacere,\nsedici ne dovrai avere!"
+msgstr "Piccole sfere tondeggianti,\ntra cespugli verdeggianti!\nRaccoglierle sarà un piacere,\nsedici ne dovrai avere!"
 
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
