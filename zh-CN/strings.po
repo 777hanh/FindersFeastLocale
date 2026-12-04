@@ -63,3 +63,8 @@ msgstr "屋里黑得看不清，\n摇摇晃晃木板房。\n咱们把它们点�
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "分工有序又香甜！\n橙黑相间有翅膀！\n每个大蜂窝那里，\n都凑两只来歌唱！"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "沼泽味最冲的家伙，\n满身鱼鳍还咬人！\n咱们来整理整理，\n让它们齐齐站直身！"
