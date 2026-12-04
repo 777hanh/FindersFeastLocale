@@ -17,7 +17,7 @@ msgstr "Traductions par la Communauté:"
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
-msgstr "Echardes et planches!\nUn conteneur si grand!\nOn est sûr que vous pouvez les trouver,\nparmis tout le sable!"
+msgstr "Échardes et planches!\nUn conteneur si grand!\nOn est sûr que vous pouvez les trouver,\nparmi tout le sable!"
 
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
