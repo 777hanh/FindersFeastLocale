@@ -28,3 +28,8 @@ msgstr "Bolinhas redondinhas,\naninhadas no verdor.\nFáceis de colher, juntinha
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "Tão frios no chão,\num caso complicado.\nLevem-nos de volta ao lar,\nsob o olhar materno e preocupado!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Aqueles ladrões de orelhas compridas!\nComeram cenoura até se fartar!\nPra proteger todas as nossas raízes,\npra toca, faça-os voltar!"
