@@ -1,0 +1,22 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: advent2026\n"
+"Language: da\n"
+"X-Language-Name: Dansk\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. beachcrates-hint
+msgctxt "beachcrates-hint"
+msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
+msgstr "Splinter og planker\nEn kasse på land\nDu kan helt sikkert se dem\nOmgivet af sand!"
+
+#. pickableberries-hint
+msgctxt "pickableberries-hint"
+msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
+msgstr "Små runde kugler\nPå grønt vi har valgt\nSå nemme at plukke,\n16 i alt!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Så kolde på jorden,\nMed skrøbelige skaller,\nVil hjem til de reder,\nhvor høje mor kalder!"

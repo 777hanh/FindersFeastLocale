@@ -6,6 +6,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgctxt "locale-group-klei"
+msgid "Klei translations:"
+msgstr "Klei 공식 번역:"
+
+msgctxt "locale-group-community"
+msgid "Community translations:"
+msgstr "커뮤니티 번역:"
+
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
@@ -15,3 +23,8 @@ msgstr "나무 조각과 판자!\n정말 커다란 나무 상자!\n모래사장 
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "작고 동그란 열매들이\n푸른 잎 사이에 옹기종기!\n손쉽게 딸 수 있지,\n모두 열여섯 개야!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "차가운 땅 위에 놓인,\n깨지기 쉬운 것들!\n다시 집으로 돌려보내 줘,\n높은 곳에서 엄마가 노려보고 있어!"

@@ -6,6 +6,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgctxt "locale-group-klei"
+msgid "Klei translations:"
+msgstr "Klei преводи:"
+
+msgctxt "locale-group-community"
+msgid "Community translations:"
+msgstr "Преводи заједнице:"
+
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
@@ -15,3 +23,8 @@ msgstr "Иверје и даске!\nСандук крије маске!\nЗна
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "Мале се куглице деру,\nу зеленом кроју,\nтако се лако беру,\nна шеснаестом су броју!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "На терену хладном,\nса судбином крхком.\nКући их врати,\nда их пази њихова мати!"

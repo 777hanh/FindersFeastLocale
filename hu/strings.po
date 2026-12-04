@@ -1,0 +1,31 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: advent2026\n"
+"Last-Translator: Karelisho\n"
+"Language: hu\n"
+"X-Language-Name: Magyar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "locale-group-klei"
+msgid "Klei translations:"
+msgstr "Klei fordítások:"
+
+msgctxt "locale-group-community"
+msgid "Community translations:"
+msgstr "közösségi fordítások:"
+
+#. beachcrates-hint
+msgctxt "beachcrates-hint"
+msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
+msgstr "Szögek és Deszkák!\nA tároló ami olyan nagy!\nBiztos lehetsz benne,\nhomokban vannak rejtve.."
+
+#. pickableberries-hint
+msgctxt "pickableberries-hint"
+msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
+msgstr "Apró gömbök\nMind zöldbe bújva\nmily könnyed leszedni,\ntizenhat van ám!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Hú de hideg a földön,\ntörékeny egy lét.\nKöltöztessük haza,\nmamája magas tekintete alá!"
