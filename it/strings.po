@@ -10,3 +10,13 @@ msgstr ""
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
 msgstr "Schegge e assi di legno!\nUna cassa fatta con ingegno!\nSe con cura cercherai,\ntra la sabbia le troverai!"
+
+#. pickableberries-hint
+msgctxt "pickableberries-hint"
+msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
+msgstr "Piccole sfere tondeggianti,\ntra cespugli vedeggianti!\nRaccoglierle sarà un piacere,\nsedici ne dovrai avere!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Fredde a terra e assai delicate,\nnel loro nido van riportate.\nLa mamma dall'alto sta a guardare,\nfate attenzione a non farle cascare!"
