@@ -33,4 +33,3 @@ msgstr "躺在地上冷冰冰，\n一碰就碎得小心。\n快送它们回到�
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "长耳朵的小毛贼！\n偷吃萝卜填满肚！\n想保住地里的根，\n快送它们回洞里住！"
-
