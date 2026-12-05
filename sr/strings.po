@@ -28,3 +28,8 @@ msgstr "Мале се куглице деру,\nу зеленом кроју,\n�
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "На терену хладном,\nса судбином крхком.\nКући их врати,\nда их пази њихова мати!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Дугоухи крадљивци лепи,\nнајели се шаргарепи!\nДа корење наше спасимо,\nи у рупе их вратимо!"
