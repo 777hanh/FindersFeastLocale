@@ -33,3 +33,8 @@ msgstr "地面の上は寒すぎる、\nこわれやすいもの。\nおうち�
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "耳の長い泥棒たち！\nニンジンでおなかいっぱい！\n大事な根っこを守るため、\n穴の中へ送り返そう！"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "あまくて小さなおうち、\nガムドロップがいっぱい！\n失礼のないように、\nどのドアも3回ノックしよう！"
