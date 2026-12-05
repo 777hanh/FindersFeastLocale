@@ -37,4 +37,4 @@ msgstr "Diese langohrigen Diebe!\nSo voller Möhren!\nUm unsere Wurzeln zu schü
 #. gingerbread-hint
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
-msgstr "Ein kleines süßes Zuhause,\nvoller Gummibären!\nKein Grund unhöflich zu sein,\ndrei Klopfer an jeder Tür!"
+msgstr "Ein kleines süßes Zuhause,\nvoller Gummibären!\nKein Grund, unhöflich zu sein,\ndrei Klopfer an jeder Tür!"
