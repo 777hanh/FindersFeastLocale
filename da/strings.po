@@ -33,3 +33,8 @@ msgstr "Så kolde på jorden,\nMed skrøbelige skaller,\nVil hjem til de reder,\
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "Langørede tyve,\nMed små bløde totter.\nForvis dem til hullet!\nBeskyt vor' karotter!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Et sødt lille hjem\ndekoreret med slik!\nBank høfligt på dørene;\ngiv dem tre klik!"
