@@ -32,7 +32,7 @@ msgstr "佇塗跤冷吱吱，\n一挵就破著細膩。\n趕緊送轉去厝裡�
 #. rabbitholes-hint
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
-msgstr "耳仔長長做賊仔，\n菜頭紅紅食甲飽。\n莫予菜頭閣受害，\n趕𪜶入空莫出來！"
+msgstr "耳仔長長做賊仔，\n菜頭紅紅食甲飽。\n莫予菜頭閣受害，\n趕伊入空莫出來！"
 
 #. gingerbread-hint
 msgctxt "gingerbread-hint"
