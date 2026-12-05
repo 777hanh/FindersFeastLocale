@@ -20,3 +20,8 @@ msgstr "Piccole sfere tondeggianti,\ntra cespugli verdeggianti!\nRaccoglierle sa
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "Fredde a terra e assai delicate,\nnel loro nido van riportate.\nLa mamma dall'alto sta a guardare,\nfate attenzione a non farle cascare!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Ladrunghi dalle lunghe orecchie!\nLe carote son le loro prede!\nPer salvare le radici e i bulbi,\nrimandali nelle loro tane!"
