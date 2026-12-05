@@ -20,3 +20,8 @@ msgstr "Små runde kugler\nPå grønt vi har valgt\nSå nemme at plukke,\n16 i a
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "Så kolde på jorden,\nMed skrøbelige skaller,\nVil hjem til de reder,\nhvor høje mor kalder!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Et sødt lille hjem\ndekoreret med slik!\nBank høfligt på dørene;\ngiv dem tre klik!"
