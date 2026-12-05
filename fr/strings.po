@@ -27,9 +27,14 @@ msgstr "Petits globes ronds\nNiché de vert\nSi facille à saisir,\nau nombre de
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
-msgstr "Au sol si froid,\nsi fragile, cette affaire.\nRemets les chez eux,\nsous le regard hautain d'une mère!"
+msgstr "Au sol si froid,\nsi fragile, cette affaire.\nRemets-les chez eux,\nsous le regard hautain d'une mère!"
 
 #. rabbitholes-hint
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
-msgstr "Ces voleurs aux longues oreilles!\nDe carottes ils sont garnis!\nPour protéger toutes nos racines,\nRamenez les à leurs nids!"
+msgstr "Ces voleurs aux longues oreilles!\nDe carottes ils sont garnis!\nPour protéger toutes nos racines,\nRamenez-les à leurs nids!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Un doux petit foyer,\ngelée en abondance!\nPas besoin d'être brusque,\nTrois frappes à chaques entrées!"
