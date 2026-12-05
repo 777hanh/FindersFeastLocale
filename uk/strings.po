@@ -37,4 +37,4 @@ msgstr "Вухаті злодюжки!\nМоркву попоїли!\nЖеніт
 #. gingerbread-hint
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
-msgstr "AСолодкі хатинки —\nЦукерковий рай!\nУ кожні дверцята —\nТук-тук-тук, і чекай!"
+msgstr "Солодкі хатинки —\nЦукерковий рай!\nУ кожні дверцята —\nТук-тук-тук, і чекай!"
