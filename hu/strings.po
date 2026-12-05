@@ -34,11 +34,8 @@ msgstr "Hú de hideg a földön,\ntörékeny egy lét.\nKöltöztessük haza,\nm
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "Ezek a hosszú fülű tolvajok!\nrépákkal dugig tömve!\nminden gyökeret megvédve,\ntömjed vissza a lyukba őket!"
-<<<<<<< HEAD
 
 #. gingerbread-hint
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
 msgstr "Édes picurka otthon,\ngumicukorral bővelkedve!\nNem kell nyersnek lenni,\nhárom kopogás minden ajtón!"
-=======
->>>>>>> parent of f019dcc (added hu day 5)
