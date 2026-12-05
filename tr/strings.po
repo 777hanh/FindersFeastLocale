@@ -25,3 +25,8 @@ msgstr "Yerde üşüyorlar,\nkırılgan mı kırılgan!\nTaşı onları yuvaya,\
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "Uzun kulaklı hırsızlar!\nHavuca doydu karınları!\nKöklerimizi korumak için,\ndeliğe geri yolla onları!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Şeker gibi minik bir ev,\njelibonlar sarmış çatıyı!\nKaba olmaya gerek yok,\nüç kez çal her kapıyı!"
