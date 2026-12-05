@@ -33,3 +33,8 @@ msgstr "So cold on the ground,\na fragile affair.\nMove them back home,\nunder m
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
