@@ -19,7 +19,7 @@ msgstr "Malinkých kuliček\nukrytých v zelené\nšestnáct teď posbírej\na o
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
-msgstr "Na zemi je jim zima,\nkrehké jsou jako sklo.\nVrať je zpátky do hnízda,\nkde matka bdí vysoko!"
+msgstr "Na zemi je jim zima,\nkřehké jsou jako sklo.\nVrať je zpátky do hnízda,\nkde matka bdí vysoko!"
 
 #. rabbitholes-hint
 msgctxt "rabbitholes-hint"
