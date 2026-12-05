@@ -38,4 +38,4 @@ msgstr "Ezek a hosszú fülű tolvajok!\nrépákkal dugig tömve!\nminden gyöke
 #. gingerbread-hint
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
-msgstr "Édes picurka otthon,\ngumicukorral bővelkedve!\nNem kell nyersnek lenni,\nHárom kopogtatás elég!"
+msgstr "Édes picurka otthon,\ngumicukorral bővelkedve!\nNem kell nyersnek lenni,\nhárom kopogás minden ajtón!"
