@@ -33,3 +33,8 @@ msgstr "บนพื้นช่างหนาวเหน็บ\nเปรา�
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "พวกหัวขโมยหูยาว\nกินแครอทจนอิ่มท้อง!\nช่วยปกป้องรากพืชของเรา\nส่งพวกมันกลับลงหลุมไป!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "บ้านเล็กๆ อันแสนหวาน\nเต็มเปี่ยมไปด้วยลูกอม!\nขอเพียงอย่าไร้มารยาท\nเคาะประตู บานละสามรอบพอ!"
