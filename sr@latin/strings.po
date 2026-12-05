@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: advent2026\n"
 "Language: sr@latin\n"
-"X-Language-Name: English\n"
+"X-Language-Name: Srpski\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
