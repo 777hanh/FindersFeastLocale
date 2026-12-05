@@ -25,3 +25,8 @@ msgstr "Nằm lạnh trên đất,\nMỏng manh làm sao.\nĐưa chúng về t�
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "Lũ trộm tai dài!\nCà rốt no căng!\nMuốn giữ vườn củ,\nĐuổi chúng về hang!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Nhà nhỏ ngọt ngào,\nKẹo dẻo vô ngần!\nChớ nên thô lỗ,\nGõ cửa ba lần!"
