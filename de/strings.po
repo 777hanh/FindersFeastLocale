@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: advent2026\n"
+"Language: de\n"
+"X-Language-Name: Deutsch\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "locale-group-klei"
+msgid "Klei translations:"
+msgstr "Klei Übersetzungen:"
+
+msgctxt "locale-group-community"
+msgid "Community translations:"
+msgstr "Community Übersetzungen:"
+
+#. beachcrates-hint
+msgctxt "beachcrates-hint"
+msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
+msgstr "Splitter und Planken!\nEin Container so groß!\nWir sind sicher du kannst sie finden,\nüberall im Sand!"
+
+#. pickableberries-hint
+msgctxt "pickableberries-hint"
+msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
+msgstr "Kleine runde Globen\nAlle ruhend in Grün\nSo einfach zu pflücken,\nan der Zahl sechzehn!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "So kalt auf dem Boden,\neine heikle Angelegenheit.\nBring sie zurück nachhause,\nin Mutters strenge Obhut!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Diese langohrigen Diebe!\nSo voller Möhren!\nUm unsere Wurzeln zu schützen,\nschick sie zurück ins Loch!"
