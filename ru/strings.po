@@ -33,3 +33,8 @@ msgstr "Хрупкие бедняжки,\nИ все как на подбор!\n�
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "Ушастые воры!\nОбъелись морковок!\nСпаси урожай,\nотправь их всех в нору!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Дом милый дом,\nконфетами ломит!\nТы вежливым будь,\nна дверь по три стука!"
