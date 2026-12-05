@@ -28,3 +28,8 @@ msgstr "ลูกทรงกลมจิ๋ว\nห่อหุ้มไปด�
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "บนพื้นช่างหนาวเหน็บ\nเปราะบางเหลือเกินนะ\nขนพวกมันกลับบ้าน\nใต้สายตาแม่ที่จ้องจากเบื้องบน!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "พวกหัวขโมยหูยาว\nกินแครอทจนอิ่มท้อง!\nช่วยปกป้องรากพืชของเรา\nส่งพวกมันกลับลงหลุมไป!"
