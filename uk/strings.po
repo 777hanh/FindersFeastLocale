@@ -33,3 +33,8 @@ msgstr "Їм зимно на голій землі,\nКрихкі — обере
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "Вухаті злодюжки!\nМоркву попоїли!\nЖеніть їх до нірок,\nщоб грядки вціліли!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "AСолодкі хатинки —\nЦукерковий рай!\nУ кожні дверцята —\nТук-тук-тук, і чекай!"
