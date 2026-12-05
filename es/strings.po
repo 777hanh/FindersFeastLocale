@@ -8,7 +8,7 @@ msgstr ""
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
-msgstr "traducciones de Klei:"
+msgstr "Traducciones de Klei:"
 
 msgctxt "locale-group-community"
 msgid "Community translations:"
@@ -33,3 +33,8 @@ msgstr "Tan fríos en el suelo,\nun asunto frágil.\n¡Muévelos de vuelta a cas
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "¡Esos ladrones de orejas largas!\n¡Hartos de zanahorias hasta reventar!\nPara proteger todas tus raíces,\n¡mándalos de vuelta a su agujero!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "¡Una casita dulce,\nrepleta de golosinas!\n¡No hace falta ser maleducado,\ntres toques en cada puerta!"

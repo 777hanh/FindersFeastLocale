@@ -28,3 +28,8 @@ msgstr "小さな丸い実\n緑の中に包まれて\n摘むのはかんたん�
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "地面の上は寒すぎる、\nこわれやすいもの。\nおうちに戻してあげよう、\nお母さんの見下ろす目の下へ！"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "耳の長い泥棒たち！\nニンジンでおなかいっぱい！\n大事な根っこを守るため、\n穴の中へ送り返そう！"

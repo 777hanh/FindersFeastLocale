@@ -33,3 +33,8 @@ msgstr "躺在地上冷冰冰，\n脆弱易碎要小心。\n快把它們送回�
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "長耳小偷真貪吃，\n紅蘿蔔都吃下肚！\n想保住田裡的菜，\n快趕牠們回洞去！"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "甜甜蜜蜜的小屋，\n滿滿軟糖數不清！\n上門作客要有禮，\n每扇門都敲三下！"
