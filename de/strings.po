@@ -17,7 +17,7 @@ msgstr "Community Übersetzungen:"
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
-msgstr "Splitter und Planken!\nEin Container so groß!\nWir sind sicher du kannst sie finden,\nüberall im Sand!"
+msgstr "Splitter und Planken!\nEin Container so groß!\nWir sind sicher, du kannst sie finden,\nüberall im Sand!"
 
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
