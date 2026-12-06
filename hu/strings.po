@@ -13,7 +13,7 @@ msgstr "Klei fordítások:"
 
 msgctxt "locale-group-community"
 msgid "Community translations:"
-msgstr "közösségi fordítások:"
+msgstr "Közösségi fordítások:"
 
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
