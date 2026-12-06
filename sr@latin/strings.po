@@ -37,4 +37,4 @@ msgstr "Dugouhi kradljivci lepi,\nnajeli se šargarepi!\nDa korenje naše spasim
 #. gingerbread-hint
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
-msgstr "Ljupka mala kućica,\nsa izobiljem poslastica!\nNe trebate biti drski,\npokucajte triput srpski!"
+msgstr "Ljupka mala kućica,\nsa izobiljem poslastica!\nNe trebate biti drski,\nsvuda kucaj triput srpski!"
