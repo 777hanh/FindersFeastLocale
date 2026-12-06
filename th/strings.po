@@ -38,3 +38,8 @@ msgstr "พวกหัวขโมยหูยาว\nกินแครอท�
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
 msgstr "บ้านเล็กๆ อันแสนหวาน\nเต็มเปี่ยมไปด้วยลูกอม!\nขอเพียงอย่าไร้มารยาท\nเคาะประตู บานละสามรอบพอ!"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "โอ้ เหล่าหินแวววาว\nเก็บเกี่ยวได้ วิเศษนัก!\nก่อนจะลงมือทำงาน\nเราต้องหาเครื่องมือก่อน!"
