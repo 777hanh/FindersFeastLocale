@@ -37,4 +37,9 @@ msgstr "Ces voleurs aux longues oreilles!\nDe carottes ils sont garnis!\nPour pr
 #. gingerbread-hint
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
-msgstr "Un doux petit foyer,\ngelée en abondance!\nPas besoin d'être brusque,\nTrois frappes à chaques entrées!"
+msgstr "Un doux petit foyer,\ngelée en abondance!\nPas besoin d'être brusque,\nTrois frappes à chaque entrée!"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "Oh, pierres scintillantes,\nà récupérer, divin!\nAvant de commencer,\nUn outil nous devons trouver!"
