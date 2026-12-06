@@ -43,5 +43,4 @@ msgstr "Édes picurka otthon,\ngumicukorral bővelkedve!\nNem kell nyersnek lenn
 #. goldveins-hint
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
-msgstr 
-"Ó csillogós kövek,\nszüretelni szent!\nám Meló előtt,\nEszköz kell nékünk!"
+msgstr "Ó csillogós kövek,\nszüretelni szent!\nám Meló előtt,\nEszköz kell nékünk!"
