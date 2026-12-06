@@ -38,3 +38,8 @@ msgstr "長耳小偷真貪吃，\n紅蘿蔔都吃下肚！\n想保住田裡的�
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
 msgstr "甜甜蜜蜜的小屋，\n滿滿軟糖數不清！\n上門作客要有禮，\n每扇門都敲三下！"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "石頭閃閃亮晶晶，\n採集起來真開心！\n不過動手開採前，\n得先找到好工具！"
