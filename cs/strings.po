@@ -29,4 +29,4 @@ msgstr "Dlouhouší zlodějíčci,\npro mrkev zkáza, mor.\nChraň sněhuláků 
 #. gingerbread-hint
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
-msgstr "Slaďoučké obydlí\se střechou z perníku,\ntřikrát naň zaklepej,\nnež vezmeš za kliku!"
+msgstr "Slaďoučké obydlí\nse střechou z perníku,\ntřikrát naň zaklepej,\nnež vezmeš za kliku!"
