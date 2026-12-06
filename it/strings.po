@@ -24,4 +24,4 @@ msgstr "Fredde a terra e assai delicate,\nnel loro nido van riportate.\nLa mamma
 #. rabbitholes-hint
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
-msgstr "Ladrunghi dalle lunghe orecchie!\nLe carote son le loro prede!\nPer salvare le radici e i bulbi,\nrimandali nelle loro tane!"
+msgstr "Ladruncoli dalle lunghe orecchie,\ndi carote ne mangiano parecchie!\nPer salvare i nostri orticelli,\nfate rientrare in tana quei monelli!"
