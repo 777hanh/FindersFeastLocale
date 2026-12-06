@@ -20,3 +20,8 @@ msgstr "Små runde kugler\nPå grønt vi har valgt\nSå nemme at plukke,\n16 i a
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "Så kolde på jorden,\nMed skrøbelige skaller,\nVil hjem til de reder,\nhvor høje mor kalder!"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "Glitrende metal\nFra sten vi skal vinde!\nFør arbejdet kan begynde\nEt værktøj vi må finde!"
