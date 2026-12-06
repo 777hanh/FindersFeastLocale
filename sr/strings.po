@@ -33,3 +33,8 @@ msgstr "На терену хладном,\nса судбином крхком.\n
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "Дугоухи крадљивци лепи,\nнајели се шаргарепи!\nДа корење наше спасимо,\nи у рупе их вратимо!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Љупка мала кућица,\nса изобиљем посластица!\nНе требате бити дрски,\nпокуцајте трипут српски!"
