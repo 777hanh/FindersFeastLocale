@@ -38,3 +38,8 @@ msgstr "Дугоухи крадљивци лепи,\nнајели се шарг�
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
 msgstr "Љупка мала кућица,\nса изобиљем посластица!\nНе требате бити дрски,\nсвуда куцај трипут српски!"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "О, камење што блиста,\nтреба жетва за Божанства!\nПре почетка посла овог,\nмора се наћи алата новог!"
