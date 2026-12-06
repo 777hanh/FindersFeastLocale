@@ -38,3 +38,8 @@ msgstr "耳の長い泥棒たち！\nニンジンでおなかいっぱい！\n�
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
 msgstr "あまくて小さなおうち、\nガムドロップがいっぱい！\n失礼のないように、\nどのドアも3回ノックしよう！"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "ああ、きらめく石よ、\n掘れたらなんてすてき！\nでも作業を始める前に、\n道具を見つけなくちゃ！"
