@@ -38,3 +38,8 @@ msgstr "長耳群賊，\n飽食蘆菔。\n欲護根蔬，\n速遣還穴！"
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
 msgstr "糖蜜小屋，\n軟糖纍纍。\n毋失其禮，\n每門三叩！"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "石光熠熠，\n採之甚美。\n欲興其工，\n先覓其器！"
