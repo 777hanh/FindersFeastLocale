@@ -13,7 +13,7 @@ msgstr "Klei fordítások:"
 
 msgctxt "locale-group-community"
 msgid "Community translations:"
-msgstr "közösségi fordítások:"
+msgstr "Közösségi fordítások:"
 
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
@@ -43,5 +43,4 @@ msgstr "Édes picurka otthon,\ngumicukorral bővelkedve!\nNem kell nyersnek lenn
 #. goldveins-hint
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
-msgstr 
-"Ó csillogós kövek,\nszüretelni szent!\nám Meló előtt,\nEszköz kell nékünk!"
+msgstr "Ó csillogós kövek,\nszüretelni szent!\nám Meló előtt,\nEszköz kell nékünk!"
