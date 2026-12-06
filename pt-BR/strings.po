@@ -38,3 +38,8 @@ msgstr "Aqueles ladrões de orelhas compridas!\nComeram cenoura até se fartar!\
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
 msgstr "Um lar tão açucarado,\ncom doces de montão!\nNão precisa ser malcriado,\ntrês batidas na porta, então!"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "Ó, pedras reluzentes,\né divino vos coletar!\nAntes de começar o trabalho,\numa ferramenta temos de achar!"
