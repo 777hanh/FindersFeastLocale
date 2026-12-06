@@ -37,4 +37,9 @@ msgstr "Długouche złodziejaszki!\nMarchewkami brzuchy napchały!\nZagoń je z 
 #. gingerbread-hint
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
-msgstr "Słodki domek z żelkami,\nKusi wszystkich łakociami!\nPamiętaj o dobrych manierach,\nDo każdych drzwi zapukaj trzy razy!"
+msgstr "Słodki domek, aż ślinka cieknie,\nŻelków na nim co niemiara!\nZapukaj w każde drzwi trzykrotnie,\nGrzeczność niech będzie twoją miarą"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "Ach, błyszczące kamienie!\nCóż za wspaniałe znalezisko!\nNim rozpoczniesz wydobycie,\nZnajdź narzędzie gdzieś tu blisko!"
