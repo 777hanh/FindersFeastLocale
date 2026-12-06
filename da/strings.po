@@ -6,6 +6,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgctxt "locale-group-klei"
+msgid "Klei translations:"
+msgstr "Oversættelser fra Klei:"
+
+msgctxt "locale-group-community"
+msgid "Community translations:"
+msgstr "Brugerskabte oversættelser:"
+
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
@@ -20,6 +28,16 @@ msgstr "Små runde kugler\nPå grønt vi har valgt\nSå nemme at plukke,\n16 i a
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "Så kolde på jorden,\nMed skrøbelige skaller,\nVil hjem til de reder,\nhvor høje mor kalder!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Langørede tyve,\nMed små bløde totter.\nForvis dem til hullet!\nBeskyt vor' karotter!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Et sødt lille hjem\ndekoreret med slik!\nBank høfligt på dørene;\ngiv dem tre klik!"
 
 #. goldveins-hint
 msgctxt "goldveins-hint"

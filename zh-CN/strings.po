@@ -34,3 +34,12 @@ msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "长耳朵的小毛贼！\n偷吃萝卜填满肚！\n想保住地里的根，\n快送它们回洞里住！"
 
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "甜甜蜜蜜小屋子，\n软糖多得数不清！\n做客可别失礼，\n每扇门要敲三声！"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "噢，闪闪发光的石头，\n采下来真是美妙！\n不过动工之前，\n得先把工具找到！"

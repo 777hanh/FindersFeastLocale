@@ -28,3 +28,13 @@ msgstr "Małe kuleczki wśród zieleni,\nIch zbieranie trudności nie sprawi,\nS
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "Na zimnej ziemi kruchość ich zdradza,\nNiech znów do gniazda powrócą,\nGdzie matka z wysoka wzrokiem odprowadza,\nNim chłód i samotność je zasmucą!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Długouche złodziejaszki!\nMarchewkami brzuchy napchały!\nZagoń je z powrotem do norek,\nBy nam warzyw nie podjadały!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Słodki domek z żelkami,\nKusi wszystkich łakociami!\nPamiętaj o dobrych manierach,\nDo każdych drzwi zapukaj trzy razy!"

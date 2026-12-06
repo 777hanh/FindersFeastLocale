@@ -1,0 +1,40 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: advent2026\n"
+"Language: sr@latin\n"
+"X-Language-Name: Srpski\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "locale-group-klei"
+msgid "Klei translations:"
+msgstr "Klei prevodi:"
+
+msgctxt "locale-group-community"
+msgid "Community translations:"
+msgstr "Prevodi zajednice:"
+
+#. beachcrates-hint
+msgctxt "beachcrates-hint"
+msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
+msgstr "Iverje i daske!\nSanduk krije maske!\nZnamo da postoji nada,\npogledajte u pesak sada!"
+
+#. pickableberries-hint
+msgctxt "pickableberries-hint"
+msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
+msgstr "Male se kuglice deru,\nu zelenom kroju,\ntako se lako beru,\nna šesnaestom su broju!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Na terenu hladnom,\nsa sudbinom krhkom.\nKući ih vrati,\nda ih pazi njihova mati!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Dugouhi kradljivci lepi,\nnajeli se šargarepi!\nDa korenje naše spasimo,\ni u rupe ih vratimo!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Ljupka mala kućica,\nsa izobiljem poslastica!\nNe trebate biti drski,\nsvuda kucaj triput srpski!"

@@ -15,3 +15,18 @@ msgstr "Pod palmami v písku\nskrývají se dárky\nz prken a hřebíků\njsou j
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "Malinkých kuliček\nukrytých v zelené\nšestnáct teď posbírej\na odměna tě nemine!"
+
+#. tallbirdeggs-hint
+msgctxt "tallbirdeggs-hint"
+msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
+msgstr "Na zemi je jim zima,\nkřehké jsou jako sklo.\nVrať je zpátky do hnízda,\nkde matka bdí vysoko!"
+
+#. rabbitholes-hint
+msgctxt "rabbitholes-hint"
+msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
+msgstr "Dlouhouší zlodějíčci,\npro mrkev zkáza, mor.\nChraň sněhuláků nosy,\npošli je zpátky do nor!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Slaďoučké obydlí\nse střechou z perníku,\ntřikrát naň zaklepej,\nnež vezmeš za kliku!"
