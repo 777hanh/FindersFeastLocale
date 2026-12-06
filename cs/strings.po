@@ -24,4 +24,9 @@ msgstr "Na zemi je jim zima,\nkřehké jsou jako sklo.\nVrať je zpátky do hní
 #. rabbitholes-hint
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
-msgstr "Dlouhouší zlodějíčci,\nmrkev jim chutná moc!\nKořeny chceme chránit,\npošli je zpátky do nor!"
+msgstr "Dlouhouší zlodějíčci,\npro mrkev zkáza, mor.\nChraň sněhuláků nosy,\npošli je zpátky do nor!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Slaďoučké obydlí\se střechou z perníku,\ntřikrát naň zaklepej,\nnež vezmeš za kliku!"
