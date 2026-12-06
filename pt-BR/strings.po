@@ -42,4 +42,4 @@ msgstr "Um lar tão açucarado,\ncom doces de montão!\nNão precisa ser malcria
 #. goldveins-hint
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
-msgstr "Ó, pedras reluzentes,\né divino vos coletar!\nAntes de começar o trabalho,\numa ferramenta temos de achar!"
+msgstr "Ó, pedras cintilantes,\nque beleza a admirar!\nAntes de começar o trabalho,\numa ferramenta temos que buscar!"
