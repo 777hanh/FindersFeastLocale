@@ -27,7 +27,7 @@ msgstr "Male se kuglice deru,\nu zelenom kroju,\ntako se lako beru,\nna šesnaes
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
-msgstr "Na terenu hladnom,\nsa sudbinom krhkom.\nKući ih vrati,\nda ih pazi njihova mati!"
+msgstr "Na terenu hladnom,\nsa sudbinom krhkom!\nKući ih vrati,\nda ih pazi njihova mati!"
 
 #. rabbitholes-hint
 msgctxt "rabbitholes-hint"
@@ -43,3 +43,8 @@ msgstr "Ljupka mala kućica,\nsa izobiljem poslastica!\nNe trebate biti drski,\n
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "O, kamenje što blista,\ntreba žetva za Božanstva!\nPre početka posla ovog,\nmora se naći alata novog!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Unutra je mrak i tmina,\na uzdizalo se do visina!\nNađi gde se krijem tajno,\nna boku, oboren trajno!"
