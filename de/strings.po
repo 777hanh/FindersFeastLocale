@@ -43,3 +43,8 @@ msgstr "Ein kleines süßes Zuhause,\nvoller Gummibären!\nKein Grund, unhöflic
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Oh glitzernde Steine,\nzum Ernten, göttlich!\nBevor die Arbeit beginnen kann,\nmüssen wir ein Werkzeug finden!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Hier drin ist es dunkel\nUnd es war einst so groß\nBitte finde mein Versteck,\nsquerliegend seit dem Sturz."
