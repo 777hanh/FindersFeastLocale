@@ -43,3 +43,8 @@ msgstr "糖仔厝，幾若間，\n軟糖濟濟放內面。\n有禮貌，莫亂�
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "石頭閃閃咧發光，\n採起來是真歡喜！\n毋過欲開工進前，\n愛先揣著好家私！"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "內面烏暗看袂明，\n進前懸懸徛佇遐。\n來揣我囥佇佗位，\n倒落橫咧佇塗跤。"
