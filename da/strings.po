@@ -43,3 +43,8 @@ msgstr "Et sødt lille hjem\ndekoreret med slik!\nBank høfligt på dørene;\ngi
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Glitrende metal\nFra sten vi skal vinde!\nFør arbejdet kan begynde\nEt værktøj vi må finde!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Der er så mørkt herinde;\nVær sød at finde mig!\nHvad rakte højt mod himlen,\nEr faldet på din vej."
