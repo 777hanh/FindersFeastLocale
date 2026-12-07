@@ -35,3 +35,8 @@ msgstr "Şeker gibi minik bir ev,\njelibonlar sarmış çatıyı!\nKaba olmaya g
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Ah, ışıl ışıl taşlar,\nhepsini kazmalı!\nİşe koyulmadan önce,\nbir alet bulmalı!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Burası pek karanlık,\neskiden boyu göğe ererdi.\nSaklandığım yeri bul,\ndevrilip yana düşeli beri."
