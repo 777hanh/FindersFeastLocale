@@ -43,3 +43,8 @@ msgstr "Słodki domek, aż ślinka cieknie,\nŻelków na nim co niemiara!\nZapuk
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Ach, błyszczące kamienie!\nCóż za wspaniałe znalezisko!\nNim rozpoczniesz wydobycie,\nZnajdź narzędzie gdzieś tu blisko!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "W środku ciemność mnie otacza,\nKiedyś sięgało nieba wysoko.\nTeraz leży przewrócone,\nZnajdź mnie, wytężając oko!"
