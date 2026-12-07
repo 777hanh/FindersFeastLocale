@@ -14,7 +14,7 @@ msgstr "번역 크레딧"
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Korean contributions so far by Richard080481
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr "영어 및 중국어 간체 번역: [Klei](https://www.klei.com/). 한국어 번역: [Richard080481](https://github.com/Richard080481)."
+msgstr "영어 및 중국어 간체 번역: [Klei](https://www.klei.com/). 한국어 번역: [Richard080481](https://richard080481.github.io/)."
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
