@@ -27,7 +27,7 @@ msgstr "Male se kuglice deru,\nu zelenom kroju,\ntako se lako beru,\nna šesnaes
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
-msgstr "Na terenu hladnom,\nsa sudbinom krhkom.\nKući ih vrati,\nda ih pazi njihova mati!"
+msgstr "Na terenu hladnom,\nsa sudbinom krhkom!\nKući ih vrati,\nda ih pazi njihova mati!"
 
 #. rabbitholes-hint
 msgctxt "rabbitholes-hint"
