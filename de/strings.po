@@ -38,3 +38,8 @@ msgstr "Diese langohrigen Diebe!\nSo voller Möhren!\nUm unsere Wurzeln zu schü
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
 msgstr "Ein kleines süßes Zuhause,\nvoller Gummibären!\nKein Grund, unhöflich zu sein,\ndrei Klopfer an jeder Tür!"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "Oh glitzernde Steine,\nzum Ernten, göttlich!\nBevor die Arbeit beginnen kann,\nmüssen wir ein Werkzeug finden!"
