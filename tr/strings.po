@@ -30,3 +30,8 @@ msgstr "Uzun kulaklı hırsızlar!\nHavuca doydu karınları!\nKöklerimizi koru
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
 msgstr "Şeker gibi minik bir ev,\njelibonlar sarmış çatıyı!\nKaba olmaya gerek yok,\nüç kez çal her kapıyı!"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "Ah, ışıl ışıl taşlar,\nhepsini kazmalı!\nİşe koyulmadan önce,\nbir alet bulmalı!"
