@@ -25,3 +25,13 @@ msgstr "Fredde a terra e assai delicate,\nnel loro nido van riportate.\nLa mamma
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "Ladruncoli dalle lunghe orecchie,\ndi carote ne mangiano parecchie!\nPer salvare i nostri orticelli,\nfate rientrare in tana quei monelli!"
+
+#. gingerbread-hint
+msgctxt "gingerbread-hint"
+msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
+msgstr "Una dolce casetta, tutta zuccherata,\ndi tante caramelle decorata!\nCon garbo e senza esagerare,\ntre volte a ogni porta dovete bussare!"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "Pietre lucenti, dal bagliore dorato,\nche bel tesoro avete scovato!\nMa prima di mettervi a scavare,\nun attrezzo dovrete trovare!"
