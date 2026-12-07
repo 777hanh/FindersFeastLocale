@@ -42,4 +42,9 @@ msgstr "¡Una casita dulce,\nrepleta de golosinas!\n¡No hace falta ser maleduca
 #. goldveins-hint
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
-msgstr "¡Oh, piedras resplandecientes,\nun tesoro divino!\n¡Antes de empezar la labor,\nuna herramienta hemos de encontrar!"
+msgstr "¡Oh, piedras resplandecientes,\nun tesoro divino!\n¡Antes de empezar la labor,\nuna herramienta debo de encontrar!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Aquí dentro está oscuro;\nantes era tan alto.\nPor favor, averigua dónde estoy,\nde lado tras la caída."
