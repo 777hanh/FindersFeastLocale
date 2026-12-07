@@ -43,3 +43,8 @@ msgstr "달콤한 작은 집,\n젤리 사탕이 한가득!\n예의 바르게 문
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "오, 반짝이는 돌들!\n캐내면 정말 멋지겠네!\n하지만 일을 시작하려면,\n먼저 도구를 찾아야 해!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "이 안은 어두워,\n한때는 아주 높이 솟아 있었지.\n내가 어디 숨었는지 찾아줘,\n쓰러져 옆으로 누운 그 안에!"
