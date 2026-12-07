@@ -43,3 +43,8 @@ msgstr "Um lar tão açucarado,\ncom doces de montão!\nNão precisa ser malcria
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Ó, pedras cintilantes,\nque beleza a admirar!\nAntes de começar o trabalho,\numa ferramenta temos que buscar!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Aqui dentro é escuro,\njá foi grande e imponente.\nDescubra onde estou escondido,\nagora caído e diferente."
