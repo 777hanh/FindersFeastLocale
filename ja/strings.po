@@ -6,6 +6,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr ""
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Japanese contributions so far by Shun4211
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr ""
+
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
 msgstr "Klei公式翻訳："
