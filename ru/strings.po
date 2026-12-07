@@ -42,4 +42,4 @@ msgstr "Стоит тут городишко\nИз сладеньких доми
 #. goldveins-hint
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
-msgstr "Тяжёлые камни,\nс золотом внутри,\nно чтоб его достать\nинструмент бы поискать!"
+msgstr "Чтобы добыть блестящий\nИз камня фрагмент,\nПридётся подходящий\nДостать инструмент!"
