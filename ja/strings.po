@@ -43,3 +43,8 @@ msgstr "あまくて小さなおうち、\nガムドロップがいっぱい！\
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "ああ、きらめく石よ、\n掘れたらなんてすてき！\nでも作業を始める前に、\n道具を見つけなくちゃ！"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "なかはまっくら、\nむかしはのっぽ。\nかくれた場所を見つけてね、\nごろんと横になってるよ。"
