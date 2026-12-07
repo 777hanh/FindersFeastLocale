@@ -9,12 +9,12 @@ msgstr ""
 #. Heading on the localization credits panel
 msgctxt "locale-credits-title"
 msgid "Localization Credits"
-msgstr ""
+msgstr "翻譯人員"
 
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Traditional Chinese (Taiwan) contributions so far by Richard080481
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr ""
+msgstr "英文及簡體中文翻譯：[Klei](https://www.klei.com/)。繁體中文（台灣）翻譯：[Richard080481](https://github.com/Richard080481)。"
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
