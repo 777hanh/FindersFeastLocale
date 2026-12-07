@@ -30,3 +30,8 @@ msgstr "Dlouhouší zlodějíčci,\npro mrkev zkáza, mor.\nChraň sněhuláků 
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
 msgstr "Slaďoučké obydlí\nse střechou z perníku,\ntřikrát naň zaklepej,\nnež vezmeš za kliku!"
+
+#. goldveins-hint
+msgctxt "goldveins-hint"
+msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
+msgstr "Popadni náčiní\na začni těžit\nblyštivé kameny\nnež začne sněžit."
