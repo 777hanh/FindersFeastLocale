@@ -9,12 +9,12 @@ msgstr ""
 #. Heading on the localization credits panel
 msgctxt "locale-credits-title"
 msgid "Localization Credits"
-msgstr ""
+msgstr "Anerkendelse af oversættelser"
 
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Danish contributions so far by rikkeblom
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr ""
+msgstr "Dansk oversat af [Rikke Blom](https://github.com/rikkeblom)"
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
@@ -62,4 +62,4 @@ msgstr "Der er så mørkt herinde;\nVær sød at finde mig!\nHvad rakte højt mo
 #. snowballs-hint
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
-msgstr "Umulige kamp!\nArmer alle mand!\nFind ammunitionen;\nKoldt og rundt vand."
+msgstr "Umulig kamp!\nArmer alle mand!\nFind ammunitionen;\nKoldt og rundt vand."
