@@ -9,12 +9,20 @@ msgstr ""
 #. Heading on the localization credits panel
 msgctxt "locale-credits-title"
 msgid "Localization Credits"
-msgstr ""
+msgstr "Do češtiny přeložili:"
 
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Czech contributions so far: don-Vito-Volfatti and stardust2026
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr ""
+msgstr "[don-Vito-Volfatti](https://github.com/don-Vito-Volfatti)\n[stardust2026](https://github.com/stardust2026)"
+
+msgctxt "locale-group-klei"
+msgid "Klei translations:"
+msgstr "Překlady od Klei:"
+
+msgctxt "locale-group-community"
+msgid "Community translations:"
+msgstr "Překlady od komunity:"
 
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
@@ -45,3 +53,8 @@ msgstr "Slaďoučké obydlí\nse střechou z perníku,\ntřikrát naň zaklepej,
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Popadni náčiní\na začni těžit\nblyštivé kameny\nnež začne sněžit."
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Než můj úkryt na zem spadl,\nbýval v lese vysoký,\nteď je v něm jen tma a zima,\njá vím, kde jsem - víš to ty?"
