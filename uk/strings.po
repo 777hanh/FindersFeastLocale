@@ -58,3 +58,8 @@ msgstr "Блискуче каміння\nВже час добувати!\nТа �
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "Всередині темно,\nКолись ріс увись.\nЯ в ньому сховався,\nБо той поваливсь."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "Замало припасів\nДля битви такої!\nЗбери-но всі круглі\nХолодні набої!"
