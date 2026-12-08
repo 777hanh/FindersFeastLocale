@@ -63,6 +63,6 @@ msgstr "Sötét van bent\nMi magas volt régen\nOldalra eshettem.\nTalálj rám,
 #. snowballs-hint
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
-msgstr "Lehetetlen csata?\nazt csak hiszed.\nMarkold fel az összes lőszert!\nAmi hideg és kerek.\n"
+msgstr "Lehetetlen csata?\nazt csak hiszed.\nMarkold fel az összes lőszert!\nAmi hideg és kerek."
 
 
