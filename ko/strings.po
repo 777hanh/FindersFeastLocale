@@ -9,12 +9,12 @@ msgstr ""
 #. Heading on the localization credits panel
 msgctxt "locale-credits-title"
 msgid "Localization Credits"
-msgstr ""
+msgstr "번역 크레딧"
 
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Korean contributions so far by Richard080481
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr ""
+msgstr "한국어 번역: [Richard080481](https://richard080481.github.io/)."
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
