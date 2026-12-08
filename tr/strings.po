@@ -50,3 +50,8 @@ msgstr "Ah, ışıl ışıl taşlar,\nhepsini kazmalı!\nİşe koyulmadan önce,
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "Burası pek karanlık,\neskiden boyu göğe ererdi.\nSaklandığım yeri bul,\ndevrilip yana düşeli beri."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "İmkânsız bu kavga,\ncephanemiz az mı az!\nBul hepsini, ne varsa\nsoğuk, yuvarlak, bembeyaz!"
