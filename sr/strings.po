@@ -58,3 +58,8 @@ msgstr "О, камење што блиста,\nтреба жетва за Бож
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "Унутра је мрак и тмина,\nа уздизало се до висина!\nНађи где се кријем тајно,\nна боку, оборен трајно!"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "Битка је ова нереална,\nни трунку прикладна!\nГде је муниција фатална,\nтако округла и хладна?"
