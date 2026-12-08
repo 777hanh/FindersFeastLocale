@@ -9,12 +9,12 @@ msgstr ""
 #. Heading on the localization credits panel
 msgctxt "locale-credits-title"
 msgid "Localization Credits"
-msgstr ""
+msgstr "Việt hoá bởi"
 
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Vietnamese contributions so far by 777hanh
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr ""
+msgstr "[Thanh (777hanh)](https://github.com/777hanh)"
 
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
@@ -24,7 +24,7 @@ msgstr "Ván gỗ, dăm gai!\nChiếc thùng thật oai!\nTìm khắp bãi cát,
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
-msgstr "Quả nhỏ tròn vo\nLá xanh ẩn náu\nHái vào dễ ợt,\nĐủ đúng mười sáu!" 
+msgstr "Quả nhỏ tròn vo\nLá xanh ẩn náu\nHái vào dễ ợt,\nĐủ đúng mười sáu!"
 
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
