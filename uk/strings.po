@@ -9,12 +9,12 @@ msgstr ""
 #. Heading on the localization credits panel
 msgctxt "locale-credits-title"
 msgid "Localization Credits"
-msgstr ""
+msgstr "Автори локалізації"
 
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Ukrainian contributions so far by MaksymKurny and Phyan
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr ""
+msgstr "Українська локалізація від [ULP:R Team](https://crowdin.com/project/ulp) (підготували [Phyan](https://github.com/Phyan) та [MaksymKurny](https://github.com/MaksymKurny))."
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
