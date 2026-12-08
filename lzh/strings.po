@@ -58,3 +58,8 @@ msgstr "石光熠熠，\n採之甚美。\n欲興其工，\n先覓其器！"
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "其內幽暗，\n昔日高聳。\n試覓吾蹤，\n傾仆橫陳。"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "此戰難勝，\n彈藥甚乏。\n盡覓其彈，\n寒且圓者！"
