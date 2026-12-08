@@ -58,3 +58,8 @@ msgstr "石頭閃閃亮晶晶，\n採集起來真開心！\n不過動手開採�
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "裡頭一片黑漆漆，\n以前站得那麼高。\n快來找我藏哪裡，\n倒下以後橫著躺。"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "這仗怎麼打才好，\n手邊彈藥實在少！\n所有補給快找好，\n冰涼圓球別漏掉！"

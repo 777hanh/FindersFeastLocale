@@ -14,7 +14,7 @@ msgstr "翻譯銘謝"
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Taiwanese Hokkien contributions so far by Richard080481
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr "台語由 [Richard080481](https://richard080481.github.io/) 翻譯。"
+msgstr "台語由 [Richard080481](https://richard080481.github.io/)和 [adai1198](https://kleiforums.com/profile/988803-adai1198/) 翻譯。"
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
@@ -58,3 +58,8 @@ msgstr "石頭閃閃咧發光，\n採起來是真歡喜！\n毋過欲開工進�
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "內面烏暗看袂明，\n進前懸懸徛佇遐。\n來揣我囥佇佗位，\n倒落橫咧佇塗跤。"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "銃子逐粒圓閣冰，\n遮少哪會有夠用？\n趕緊攏總揣轉來，\n準備齊全才安心！"
