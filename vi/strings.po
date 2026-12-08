@@ -6,6 +6,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "Việt hóa bởi"
+
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com)."
+msgstr "[Thanh (777hanh)](https://github.com/777hanh)"
+
 #. Heading on the localization credits panel
 msgctxt "locale-credits-title"
 msgid "Localization Credits"
@@ -24,7 +32,7 @@ msgstr "Ván gỗ, dăm gai!\nChiếc thùng thật oai!\nTìm khắp bãi cát,
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
-msgstr "Quả nhỏ tròn vo\nLá xanh ẩn náu\nHái vào dễ ợt,\nĐủ đúng mười sáu!" 
+msgstr "Quả nhỏ tròn vo\nLá xanh ẩn náu\nHái vào dễ ợt,\nĐủ đúng mười sáu!"
 
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
