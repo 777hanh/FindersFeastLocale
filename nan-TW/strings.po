@@ -62,4 +62,4 @@ msgstr "內面烏暗看袂明，\n進前懸懸徛佇遐。\n來揣我囥佇佗�
 #. snowballs-hint
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
-msgstr "這場按怎拍會贏，\n銃子傷少袂夠用！\n全部攏總揣出來，\n冰冰圓圓彼款物！"
+msgstr "銃子逐粒圓閣冰，\n遮少哪會有夠用？\n趕緊攏總揣轉來，\n準備齊全才安心！"
