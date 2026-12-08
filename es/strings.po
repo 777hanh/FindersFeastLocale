@@ -58,3 +58,8 @@ msgstr "¡Oh, piedras resplandecientes,\nun tesoro divino!\n¡Antes de empezar l
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "Aquí dentro está oscuro;\nantes era tan alto.\nPor favor, averigua dónde estoy,\nde lado tras la caída."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "¡Lucha imposible,\nno es suficiente!\n¡Encuentra toda la munición,\nesa cosa fría y redonda!"
