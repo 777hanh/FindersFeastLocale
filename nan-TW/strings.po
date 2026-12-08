@@ -14,7 +14,7 @@ msgstr "翻譯銘謝"
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Taiwanese Hokkien contributions so far by Richard080481
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr "台語由 [Richard080481](https://richard080481.github.io/) 翻譯。"
+msgstr "台語由 [Richard080481](https://richard080481.github.io/)和 [adai1198](https://kleiforums.com/profile/988803-adai1198/) 翻譯。"
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
