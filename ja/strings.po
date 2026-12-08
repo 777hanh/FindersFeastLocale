@@ -58,3 +58,8 @@ msgstr "ああ、きらめく石よ、\n掘れたらなんてすてき！\nで�
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "なかはまっくら、\nむかしはのっぽ。\nかくれた場所を見つけてね、\nごろんと横になってるよ。"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "これじゃ戦えない、\nぜんぜん足りない！\n弾をぜんぶ見つけよう、\nつめたくて丸いあれを！"
