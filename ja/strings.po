@@ -63,3 +63,8 @@ msgstr "なかはまっくら、\nむかしはのっぽ。\nかくれた場所�
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "これじゃ戦えない、\nぜんぜん足りない！\n弾をぜんぶ見つけよう、\nつめたくて丸いあれを！"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "ああ、ガタガタの板のなかは、\nまっくらすぎるよ。\nあかりをつけてあげて、\nありがとうって言われよう！"
