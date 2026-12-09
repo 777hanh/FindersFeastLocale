@@ -63,3 +63,8 @@ msgstr "Всередині темно,\nКолись ріс увись.\nЯ в �
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "Замало припасів\nДля битви такої!\nЗбери-но всі круглі\nХолодні набої!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
