@@ -9,20 +9,20 @@ msgstr ""
 #. Heading on the localization credits panel
 msgctxt "locale-credits-title"
 msgid "Localization Credits"
-msgstr ""
+msgstr "Авторы перевода"
 
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Russian contributions so far by Azdvaz, Lenbow, FruitShake, Xenonixq, Wanderer97, and MrWinchik
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr ""
+msgstr "Перевод на русский язык выполнен командой [Don't Starve вики](https://dont-starve.fandom.com/ru) и [русификатора для DST](https://steamcommunity.com/sharedfiles/filedetails/?id=1240565842)."
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
-msgstr "Перевод от Klei:"
+msgstr "Переводы от Klei:"
 
 msgctxt "locale-group-community"
 msgid "Community translations:"
-msgstr "Перевод от сообщества:"
+msgstr "Переводы от сообщества:"
 
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
@@ -57,9 +57,9 @@ msgstr "Чтобы добыть блестящий\nИз камня фрагме
 #. spiderlogs-hint
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
-msgstr "Я был высок, но вдруг упал,\nВерхушку, ноги потерял.\nВнутри тут темнота и снег\nДля монстра я теперь ночлег."
+msgstr "Когда-то высокими были,\nНо пали под дланью ветров.\nИ в их опустевших руинах\nОбрёл я свой сумрачный кров."
 
 #. snowballs-hint
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
-msgstr "Бессмысленный бой,\nСнарядов не счесть...\nА нет их, в обрез!\nИщи, где снег есть!"
+msgstr "Жестоки зимние бои,\nИ никакой пощады!\nСреди сугробов отыщи\nХолодные снаряды!"
