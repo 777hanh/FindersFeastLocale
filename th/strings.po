@@ -58,3 +58,13 @@ msgstr "โอ้ เหล่าหินแวววาว\nเก็บเก
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "ข้างในนี้ช่างมืดนัก\nและมันเคยสูงใหญ่ด้วย\nช่วยหาที่ ที่ฉันหลบอยู่\nถูกโค่นแล้ว นอนตะแคงลง"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "เราสู้กันไม่ได้\nของเรามีไม่พอ!\nไปหา "กระสุน" มา\nพวกลูกกลมๆ เย็นๆ!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "ในนี้มืดเกินไป\nไม้กระดานใกล้พังทั้งนั้น\nมาเติมแสงสว่างให้กัน\nเพื่อให้ทุกคนปลาบปลื้ม!"
