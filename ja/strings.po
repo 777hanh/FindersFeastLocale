@@ -62,4 +62,4 @@ msgstr "なかはまっくら、\nむかしはのっぽ。\nかくれた場所�
 #. snowballs-hint
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
-msgstr "戦闘は無理だ、\n弾薬がまったく足りない。\n弾薬をすべて見つけるんだ。\n冷たくて丸いものを全部！"
+msgstr "これじゃ戦えない、\nぜんぜん足りない！\n弾をぜんぶ見つけよう、\nつめたくて丸いあれを！"
