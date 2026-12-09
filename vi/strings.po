@@ -55,3 +55,8 @@ msgstr "Bên trong tối tăm\nXưa từng rất cao\nTìm xem tôi trốn,\nN�
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "Trận chiến khó thắng,\nChẳng thấm vào đâu!\nTìm hết đạn dược,\nThứ lạnh hình cầu!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Bên trong tối om,\nVán ọp ẹp quá.\nThắp sáng chúng lên,\nĐể họ cảm tạ!"
