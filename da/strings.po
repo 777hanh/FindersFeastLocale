@@ -63,3 +63,8 @@ msgstr "Der er så mørkt herinde;\nVær sød at finde mig!\nHvad rakte højt mo
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "Umulig kamp!\nArmer alle mand!\nFind ammunitionen;\nKoldt og rundt vand."
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Der er så mørkt herinde\nmellem vakkelvorne planker.\nTænd lyset i ruderne;\nFå tak i vores tanker!"
