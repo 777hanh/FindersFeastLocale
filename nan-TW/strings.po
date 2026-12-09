@@ -63,3 +63,8 @@ msgstr "內面烏暗看袂明，\n進前懸懸徛佇遐。\n來揣我囥佇佗�
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "銃子逐粒圓閣冰，\n遮少哪會有夠用？\n趕緊攏總揣轉來，\n準備齊全才安心！"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "厝內烏暗看袂明，\n木枋搖來閣搖去。\n咱來恰厝內照光，\n就會共咱講多謝！"
