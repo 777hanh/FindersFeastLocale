@@ -63,3 +63,8 @@ msgstr "裡頭一片黑漆漆，\n以前站得那麼高。\n快來找我藏哪�
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "這仗怎麼打才好，\n手邊彈藥實在少！\n所有補給快找好，\n冰涼圓球別漏掉！"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "屋裡太暗看不清，\n木板老舊晃不停。\n幫忙把它們照亮，\n就能換來感謝聲！"
