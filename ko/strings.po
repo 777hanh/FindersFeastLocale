@@ -63,3 +63,8 @@ msgstr "이 안은 어두워,\n한때는 아주 높이 솟아 있었지.\n내가
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "이래선 싸울 수 없어,\n탄약이 턱없이 부족해!\n탄약을 모두 찾아와,\n차갑고 동그란 그걸!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "안은 너무 어두워,\n오, 이 삐걱대는 널빤지들.\n환하게 밝혀 주자,\n모두에게 감사 인사를 받도록!"
