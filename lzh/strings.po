@@ -63,3 +63,8 @@ msgstr "其內幽暗，\n昔日高聳。\n試覓吾蹤，\n傾仆橫陳。"
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "此戰難勝，\n彈藥甚乏。\n盡覓其彈，\n寒且圓者！"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "其內昏暗，\n板壁搖搖。\n為之照明，\n以博其謝！"
