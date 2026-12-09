@@ -63,3 +63,8 @@ msgstr "Ici, il fait sombre\nEt fut un temps, c'était si grand\nS'il te plait t
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "Bataille impossible,\nVraiment pas assez!\nTrouvez toutes les munitions,\nces trucs ronds et froids!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Trop sombre à l'intérieur,\nde ces vieilles planches.\nAllumons-les,\npour recevoir leur reconnaissance!"
