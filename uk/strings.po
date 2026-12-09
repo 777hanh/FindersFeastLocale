@@ -67,4 +67,4 @@ msgstr "Замало припасів\nДля битви такої!\nЗбери
 #. pighouses-hint
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
-msgstr "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "У хатках стареньких\nТемніють віконця.\nХай в кожній засяє\nПо крапельці сонця!"
