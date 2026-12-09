@@ -62,7 +62,7 @@ msgstr "ข้างในนี้ช่างมืดนัก\nและม�
 #. snowballs-hint
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
-msgstr "เราสู้กันไม่ได้\nของเรามีไม่พอ!\nไปหา "กระสุน" มา\nพวกลูกกลมๆ เย็นๆ!"
+msgstr "เราสู้กันไม่ได้\nของเรามีไม่พอ!\nไปหา \"กระสุน\" มา\nพวกลูกกลมๆ เย็นๆ!"
 
 #. pighouses-hint
 msgctxt "pighouses-hint"
