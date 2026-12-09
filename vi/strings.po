@@ -50,3 +50,8 @@ msgstr "Ôi đá lấp lánh,\nKhai thác tuyệt thay!\nTrước lúc làm vi�
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "Bên trong tối tăm\nXưa từng rất cao\nTìm xem tôi trốn,\nNằm ngang ngã nhào."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "Trận chiến khó thắng,\nChẳng thấm vào đâu!\nTìm hết đạn dược,\nThứ lạnh hình cầu!"
