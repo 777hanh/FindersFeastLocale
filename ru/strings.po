@@ -63,3 +63,8 @@ msgstr "Когда-то высокими были,\nНо пали под дла�
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "Жестоки зимние бои,\nИ никакой пощады!\nСреди сугробов отыщи\nХолодные снаряды!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Внутри темнота\nВ этих шатких стенах.\nДобавим огня —\nбудет «хрю» на устах!"
