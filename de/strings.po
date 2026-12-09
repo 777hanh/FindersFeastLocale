@@ -58,3 +58,13 @@ msgstr "Oh glitzernde Steine,\nzum Ernten, göttlich!\nBevor die Arbeit beginnen
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "Hier drin ist es dunkel\nUnd es war einst so groß\nBitte finde mein Versteck,\nsquerliegend seit dem Sturz."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "Unmöglicher Kampf,\nnicht annähernd genug!\nFinde all die Munition,\ndas kalte, runde Zeug!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Innen ist es zu dunkel,\noh diese klapprigen Planken.\nLass uns sie erleuchten,\num all ihren Dank zu ernten!"
