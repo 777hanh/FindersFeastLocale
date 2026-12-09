@@ -63,3 +63,8 @@ msgstr "Unutra je mrak i tmina,\na uzdizalo se do visina!\nNađi gde se krijem t
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "Bitka je ova nerealna,\nni trunku prikladna!\nGde je municija fatalna,\ntako okrugla i hladna?"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Unutra je mrak i suvišan,\ndaske su predmet potrošan!\nSve ih osvetlimo sada,\nzahvalnost nam je nagrada!"
