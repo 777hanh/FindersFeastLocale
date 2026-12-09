@@ -55,3 +55,8 @@ msgstr "Burası pek karanlık,\neskiden boyu göğe ererdi.\nSaklandığım yeri
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "İmkânsız bu kavga,\ncephanemiz az mı az!\nBul hepsini, ne varsa\nsoğuk, yuvarlak, bembeyaz!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Kapkaranlık içleri,\nderme çatma bu evler.\nYakalım ışıklarını,\nbize teşekkür etsinler!"
