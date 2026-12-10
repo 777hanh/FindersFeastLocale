@@ -68,3 +68,8 @@ msgstr "Жестоки зимние бои,\nИ никакой пощады!\nС
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Внутри темнота\nВ этих шатких стенах.\nДобавим огня —\nбудет «хрю» на устах!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Трудяги и просто умнички\nВ чёрно-желтых курточках.\nУ домикова больших снуют,\nВ ПАРЕ песенки поют!"
