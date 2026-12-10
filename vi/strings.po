@@ -60,3 +60,8 @@ msgstr "Trận chiến khó thắng,\nChẳng thấm vào đâu!\nTìm hết đ�
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Bên trong tối om,\nVán ọp ẹp quá.\nThắp sáng chúng lên,\nĐể họ cảm tạ!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Ngăn nắp và ngọt ngào!\nCam đen, cánh rộn ràng!\nỞ tổ ong to nhất,\nĐưa một đôi hát vang!"
