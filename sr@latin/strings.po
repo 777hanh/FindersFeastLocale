@@ -68,3 +68,8 @@ msgstr "Bitka je ova nerealna,\nni trunku prikladna!\nGde je municija fatalna,\n
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Unutra je mrak i suvišan,\ndaske su predmet potrošan!\nSve ih osvetlimo sada,\nzahvalnost nam je nagrada!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Organizovane i slatkaste!\nKrilate, crno-narandžaste!\nKod saća najvećih,\ndovedi duet da peva stih!"

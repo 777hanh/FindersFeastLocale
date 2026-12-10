@@ -68,3 +68,8 @@ msgstr "Битка је ова нереална,\nни трунку прикла
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Унутра је мрак и сувишан,\nдаске су предмет потрошан!\nСве их осветлимо сада,\nзахвалност нам је награда!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Организоване и слаткасте!\nКрилате, црно-наранџасте!\nКод саћа највећих,\nдоведи дует да пева стих!"
