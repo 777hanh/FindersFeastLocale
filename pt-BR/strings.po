@@ -72,4 +72,4 @@ msgstr "Por dentro, é tudo escuro,\ncom tábuas rangentes.\nVamos acender as lu
 #. beehives-hint
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
-msgstr "Organizado e doce!\nEssas asas! Laranja e preto!\nNo maior dos favos,\ntraga um dueto!"
+msgstr "Organizadas e doces!\nEssas asas! Laranja e preto!\nNos maiores favos,\ntraga um dueto!"
