@@ -74,6 +74,6 @@ msgstr "Túl sötét van bent,\nÓ, de rozoga deszkák.\nHozzunk fényt az élet
 #. beehives-hint
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
-msgstr "Gondosak és édesek!\nNarancssárgák, feketék és szárnyalnak.\nkeríts éneklő párosokat!\na Legnagyobb lépekhez."
+msgstr "Gondosak és édesek!\nNarancssárgák, feketék és szárnyalnak.\nKeríts egy éneklő párost\na legnagyobb lépekhez!"
 
 
