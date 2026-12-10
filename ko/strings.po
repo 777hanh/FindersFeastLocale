@@ -68,3 +68,8 @@ msgstr "이래선 싸울 수 없어,\n탄약이 턱없이 부족해!\n탄약을 
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "안은 너무 어두워,\n오, 이 삐걱대는 널빤지들.\n환하게 밝혀 주자,\n모두에게 감사 인사를 받도록!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "질서정연하고 달콤해!\n주황색과 검은색, 그리고 날개!\n가장 큰 벌집으로,\n노래할 둘을 데려와!"

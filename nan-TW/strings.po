@@ -68,3 +68,8 @@ msgstr "銃子逐粒圓閣冰，\n遮少哪會有夠用？\n趕緊攏總揣轉�
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "厝內烏暗看袂明，\n木枋搖來閣搖去。\n咱來恰厝內照光，\n就會共咱講多謝！"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "有條有理閣甜甜，\n柑仔色烏色閣有翅！\n去到上大的蜂岫，\n帶兩隻來鬥唱歌！"
