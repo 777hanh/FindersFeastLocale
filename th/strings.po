@@ -68,3 +68,8 @@ msgstr "เราสู้กันไม่ได้\nของเรามี�
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "ในนี้มืดเกินไป\nไม้กระดานใกล้พังทั้งนั้น\nมาเติมแสงสว่างให้กัน\nเพื่อให้ทุกคนปลาบปลื้ม!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "ช่างหวานและเป็นระเบียบ!\nทั้งสีส้ม ทั้งสีดำ และปีกพวกนั้น!\nณ จุดที่รวงใหญ่ที่สุด\nจงนำพาคู่หนึ่งมาขับร้อง!"
