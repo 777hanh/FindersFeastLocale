@@ -68,3 +68,8 @@ msgstr "これじゃ戦えない、\nぜんぜん足りない！\n弾をぜん�
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "ああ、ガタガタの板のなかは、\nまっくらすぎるよ。\nあかりをつけてあげて、\nありがとうって言われよう！"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "規律正しい、あまいもの！\n黄色と黒とその羽と！\nいちばん大きな巣のとこで、\n2匹呼びだして歌わせよう！"
