@@ -68,3 +68,8 @@ msgstr "Замало припасів\nДля битви такої!\nЗбери
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Рипучі хатинки\nПітьма огортає.\nЗасвітим віконця —\nХай дяка лунає!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Працьовиті крильця!\nЖовті з чорним тільця!\nВулик великий знайдіть,\nХай там двійко дзижчить!"
