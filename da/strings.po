@@ -68,3 +68,9 @@ msgstr "Umulig kamp!\nArmer alle mand!\nFind ammunitionen;\nKoldt og rundt vand.
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Der er så mørkt herinde\nmellem vakkelvorne planker.\nTænd lyset i ruderne;\nFå tak i vores tanker!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Organiserede og søde,\nI de største fine stader!\nAf de orange og sorte,\nBring en duo til sladder!"
+
