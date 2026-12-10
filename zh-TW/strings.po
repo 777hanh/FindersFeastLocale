@@ -68,3 +68,8 @@ msgstr "這仗怎麼打才好，\n手邊彈藥實在少！\n所有補給快找�
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "屋裡太暗看不清，\n木板老舊晃不停。\n幫忙把它們照亮，\n就能換來感謝聲！"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "分工有序又香甜，\n橘黑相間翅膀搧！\n找到最大的蜂巢，\n帶上一對來合唱！"
