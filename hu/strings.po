@@ -71,5 +71,9 @@ msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Túl sötét van bent,\nÓ, de rozoga deszkák.\nHozzunk fényt az életükbe,\nhogy kiérdemeljük hálájukat!"
 
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Gondosak és édesek!\nNarancssárgák, feketék és szárnyalnak.\nKeríts egy éneklő párost\na legnagyobb lépekhez!"
 
 
