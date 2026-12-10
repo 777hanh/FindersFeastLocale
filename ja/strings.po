@@ -72,4 +72,4 @@ msgstr "ああ、ガタガタの板のなかは、\nまっくらすぎるよ。\
 #. beehives-hint
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
-msgstr "規律正しい、あまいもの！\n黄色と黒とその羽と！\n大きな巣のところで、\n2匹呼びだして歌わせよう！"
+msgstr "規律正しい、あまいもの！\n黄色と黒とその羽と！\nいちばん大きな巣のとこで、\n2匹呼びだして歌わせよう！"
