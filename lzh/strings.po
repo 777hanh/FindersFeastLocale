@@ -68,3 +68,8 @@ msgstr "此戰難勝，\n彈藥甚乏。\n盡覓其彈，\n寒且圓者！"
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "其內昏暗，\n板壁搖搖。\n為之照明，\n以博其謝！"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "井然甘美，\n橘黑有翅。\n至彼巨巢，\n攜雙共歌！"
