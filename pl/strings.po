@@ -68,3 +68,8 @@ msgstr "Nie wygrasz tej bitwy,\nGdy amunicji brakuje!\nZbierz wszystkie zimne ku
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "W domkach z rozklekotanych desek\nCiemność panuje nieznośna!\nRozświetlmy ich wnętrza,\nNiech wdzięczność będzie radosna!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Zgrane, słodkie i skrzydlate!\nW pomarańczowo-czarne pasy odziane!\nPrzy największym plastrze miodu,\nNiech zaśpiewają w duecie zgranym!"
