@@ -60,3 +60,8 @@ msgstr "İmkânsız bu kavga,\ncephanemiz az mı az!\nBul hepsini, ne varsa\nso�
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Kapkaranlık içleri,\nderme çatma bu evler.\nYakalım ışıklarını,\nbize teşekkür etsinler!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Hem düzenli hem tatlı!\nTuruncu, siyah, o kanatlar!\nEn büyük peteklere\nikişer götür, başlasın şarkılar!"
