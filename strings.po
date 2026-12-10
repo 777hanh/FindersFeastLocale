@@ -58,3 +58,8 @@ msgstr "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold a
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
