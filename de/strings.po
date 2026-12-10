@@ -72,4 +72,4 @@ msgstr "Innen ist es zu dunkel,\noh diese klapprigen Planken.\nLass uns sie erle
 #. beehives-hint
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
-msgstr "Organisiert und süß!\nOrange, schwarz, und diese Flügel!\nBei der größten Wabe,\nsingen sie ein Duett!"
+msgstr "Organisiert und süß!\nOrange, schwarz, und diese Flügel!\nBei der größten Wabe,\nlass sie ein Duett singen!"
