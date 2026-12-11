@@ -73,3 +73,8 @@ msgstr "其內昏暗，\n板壁搖搖。\n為之照明，\n以博其謝！"
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "井然甘美，\n橘黑有翅。\n至彼巨巢，\n攜雙共歌！"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "澤中群怪，\n具鰭善噬。\n共整其列，\n使之直立！"
