@@ -77,4 +77,4 @@ msgstr "Организоване и слаткасте!\nКрилате, црн�
 #. standingmerms-hint
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
-msgstr "Мочварних ли створова,\nпераја гризу њихова!\nУредимо их итекако\nи усправимо некако!"
+msgstr "Мочварних ли створова,\nпераја гризу њихова!\nУредимо их и те како\nи усправимо некако!"
