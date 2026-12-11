@@ -73,3 +73,8 @@ msgstr "Unutra je mrak i suvišan,\ndaske su predmet potrošan!\nSve ih osvetlim
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "Organizovane i slatkaste!\nKrilate, crno-narandžaste!\nKod saća najvećih,\ndovedi duet da peva stih!"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "Močvarnih li stvorova,\nperaja grizu njihova!\nUredimo ih itekako\ni uspravimo nekako!"
