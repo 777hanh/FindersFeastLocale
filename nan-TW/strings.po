@@ -57,7 +57,7 @@ msgstr "石頭閃閃咧發光，\n採起來是真歡喜！\n毋過欲開工進�
 #. spiderlogs-hint
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
-msgstr "內面烏暗看袂明，\n進前懸懸徛佇遐。\n來揣我囥佇佗位，\n倒落橫咧佇塗跤。"
+msgstr "內面烏暗看袂明，\n進前懸懸站佇遐。\n來揣我囥佇佗位，\n倒落橫咧佇塗跤。"
 
 #. snowballs-hint
 msgctxt "snowballs-hint"
@@ -73,3 +73,8 @@ msgstr "厝內烏暗看袂明，\n木枋搖來閣搖去。\n咱來恰厝內照�
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "有條有理閣甜甜，\n柑仔色烏色閣有翅！\n去到上大的蜂岫，\n帶兩隻來鬥唱歌！"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "蹛佇湳地的怪物，\n規身魚翅閣會咬！\n做伙共伊排予齊，\n予伊逐隻站予直！"
