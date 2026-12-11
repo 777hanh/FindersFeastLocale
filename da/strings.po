@@ -74,3 +74,7 @@ msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "Organiserede og søde,\nI de største fine stader!\nAf de orange og sorte,\nBring en duo til sladder!"
 
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "De væsner i mosen\nMed finner og bid.\nKom, organiser dem;\nStå op og vis flid!"
