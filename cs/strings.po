@@ -62,7 +62,7 @@ msgstr "Než můj úkryt na zem spadl,\nbýval v lese vysoký,\nteď je v něm j
 #. snowballs-hint
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
-msgstr "Studená munice\nstak bílá a čistá,\najdi jí nejvíce\na výhra je jistá!"
+msgstr "Studená munice\ntak bílá a čistá,\nnajdi jí nejvíce\na výhra je jistá!"
 
 #. pighouses-hint
 msgctxt "pighouses-hint"
