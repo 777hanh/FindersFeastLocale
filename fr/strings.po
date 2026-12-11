@@ -68,3 +68,13 @@ msgstr "Bataille impossible,\nVraiment pas assez!\nTrouvez toutes les munitions,
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Trop sombre à l'intérieur,\nde ces vieilles planches.\nAllumons-les,\npour recevoir leur reconnaissance!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Doux et organiser!\nOrange, noir, et ces ailes!\nAux plus grand rayons,\nramène un duo pour chanter!"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "Ces trucs boueux,\nque des nageoires, et des dents!\nOrganisons-les,\net redressons-les!"
