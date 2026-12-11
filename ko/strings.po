@@ -6,6 +6,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "번역 크레딧"
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Korean contributions so far by Richard080481
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr "한국어 번역: [Richard080481](https://richard080481.github.io/)."
+
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
 msgstr "Klei 공식 번역:"
@@ -48,3 +58,18 @@ msgstr "오, 반짝이는 돌들!\n캐내면 정말 멋지겠네!\n하지만 일
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "이 안은 어두워,\n한때는 아주 높이 솟아 있었지.\n내가 어디 숨었는지 찾아줘,\n쓰러져 옆으로 누운 그 안에!"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "이래선 싸울 수 없어,\n탄약이 턱없이 부족해!\n탄약을 모두 찾아와,\n차갑고 동그란 그걸!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "안은 너무 어두워,\n오, 이 삐걱대는 널빤지들.\n환하게 밝혀 주자,\n모두에게 감사 인사를 받도록!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "질서정연하고 달콤해!\n주황색과 검은색, 그리고 날개!\n가장 큰 벌집으로,\n노래할 둘을 데려와!"

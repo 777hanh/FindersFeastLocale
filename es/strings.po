@@ -6,6 +6,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "Créditos de traducciones"
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Spanish contributions so far by Bombobbit and CarlosRojasCu
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr "Español por [CarlosRojasCu](https://github.com/CarlosRojasCu) y [Bombobbit](https://github.com/Bombobbit)."
+
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
 msgstr "Traducciones de Klei:"
@@ -42,4 +52,19 @@ msgstr "¡Una casita dulce,\nrepleta de golosinas!\n¡No hace falta ser maleduca
 #. goldveins-hint
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
-msgstr "¡Oh, piedras resplandecientes,\nun tesoro divino!\n¡Antes de empezar la labor,\nuna herramienta hemos de encontrar!"
+msgstr "¡Oh, piedras resplandecientes,\nun tesoro divino!\n¡Antes de empezar la labor,\nuna herramienta debo de encontrar!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Aquí dentro está oscuro;\nantes era tan alto.\nPor favor, averigua dónde estoy,\nde lado tras la caída."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "¡Lucha imposible,\nno es suficiente!\n¡Encuentra toda la munición,\nesa cosa fría y redonda!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Demasiada oscuridad ahí dentro,\nentre esas tablas destartaladas\n¡Vamos a iluminarlos,\npara ganarnos su agradecimiento!"

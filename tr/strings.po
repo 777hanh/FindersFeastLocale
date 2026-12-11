@@ -6,6 +6,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "Çeviride Emeği Geçenler"
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Turkish contributions so far by anilbeter
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr "Türkçe çeviri: [anilbeter](https://github.com/anilbeter)."
+
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
@@ -35,3 +45,23 @@ msgstr "Şeker gibi minik bir ev,\njelibonlar sarmış çatıyı!\nKaba olmaya g
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Ah, ışıl ışıl taşlar,\nhepsini kazmalı!\nİşe koyulmadan önce,\nbir alet bulmalı!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Burası pek karanlık,\neskiden boyu göğe ererdi.\nSaklandığım yeri bul,\ndevrilip yana düşeli beri."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "İmkânsız bu kavga,\ncephanemiz az mı az!\nBul hepsini, ne varsa\nsoğuk, yuvarlak, bembeyaz!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Kapkaranlık içleri,\nderme çatma bu evler.\nYakalım ışıklarını,\nbize teşekkür etsinler!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Hem düzenli hem tatlı!\nTuruncu, siyah, o kanatlar!\nEn büyük peteklere\nikişer götür, başlasın şarkılar!"

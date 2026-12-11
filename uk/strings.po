@@ -6,6 +6,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "Автори локалізації"
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Ukrainian contributions so far by MaksymKurny and Phyan
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr "Українська локалізація від [ULP:R Team](https://crowdin.com/project/ulp) (підготували [Phyan](https://github.com/Phyan) та [Godless](https://github.com/MaksymKurny))."
+
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
 msgstr "Офіційні переклади Klei:"
@@ -43,3 +53,23 @@ msgstr "Солодкі хатинки —\nЦукерковий рай!\nУ ко
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Блискуче каміння\nВже час добувати!\nТа спершу знаряддя\nНам слід відшукати!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Всередині темно,\nКолись ріс увись.\nЯ в ньому сховався,\nБо той поваливсь."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "Замало припасів\nДля битви такої!\nЗбери-но всі круглі\nХолодні набої!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Рипучі хатинки\nПітьма огортає.\nЗасвітим віконця —\nХай дяка лунає!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Працьовиті крильця!\nЖовті з чорним тільця!\nВулик великий знайдіть,\nХай там двійко дзижчить!"

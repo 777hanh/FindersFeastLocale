@@ -6,6 +6,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "Việt hoá bởi"
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Vietnamese contributions so far by 777hanh
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr "[Thanh (777hanh)](https://github.com/777hanh)"
+
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
@@ -14,7 +24,7 @@ msgstr "Ván gỗ, dăm gai!\nChiếc thùng thật oai!\nTìm khắp bãi cát,
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
-msgstr "Quả nhỏ tròn vo\nLá xanh ẩn náu\nHái vào dễ ợt,\nĐủ đúng mười sáu!" 
+msgstr "Quả nhỏ tròn vo\nLá xanh ẩn náu\nHái vào dễ ợt,\nĐủ đúng mười sáu!"
 
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
@@ -35,3 +45,23 @@ msgstr "Nhà nhỏ ngọt ngào,\nKẹo dẻo vô ngần!\nChớ nên thô lỗ,
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Ôi đá lấp lánh,\nKhai thác tuyệt thay!\nTrước lúc làm việc,\nTìm công cụ ngay!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Bên trong tối tăm\nXưa từng rất cao\nTìm xem tôi trốn,\nNằm ngang ngã nhào."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "Trận chiến khó thắng,\nChẳng thấm vào đâu!\nTìm hết đạn dược,\nThứ lạnh hình cầu!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Bên trong tối om,\nVán ọp ẹp quá.\nThắp sáng chúng lên,\nĐể họ cảm tạ!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Ngăn nắp và ngọt ngào!\nCam đen, cánh rộn ràng!\nỞ tổ ong to nhất,\nĐưa một đôi hát vang!"

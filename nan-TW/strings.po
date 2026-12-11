@@ -6,6 +6,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "翻譯銘謝"
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Taiwanese Hokkien contributions so far by Richard080481
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr "台語由 [Richard080481](https://richard080481.github.io/)和 [adai1198](https://kleiforums.com/profile/988803-adai1198/) 翻譯。"
+
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
 msgstr "Klei 官方翻譯："
@@ -48,3 +58,18 @@ msgstr "石頭閃閃咧發光，\n採起來是真歡喜！\n毋過欲開工進�
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "內面烏暗看袂明，\n進前懸懸徛佇遐。\n來揣我囥佇佗位，\n倒落橫咧佇塗跤。"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "銃子逐粒圓閣冰，\n遮少哪會有夠用？\n趕緊攏總揣轉來，\n準備齊全才安心！"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "厝內烏暗看袂明，\n木枋搖來閣搖去。\n咱來恰厝內照光，\n就會共咱講多謝！"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "有條有理閣甜甜，\n柑仔色烏色閣有翅！\n去到上大的蜂岫，\n帶兩隻來鬥唱歌！"

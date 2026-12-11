@@ -6,6 +6,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "Crédits de localisation"
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. French contributions so far by Stomiidaea
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr "Français par Stomii"
+
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
 msgstr "Traductions de Klei:"
@@ -43,3 +53,18 @@ msgstr "Un doux petit foyer,\ngelée en abondance!\nPas besoin d'être brusque,\
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Oh, pierres scintillantes,\nà récupérer, divin!\nAvant de commencer,\nUn outil nous devons trouver!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Ici, il fait sombre\nEt fut un temps, c'était si grand\nS'il te plait trouve où je me cache,\nen oblique à cause de la chute."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "Bataille impossible,\nVraiment pas assez!\nTrouvez toutes les munitions,\nces trucs ronds et froids!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Trop sombre à l'intérieur,\nde ces vieilles planches.\nAllumons-les,\npour recevoir leur reconnaissance!"

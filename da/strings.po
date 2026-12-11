@@ -6,6 +6,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "Anerkendelse af oversættelser"
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Danish contributions so far by rikkeblom
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr "Dansk oversat af [Rikke Blom](https://github.com/rikkeblom)"
+
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
 msgstr "Oversættelser fra Klei:"
@@ -43,3 +53,24 @@ msgstr "Et sødt lille hjem\ndekoreret med slik!\nBank høfligt på dørene;\ngi
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Glitrende metal\nFra sten vi skal vinde!\nFør arbejdet kan begynde\nEt værktøj vi må finde!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Der er så mørkt herinde;\nVær sød at finde mig!\nHvad rakte højt mod himlen,\nEr faldet på din vej."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "Umulig kamp!\nArmer alle mand!\nFind ammunitionen;\nKoldt og rundt vand."
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Der er så mørkt herinde\nmellem vakkelvorne planker.\nTænd lyset i ruderne;\nFå tak i vores tanker!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Organiserede og søde,\nI de største fine stader!\nAf de orange og sorte,\nBring en duo til sladder!"
+

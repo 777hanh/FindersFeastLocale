@@ -6,13 +6,23 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "Авторы перевода"
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Russian contributions so far by Azdvaz, Lenbow, FruitShake, Xenonixq, Wanderer97, and MrWinchik
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr "Перевод на русский язык выполнен командой [Don't Starve вики](https://dont-starve.fandom.com/ru) и [русификатора для DST](https://steamcommunity.com/sharedfiles/filedetails/?id=1240565842)."
+
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
-msgstr "Перевод от Klei:"
+msgstr "Переводы от Klei:"
 
 msgctxt "locale-group-community"
 msgid "Community translations:"
-msgstr "Перевод от сообщества:"
+msgstr "Переводы от сообщества:"
 
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
@@ -43,3 +53,24 @@ msgstr "Стоит тут городишко\nИз сладеньких доми
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Чтобы добыть блестящий\nИз камня фрагмент,\nПридётся подходящий\nДостать инструмент!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "Когда-то высокими были,\nНо пали под дланью ветров.\nИ в их опустевших руинах\nОбрёл я свой сумрачный кров."
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "Жестоки зимние бои,\nИ никакой пощады!\nСреди сугробов отыщи\nХолодные снаряды!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Внутри темнота\nВ этих шатких стенах.\nДобавим огня —\nбудет «хрю» на устах!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Трудяги и просто умнички\nВ чёрно-желтых курточках.\nВ домиках БОЛЬШИХ живут!\nИ только ПАРАМИ поют!"
+

@@ -6,6 +6,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "翻譯人員"
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Traditional Chinese (Taiwan) contributions so far by Richard080481
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr "繁體中文（台灣）翻譯：[Richard080481](https://richard080481.github.io/)。"
+
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
 msgstr "Klei 官方翻譯："
@@ -48,3 +58,18 @@ msgstr "石頭閃閃亮晶晶，\n採集起來真開心！\n不過動手開採�
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "裡頭一片黑漆漆，\n以前站得那麼高。\n快來找我藏哪裡，\n倒下以後橫著躺。"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "這仗怎麼打才好，\n手邊彈藥實在少！\n所有補給快找好，\n冰涼圓球別漏掉！"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "屋裡太暗看不清，\n木板老舊晃不停。\n幫忙把它們照亮，\n就能換來感謝聲！"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "分工有序又香甜，\n橘黑相間翅膀搧！\n找到最大的蜂巢，\n帶上一對來合唱！"

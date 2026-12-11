@@ -6,6 +6,16 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
+#. Heading on the localization credits panel
+msgctxt "locale-credits-title"
+msgid "Localization Credits"
+msgstr "เครดิตผู้แปล"
+
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Thai contributions so far by Ilaskus
+msgctxt "locale-credits-text"
+msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
+msgstr "แปลภาษาไทยโดย [Ilaskus](https://github.com/ilaskus)"
+
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
 msgstr "ภาษาที่แปลโดย Klei:"
@@ -43,3 +53,23 @@ msgstr "บ้านเล็กๆ อันแสนหวาน\nเต็ม
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "โอ้ เหล่าหินแวววาว\nเก็บเกี่ยวได้ วิเศษนัก!\nก่อนจะลงมือทำงาน\nเราต้องหาเครื่องมือก่อน!"
+
+#. spiderlogs-hint
+msgctxt "spiderlogs-hint"
+msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
+msgstr "ข้างในนี้ช่างมืดนัก\nและมันเคยสูงใหญ่ด้วย\nช่วยหาที่ ที่ฉันหลบอยู่\nถูกโค่นแล้ว นอนตะแคงลง"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "เราสู้กันไม่ได้\nของเรามีไม่พอ!\nไปหา \"กระสุน\" มา\nพวกลูกกลมๆ เย็นๆ!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "ในนี้มืดเกินไป\nไม้กระดานใกล้พังทั้งนั้น\nมาเติมแสงสว่างให้กัน\nเพื่อให้ทุกคนปลาบปลื้ม!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "ช่างหวานและเป็นระเบียบ!\nทั้งสีส้ม ทั้งสีดำ และปีกพวกนั้น!\nณ จุดที่รวงใหญ่ที่สุด\nจงนำพาคู่หนึ่งมาขับร้อง!"
