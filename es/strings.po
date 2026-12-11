@@ -73,3 +73,8 @@ msgstr "Demasiada oscuridad ahí dentro,\nentre esas tablas destartaladas\n¡Vam
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "¡Organizadas y dulces!\n¡Naranja, negro y esas alas!\n¡En los panales más grandes,\ntrae los dúos a cantar!"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "¡Esas criaturas de los pantanos,\ntodo aletas y mordiscos!\n¡Vamos a organizarlas\ny a ponerlas bien erguidas!"
