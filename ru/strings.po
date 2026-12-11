@@ -74,3 +74,7 @@ msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "Трудяги и просто умнички\nВ чёрно-желтых курточках.\nВ домиках БОЛЬШИХ живут!\nИ только ПАРАМИ поют!"
 
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "Те болотные твари,\nв чешуе и с клыками!\nВсех построим мы в ряд —\nпусть стоят прямо сами!"
