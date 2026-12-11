@@ -68,3 +68,8 @@ msgstr "¡Lucha imposible,\nno es suficiente!\n¡Encuentra toda la munición,\ne
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Demasiada oscuridad ahí dentro,\nentre esas tablas destartaladas\n¡Vamos a iluminarlos,\npara ganarnos su agradecimiento!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "¡Organizadas y dulces!\n¡Naranja, negro y esas alas!\n¡En los panales más grandes,\ntrae los dúos a cantar!"
