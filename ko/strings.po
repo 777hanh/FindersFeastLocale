@@ -73,3 +73,8 @@ msgstr "안은 너무 어두워,\n오, 이 삐걱대는 널빤지들.\n환하게
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "질서정연하고 달콤해!\n주황색과 검은색, 그리고 날개!\n가장 큰 벌집으로,\n노래할 둘을 데려와!"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "늪에 사는 저 녀석들,\n지느러미를 달고 덥석 물지!\n모두 가지런히 정리해서,\n똑바로 세워 주자!"
