@@ -6,15 +6,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#. Heading on the localization credits panel
 msgctxt "locale-credits-title"
 msgid "Localization Credits"
-msgstr ""
+msgstr "Autori delle traduzioni"
 
-#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Italian contributions so far by titanmaster96 and stardust2026
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr ""
+msgstr "Traduzione italiana a cura di [Andrea Pietrocola](https://github.com/titanmaster96)."
 
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
@@ -50,3 +48,18 @@ msgstr "Pietre lucenti, dal bagliore dorato,\nche bel tesoro avete scovato!\nMa 
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "Nel buio di un tronco mi sono nascosto,\nun tempo era alto, ora giace al suo posto.\nCaduto a terra, non più in piedi,\ncerca al suo interno e scopri cosa vedi!"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "La battaglia è dura da affrontare,\ncon così poco da lanciare!\nCercate ogni sfera gelata,\nper avere una scorta adeguata!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Tra assi di legno malandate,\nle casette son poco illuminate!\nFate luce per tutti gli abitanti,\nche vi ringrazieranno tutti quanti!"
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Dolci e operose, con le ali vibranti,\ndi nero e arancio son tutte eleganti!\nPresso il favo più grande, senza esitare,\nportatene due insieme a cantare!"
