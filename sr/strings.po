@@ -72,7 +72,7 @@ msgstr "Унутра је мрак и сувишан,\nдаске су пред�
 #. beehives-hint
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
-msgstr "Организоване и слаткасте!\nКрилате, црно-наранџасте!\nКод саћа највећих,\nдоведи дует да пева стих!"
+msgstr "Организоване и слаткасте!\nКрилате, црно-наранџасте!\nКод сâћа највећих,\nдоведи дует да пева стих!"
 
 #. standingmerms-hint
 msgctxt "standingmerms-hint"
