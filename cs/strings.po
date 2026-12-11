@@ -9,12 +9,12 @@ msgstr ""
 #. Heading on the localization credits panel
 msgctxt "locale-credits-title"
 msgid "Localization Credits"
-msgstr "Do češtiny přeložili:"
+msgstr "Český překlad"
 
-#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Czech contributions so far: don-Vito-Volfatti and stardust2026
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Czech contributions so far: don-Vito-Volfatti (1-2,4th edit,5+) and stardust2026 (3rd clue +4th clue's foundation)
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr "[don-Vito-Volfatti](https://github.com/don-Vito-Volfatti)\n[stardust2026](https://github.com/stardust2026)"
+msgstr "[don-Vito-Volfatti](https://github.com/don-Vito-Volfatti)"
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
@@ -58,3 +58,18 @@ msgstr "Popadni náčiní\na začni těžit\nblyštivé kameny\nnež začne sně
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "Než můj úkryt na zem spadl,\nbýval v lese vysoký,\nteď je v něm jen tma a zima,\njá vím, kde jsem - víš to ty?"
+
+#. snowballs-hint
+msgctxt "snowballs-hint"
+msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
+msgstr "Studená munice\ntak bílá a čistá,\nnajdi jí nejvíce\na výhra je jistá!"
+
+#. pighouses-hint
+msgctxt "pighouses-hint"
+msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
+msgstr "Potemnělá stavení,\nkterým prkna vržou,\ns trochou světla mnohem lépe\nvypadati můžou."
+
+#. beehives-hint
+msgctxt "beehives-hint"
+msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
+msgstr "Ty největší úly přece\nnejlepší maj včely,\nve dvou se to lépe táhne,\nv tom je úspěch celý."
