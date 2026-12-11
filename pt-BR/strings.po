@@ -73,3 +73,8 @@ msgstr "Por dentro, é tudo escuro,\ncom tábuas rangentes.\nVamos acender as lu
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "Organizadas e doces!\nEssas asas! Laranja e preto!\nNos maiores favos,\ntraga um dueto!"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "Aquelas coisas tão do brejo,\nsó barbatanas e dentadas!\nVamos todos pôr ordem nelas\ne deixá-las de pé, arrumadas!"
