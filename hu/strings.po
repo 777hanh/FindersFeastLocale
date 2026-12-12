@@ -84,8 +84,7 @@ msgstr "Azok a legmocsarasabb lények,\ncsupa uszony és éles fogak!\nSzervezz�
 #. sleepinghounds-hint
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
-msgstr 
-"Legnedvesebb orrocska,\nS a legélesebb szemfogak,\nKeresed meg azokat.\nkiknek altató dalt játszottak!"
+msgstr "Legnedvesebb orrocska,\nS a legélesebb szemfogak,\nKeresed meg azokat.\nkiknek altató dalt játszottak!"
 
 
 
