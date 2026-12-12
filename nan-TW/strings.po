@@ -77,4 +77,9 @@ msgstr "有條有理閣甜甜，\n柑仔色烏色閣有翅！\n去到上大的�
 #. standingmerms-hint
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
-msgstr "蹛佇湳地的怪物，\n規身魚翅閣會咬！\n做伙共伊排予齊，\n予伊逐隻站予直！"
+msgstr "湳仔地內生怪物，\n魚翅尖尖牙利利。\n毋通倒落抑是坐，\n逐隻徛直排予齊！"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "鼻頭澹澹牙尖尖，\n目睭瞌瞌倒塗腳。\n干焦揣彼睏甜甜，\n恬恬聽著搖嬰歌。"
