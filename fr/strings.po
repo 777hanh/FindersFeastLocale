@@ -78,3 +78,8 @@ msgstr "Doux et organiser!\nOrange, noir, et ces ailes!\nAux plus grand rayons,\
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "Ces trucs boueux,\nque des nageoires, et des dents!\nOrganisons-les,\net redressons-les!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "Les nez les plus humides,\net les crocs les plus féroces\nTrouvez seulement ceux,\nqui ont été bercés d'une comptine!"
