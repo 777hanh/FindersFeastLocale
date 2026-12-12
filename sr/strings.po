@@ -82,4 +82,4 @@ msgstr "Мочварних ли створова,\nпераја гризу њи�
 #. sleepinghounds-hint
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
-msgstr "Са носем најслинавијим\nи очњаком најоштријим!\nНађи сваки такав члан,\nу успаванци опеван!"
+msgstr "Са носом најслинавијим\nи очњаком најоштријим!\nНађи сваки такав члан,\nу успаванци опеван!"
