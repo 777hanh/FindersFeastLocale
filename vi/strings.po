@@ -70,3 +70,8 @@ msgstr "Ngăn nắp và ngọt ngào!\nCam đen, cánh rộn ràng!\nỞ tổ on
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "Lũ ở đầm lầy,\nĐầy vây, hay cắn!\nCùng sắp xếp chúng,\nDựng cho đứng thẳng!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "Mũi thì ướt nhất,\nRăng nanh sắc thay.\nChỉ tìm những con,\nĐược ru ngủ say!"
