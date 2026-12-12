@@ -72,4 +72,4 @@ msgstr "沼泽味最冲的家伙，\n满身鱼鳍还咬人！\n咱们来整理�
 #. sleepinghounds-hint
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
-msgstr "鼻子湿漉漉，\n獠牙尖又尖。\n只找那几只，\n伴着摇篮曲入眠！"
+msgstr "鼻子湿漉漉，\n獠牙尖又尖。\n唯寻那几只，\n伴着摇篮曲入眠！"
