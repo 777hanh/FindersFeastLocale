@@ -78,3 +78,8 @@ msgstr "規律正しい、あまいもの！\n黄色と黒とその羽と！\n�
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "ぬまっぽさ満点のやつら、\nヒレだらけで、ガブリ！\nみんなでそろって、\nピシッと立たせよう！"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "いちばんしめった鼻と、\nいちばんするどいキバ。\n見つけるのは、\n子守歌でねむる子だけ！"
