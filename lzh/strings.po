@@ -78,3 +78,8 @@ msgstr "井然甘美，\n橘黑有翅。\n至彼巨巢，\n攜雙共歌！"
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "澤中群怪，\n具鰭善噬。\n共整其列，\n使之直立！"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "鼻端濕潤，\n獠牙甚銳。\n惟覓其間，\n聞曲寐者！"
