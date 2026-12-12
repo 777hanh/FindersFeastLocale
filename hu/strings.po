@@ -81,4 +81,10 @@ msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "Azok a legmocsarasabb lények,\ncsupa uszony és éles fogak!\nSzervezzük őket össze,\nés állítsuk őket talpra!"
 
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "Legnedvesebb orrocska,\nS a legélesebb szemfogak,\nKeresd meg azokat,\nkiknek altatódalt játszottak!"
+
+
 
