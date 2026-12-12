@@ -78,3 +78,8 @@ msgstr "Организоване и слаткасте!\nКрилате, црн�
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "Мочварних ли створова,\nпераја гризу њихова!\nУредимо их и те како\nи усправимо некако!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "Са носом најслинавијим\nи очњаком најоштријим!\nНађи сваки такав члан,\nу успаванци опеван!"
