@@ -78,3 +78,8 @@ msgstr "Трудяги и просто умнички\nВ чёрно-желты�
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "Те болотные твари,\nв чешуе и с клыками!\nВсех построим мы в ряд —\nпусть стоят прямо сами!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "Мокрый нос\nИ острый клык.\nНайди лишь тех,\nЧей сон велик!"

@@ -65,3 +65,8 @@ msgstr "Kapkaranlık içleri,\nderme çatma bu evler.\nYakalım ışıklarını,
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "Hem düzenli hem tatlı!\nTuruncu, siyah, o kanatlar!\nEn büyük peteklere\nikişer götür, başlasın şarkılar!"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "Bataklığın yaratıkları,\nher yanı yüzgeç, hem de ısırgan!\nGelin düzene sokalım,\nkalksın ayağa her yatan!"

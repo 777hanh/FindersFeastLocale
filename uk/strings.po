@@ -72,4 +72,9 @@ msgstr "Рипучі хатинки\nПітьма огортає.\nЗасвіт�
 #. beehives-hint
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
-msgstr "Працьовиті крильця!\nЖовті з чорним тільця!\nВулик великий знайдіть,\nХай там двійко дзижчить!"
+msgstr "Солодкі і дружні,\nЖовто-чорні вони!\nДо вуликів-велетнів\nБджіл по дві поверни!"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "Болотні істоти,\nЗ плавцями, зубаті!\nУсіх їх пора вже\nНа ноги підняти!"

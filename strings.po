@@ -68,3 +68,8 @@ msgstr "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"

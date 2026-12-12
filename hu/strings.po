@@ -76,4 +76,9 @@ msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "Gondosak és édesek!\nNarancssárgák, feketék és szárnyalnak.\nKeríts egy éneklő párost\na legnagyobb lépekhez!"
 
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "Azok a legmocsarasabb lények,\ncsupa uszony és éles fogak!\nSzervezzük őket össze,\nés állítsuk őket talpra!"
+
 

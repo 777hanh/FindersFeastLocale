@@ -68,3 +68,8 @@ msgstr "分工有序又香甜！\n橙黑相间有翅膀！\n每个大蜂窝那�
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "沼泽味最冲的家伙，\n满身鱼鳍还咬人！\n咱们来整理整理，\n让它们齐齐站直身！"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "鼻子湿漉漉，\n獠牙尖又尖。\n就找那几只，\n伴着摇篮曲入眠！"

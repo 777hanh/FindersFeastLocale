@@ -73,3 +73,8 @@ msgstr "Potemnělá stavení,\nkterým prkna vržou,\ns trochou světla mnohem l
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "Ty největší úly přece\nnejlepší maj včely,\nve dvou se to lépe táhne,\nv tom je úspěch celý."
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "Z bažin zlouny šupinaté\npostav pěkně do latě,\nty zelené stvůry z mokřad\nodmění tě bohatě!"

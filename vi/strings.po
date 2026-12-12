@@ -65,3 +65,8 @@ msgstr "Bên trong tối om,\nVán ọp ẹp quá.\nThắp sáng chúng lên,\n�
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "Ngăn nắp và ngọt ngào!\nCam đen, cánh rộn ràng!\nỞ tổ ong to nhất,\nĐưa một đôi hát vang!"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "Lũ ở đầm lầy,\nĐầy vây, hay cắn!\nCùng sắp xếp chúng,\nDựng cho đứng thẳng!"
