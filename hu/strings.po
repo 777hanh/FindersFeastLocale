@@ -86,5 +86,10 @@ msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "Legnedvesebb orrocska,\nS a legélesebb szemfogak,\nKeresd meg azokat,\nkiknek altatódalt játszottak!"
 
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "Pirítani öröm ám,\nfüst illata hevít majd.\nBe kéne gyújtani már,\nbökdösd azt szikrázva!"
 
 
+ 
