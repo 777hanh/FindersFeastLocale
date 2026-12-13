@@ -78,3 +78,8 @@ msgstr "Ty největší úly přece\nnejlepší maj včely,\nve dvou se to lépe 
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "Z bažin zlouny šupinaté\npostav pěkně do latě,\nty zelené stvůry z mokřad\nodmění tě bohatě!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "Mokrý čenich, dlouhé tesáky,\npacky s drápy co drápou,\nhledáme jenom ty fešáky,\nco v klidu si chrápou."
