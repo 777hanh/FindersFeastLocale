@@ -83,3 +83,8 @@ msgstr "Aquelas coisas tão do brejo,\nsó barbatanas e dentadas!\nVamos todos p
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "Os focinhos mais molhados,\ne presas afiadas a mostrar.\nEncontre somente aqueles\nque ouviram uma canção de ninar!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "Um petisco a assar,\num cheirinho de fumaça.\nÉ hora de acendê-las todas,\ndê uma cutucada nas brasas!"
