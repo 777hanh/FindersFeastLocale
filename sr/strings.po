@@ -83,3 +83,8 @@ msgstr "Мочварних ли створова,\nпераја гризу њи�
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "Са носом најслинавијим\nи очњаком најоштријим!\nНађи сваки такав члан,\nу успаванци опеван!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "Посластица за печење,\nтопао мирис, као дим!\nСвима им треба паљење,\nпа им дај један цим!"
