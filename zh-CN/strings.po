@@ -93,3 +93,8 @@ msgstr "一身乱毛瞌睡虫，\n趴在地上冬眠中。\n快把大野兽叫�
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "平原上面来闲逛，\n逛得人人直分神。\n快来帮忙找一找，\n小牛脱困要帮忙！"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "咱们又大又吓人，\n针叶林里好朋友！\n看看谁能把咱找，\n绿色丛中藏得好！"

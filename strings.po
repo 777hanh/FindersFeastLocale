@@ -93,3 +93,8 @@ msgstr "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beas
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
