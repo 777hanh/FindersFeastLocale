@@ -83,3 +83,8 @@ msgstr "Diese sumpfigsten Dinger,\nalle Flossen mit Biss!\nLasst uns sie alle or
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "Die feuchteste Nase,\nund der schärfste Reißzahn.\nFinde nur diejenigen,\ndie eingelullt wurden!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "Eine Leckerei zum Grillen,\nein warmer Rauchgeruch.\nEs ist Zeit, sie alle zu entfachen,\nalso gib ihnen einen Stupser!"
