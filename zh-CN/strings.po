@@ -88,3 +88,8 @@ msgstr "菇里菇怪的小屋！\n里头塞得满满当当！\n咱们多采一�
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "一身乱毛瞌睡虫，\n趴在地上冬眠中。\n快把大野兽叫醒，\n来上一声轰隆隆！"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "平原上面来闲逛，\n逛得人人直分神。\n快来帮忙找一找，\n小牛脱困要帮忙！"
