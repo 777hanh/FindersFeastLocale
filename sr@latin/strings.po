@@ -87,4 +87,4 @@ msgstr "Sa nosom najslinavijim\ni očnjakom najoštrijim!\nNađi svaki takav čl
 #. campfires-hint
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
-msgstr "Poslastica za nazdravljanje,\ntopao miris, kao dim!\nSvima im treba paljenje,\npa im daj jedan cim!"
+msgstr "Poslastica za pečenje,\ntopao miris, kao dim!\nSvima im treba paljenje,\npa im daj jedan cim!"
