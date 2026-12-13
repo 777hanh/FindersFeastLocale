@@ -78,3 +78,8 @@ msgstr "ช่างหวานและเป็นระเบียบ!\nท
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "พวกที่แฉะที่สุดในหนองบึง\nครีบเต็มตัว แถมกัดเจ็บนัก!\nมาช่วยกันจัดระเบียบพวกมัน\nให้ทุกตัวยืนตรงเป็นหลัก!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "จมูกเปียกชื้น\nเขี้ยวคมวาวเป็นมัน!\nมาช่วยกันหาเฉพาะตัว\nที่ฟังเพลงกล่อมจนหลับฝัน!"
