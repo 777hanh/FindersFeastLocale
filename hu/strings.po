@@ -89,7 +89,7 @@ msgstr "Legnedvesebb orrocska,\nS a legélesebb szemfogak,\nKeresd meg azokat,\n
 #. campfires-hint
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
-msgstr "Pirítani öröm ám,\nfüst illata hevít majd.\nBe kéne gyújtani már,\nbökdösd azt szikrázva!"
+msgstr "Pirítani öröm ám,\nfüst illata hevít majd.\nBe kéne gyújtani mindet már,\nbökdösd azt szikrázva!"
 
 
  
