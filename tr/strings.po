@@ -70,3 +70,8 @@ msgstr "Hem düzenli hem tatlı!\nTuruncu, siyah, o kanatlar!\nEn büyük petekl
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "Bataklığın yaratıkları,\nher yanı yüzgeç, hem de ısırgan!\nGelin düzene sokalım,\nkalksın ayağa her yatan!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "Burnu en ıslak,\ndişi en sivri olan!\nBir tek onları bul,\nninniyle uyuyakalan!"
