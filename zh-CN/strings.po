@@ -73,3 +73,8 @@ msgstr "沼泽味最冲的家伙，\n满身鱼鳍还咬人！\n咱们来整理�
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "鼻子湿漉漉，\n獠牙尖又尖。\n就找那几只，\n伴着摇篮曲入眠！"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "烤点零嘴香喷喷，\n烟熏味儿暖心窝。\n是时候全部点亮，\n挨个给它戳一戳！"
