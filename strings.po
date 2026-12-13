@@ -73,3 +73,8 @@ msgstr "Those swampiest things,\nall fins with a bite!\nLet's all organize them,
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
