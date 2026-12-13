@@ -83,3 +83,8 @@ msgstr "ぬまっぽさ満点のやつら、\nヒレだらけで、ガブリ！\
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "いちばんしめった鼻と、\nいちばんするどいキバ。\n見つけるのは、\n子守歌でねむる子だけ！"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "あぶって食べるごちそう、\nあったかいけむりのかおり。\nさあ、ぜんぶに火をつけて、\nつっついてあげよう！"
