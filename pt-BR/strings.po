@@ -88,3 +88,8 @@ msgstr "Os focinhos mais molhados,\ne presas afiadas a mostrar.\nEncontre soment
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "Um petisco a assar,\num cheirinho de fumaça.\nÉ hora de acendê-las todas,\ndê uma cutucada nas brasas!"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "Que lugares mais estranhos!\nCogumelos a transbordar!\nVamos colher bastante,\numa dúzia para levar!"
