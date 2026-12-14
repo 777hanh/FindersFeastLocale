@@ -88,3 +88,8 @@ msgstr "Mokre nosy, ostre kły,\nChoć wyglądają groźnie!\nOdszukaj te, co ma
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "Smakołyki do opiekania,\nCiepły zapach dymu wkoło!\nCzas rozpalić wszystkie ogniska,\nNiech zapłoną nam wesoło!"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "Dziwne to pokoje,\nBlaszek w nich bez liku!\nZbierz tuzin dla zabawy,\nMój drogi pomocniku!"
