@@ -83,3 +83,8 @@ msgstr "Те болотные твари,\nв чешуе и с клыками!\n
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "Мокрый нос\nИ острый клык.\nНайди лишь тех,\nЧей сон велик!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "Угощенье на костре,\nТёплый дым витает.\nВремя все зажечь скорей —\nТыкни, пусть пылают!"
