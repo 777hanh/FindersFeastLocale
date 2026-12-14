@@ -88,3 +88,8 @@ msgstr "Мокрый нос\nИ острый клык.\nНайди лишь те
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "Угощенье на костре,\nТёплый дым витает.\nВремя все зажечь скорей —\nТыкни, пусть пылают!"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "Вот так чудеса!\nШляпками всё скрыто!\nСрежем за глаза —\nдюжину сердито!"
