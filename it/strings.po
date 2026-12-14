@@ -68,3 +68,18 @@ msgstr "Dolci e operose, con le ali vibranti,\ndi nero e arancio son tutte elega
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "Creature delle paludi,\ncon denti aguzzi e modi rudi!\nMettetele in ordine, tutte quante,\ne fatele stare in piedi all'istante!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "Nasi umidi e zanne taglienti,\nson creature dai morsi potenti!\nCercate soltanto, con attenzione,\nchi si è addormentato al suon di una canzone!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "Un dolcetto da abbrustolire,\ne un po' di fumo da far salire!\nToccateli tutti, senza esitare,\nper farli accendere e scoppiettare!"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "Strani cappelli dalle fitte lamelle,\nspuntano a terra come tante ombrelle!\nCercateli tutti con attenzione,\nuna dozzina per la collezione!"
