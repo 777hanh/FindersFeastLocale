@@ -78,3 +78,8 @@ msgstr "鼻子湿漉漉，\n獠牙尖又尖。\n就找那几只，\n伴着摇篮
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "烤点零嘴香喷喷，\n烟熏味儿暖心窝。\n是时候全部点亮，\n挨个给它戳一戳！"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "菇里菇怪的小屋！\n里头塞得满满当当！\n咱们多采一些，\n凑满一打喜洋洋！"
