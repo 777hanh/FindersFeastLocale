@@ -83,3 +83,8 @@ msgstr "พวกที่แฉะที่สุดในหนองบึง
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "จมูกเปียกชื้น\nเขี้ยวคมวาวเป็นมัน!\nมาช่วยกันหาเฉพาะตัว\nที่ฟังเพลงกล่อมจนหลับฝัน!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "ของอร่อยรอปิ้ง\nกลิ่นควันอุ่นลอยมา\nมาช่วยกันจุดให้ครบทุกกอง\nเขี่ยสักทีให้ไฟลุกจ้า!"
