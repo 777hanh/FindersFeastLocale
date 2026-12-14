@@ -92,4 +92,4 @@ msgstr "Смаколик печеться,\nДимком повіває.\nТор
 #. mushrooms-hint
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
-msgstr "Чудні капелюшки\nНа ніжках стоять!\nЗбери їх дванадцять —\nНе час сумувать!"
+msgstr "Чудні капелюшки\nНа ніжках стоять!\nДванадцять таких нам\nПора назбирать!"
