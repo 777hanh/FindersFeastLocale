@@ -88,3 +88,8 @@ msgstr "Den vådeste næse\nOg skarpeste tand.\nFind alle dem\nI Ole Lukøjes la
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "En røget duft,\nDu kan stege en sild.\nSå klik på dem alle,\nOg tænd deres ild!"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "De mærkligste hatte!\nEt netværk under jord!\nLad os samle dem alle,\nFind tolv til vort bord!"
