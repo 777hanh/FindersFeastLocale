@@ -88,3 +88,9 @@ msgstr "Die feuchteste Nase,\nund der schärfste Reißzahn.\nFinde nur diejenige
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "Eine Leckerei zum Grillen,\nein warmer Rauchgeruch.\nEs ist Zeit, sie alle zu entfachen,\nalso gib ihnen einen Stupser!"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "Die merkwürdigsten Früchte!\nGefüllt bis zu ihren Lamellen!\nLasst uns eine Menge sammeln,\nein Dutzend für Nervenkitzel!"
+# If I translate this literally "room" = "Zimmer" but then the riddle gets lost in translation. Since "mushroom" = "Pilz" I see no easy wordplay and refer to the fruit part of a fungus.
