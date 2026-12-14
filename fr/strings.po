@@ -83,3 +83,13 @@ msgstr "Ces trucs boueux,\nque des nageoires, et des dents!\nOrganisons-les,\net
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "Les nez les plus humides,\net les crocs les plus féroces\nTrouvez seulement ceux,\nqui ont été bercés d'une comptine!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "Une douceur à fondre,\nl'odeur de fumée.\nIl est temps de les allumés,\nDonc tisonnez-les!"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "Les plus étranges des champis!\nRempli jusqu'aux lamelles!\nLRécupérons-en copieusement,\nune douzaine pour l'amusement!"
