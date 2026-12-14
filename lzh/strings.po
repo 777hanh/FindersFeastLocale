@@ -87,4 +87,4 @@ msgstr "鼻端濕潤，\n獠牙甚銳。\n惟覓其間，\n聞曲寐者！"
 #. campfires-hint
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
-msgstr "炙彼佳餚，\n青煙徐徐。\n烽火盡燃，\n逐一撥挑！"
+msgstr "炙彼佳餚，\n青煙徐徐。\n篝火盡燃，\n逐一撥挑！"
