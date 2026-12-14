@@ -92,4 +92,4 @@ msgstr "Un manjar para tostar,\nun cálido aroma a humo.\n¡Es hora de encenderl
 #. mushrooms-hint
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
-msgstr "¡Qué habitación tan extraña!\n¡Está llena hasta el tope!\n¡Reunamos un montón,\nuna docena para así disfrutarlos!"
+msgstr "¡Qué lugar tan extraño!\n¡Está lleno hasta el tope de ellos!\n¡Recojamos un montón,\nuna docena para así disfrutarlos!"
