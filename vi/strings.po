@@ -79,4 +79,4 @@ msgstr "Mũi thì ướt nhất,\nRăng nanh sắc thay.\nChỉ tìm những con
 #. campfires-hint
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
-msgstr "Thức ngon đem nướng,\nMùi khói ấm nồng.\nĐến lúc thắp hết,\nKhều chúng là xong!"
+msgstr "Món ngon đem nướng chín,\nKhói thơm ấm, hương bùi.\nĐến lúc thắp hết cả,\nKhều cho lửa cháy vui!"
