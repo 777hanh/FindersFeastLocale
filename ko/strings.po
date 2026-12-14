@@ -88,3 +88,8 @@ msgstr "코는 촉촉하고,\n송곳니는 날카로워.\n자장가를 들으며
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "간식을 노릇하게 굽고,\n따스한 연기 냄새를 맡아 봐.\n이제 모두 불을 붙일 시간이야,\n하나씩 콕 찔러 봐!"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "참 별난 버섯 방!\n주름이 빼곡히 찼네!\n넉넉히 모아 보자,\n열두 개면 신나겠지!"

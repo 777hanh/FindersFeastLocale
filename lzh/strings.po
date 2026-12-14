@@ -88,3 +88,8 @@ msgstr "鼻端濕潤，\n獠牙甚銳。\n惟覓其間，\n聞曲寐者！"
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "炙彼佳餚，\n青煙徐徐。\n篝火盡燃，\n逐一撥挑！"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "奇菌如傘，\n傘下褶生。\n多採為樂，\n十二乃成！"

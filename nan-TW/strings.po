@@ -88,3 +88,8 @@ msgstr "鼻頭澹澹牙尖尖，\n目睭瞌瞌倒塗腳。\n干焦揣彼睏甜�
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "點心烘甲芳貢貢，\n燒燒煙味四界放。\n是時共火攏點著，\n逐堆攏去觸一下！"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "菇仔生甲真稀奇，\n大蕊細蕊排做堆。\n做伙來挽鬥歡喜，\n挽滿十二笑微微！"
