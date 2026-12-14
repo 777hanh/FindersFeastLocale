@@ -78,3 +78,13 @@ msgstr "¡Organizadas y dulces!\n¡Naranja, negro y esas alas!\n¡En los panales
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "¡Esas criaturas de los pantanos,\ntodo aletas y mordiscos!\n¡Vamos a organizarlas\ny a ponerlas bien erguidas!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "¡De nariz bien húmeda,\ny colmillos afilados!\n¡Busca solo a aquellos,\na quienes se les cantó una nana!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "Un manjar para tostar,\nun cálido aroma a humo.\n¡Es hora de encenderlos todos,\nasí que dales un toque!"

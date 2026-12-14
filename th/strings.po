@@ -14,7 +14,7 @@ msgstr "เครดิตผู้แปล"
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Thai contributions so far by Ilaskus
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr "แปลภาษาไทยโดย [Ilaskus](https://github.com/ilaskus)"
+msgstr "แปลภาษาไทยโดย [Ilaskus](https://github.com/ilaskus) และ [ffe111](https://github.com/ffe111)"
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
@@ -73,3 +73,18 @@ msgstr "ในนี้มืดเกินไป\nไม้กระดาน�
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "ช่างหวานและเป็นระเบียบ!\nทั้งสีส้ม ทั้งสีดำ และปีกพวกนั้น!\nณ จุดที่รวงใหญ่ที่สุด\nจงนำพาคู่หนึ่งมาขับร้อง!"
+
+#. standingmerms-hint
+msgctxt "standingmerms-hint"
+msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
+msgstr "พวกที่แฉะที่สุดในหนองบึง\nครีบเต็มตัว แถมกัดเจ็บนัก!\nมาช่วยกันจัดระเบียบพวกมัน\nให้ทุกตัวยืนตรงเป็นหลัก!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "จมูกเปียกชื้น\nเขี้ยวคมวาวเป็นมัน!\nมาช่วยกันหาเฉพาะตัว\nที่ฟังเพลงกล่อมจนหลับฝัน!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "ของอร่อยรอปิ้ง\nกลิ่นควันอุ่นลอยมา\nมาช่วยกันจุดให้ครบทุกกอง\nเขี่ยสักทีให้ไฟลุกจ้า!"

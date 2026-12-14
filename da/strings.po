@@ -78,3 +78,13 @@ msgstr "Organiserede og søde,\nI de største fine stader!\nAf de orange og sort
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "De væsner i mosen\nMed finner og bid.\nKom, organiser dem;\nStå op og vis flid!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "Den vådeste næse\nOg skarpeste tand.\nFind alle dem\nI Ole Lukøjes land!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "En røget duft,\nDu kan stege en sild.\nSå klik på dem alle,\nOg tænd deres ild!"

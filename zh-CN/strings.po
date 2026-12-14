@@ -68,3 +68,18 @@ msgstr "分工有序又香甜！\n橙黑相间有翅膀！\n每个大蜂窝那�
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "沼泽味最冲的家伙，\n满身鱼鳍还咬人！\n咱们来整理整理，\n让它们齐齐站直身！"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "鼻子湿漉漉，\n獠牙尖又尖。\n就找那几只，\n伴着摇篮曲入眠！"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "烤点零嘴香喷喷，\n烟熏味儿暖心窝。\n是时候全部点亮，\n挨个给它戳一戳！"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "菇里菇怪的小屋！\n里头塞得满满当当！\n咱们多采一些，\n凑满一打喜洋洋！"

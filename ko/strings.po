@@ -78,3 +78,13 @@ msgstr "질서정연하고 달콤해!\n주황색과 검은색, 그리고 날개!
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "늪에 사는 저 녀석들,\n지느러미를 달고 덥석 물지!\n모두 가지런히 정리해서,\n똑바로 세워 주자!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "코는 촉촉하고,\n송곳니는 날카로워.\n자장가를 들으며 잠든\n녀석들만 찾아봐!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "간식을 노릇하게 굽고,\n따스한 연기 냄새를 맡아 봐.\n이제 모두 불을 붙일 시간이야,\n하나씩 콕 찔러 봐!"

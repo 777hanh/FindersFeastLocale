@@ -37,7 +37,7 @@ msgstr "Кругленькі намистинки\nМіж листків хов�
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
-msgstr "Їм зимно на голій землі,\nКрихкі — обережно бери.\nНеси їх до гнізд, де в теплі\nЇх мати пильнує згори!"
+msgstr "Земля — наче лід,\nа стінки тоненькі.\nНеси їх — як слід,\nУ гнізда тепленькі."
 
 #. rabbitholes-hint
 msgctxt "rabbitholes-hint"
@@ -72,9 +72,19 @@ msgstr "Рипучі хатинки\nПітьма огортає.\nЗасвіт�
 #. beehives-hint
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
-msgstr "Солодкі і дружні,\nЖовто-чорні вони!\nДо вуликів-велетнів\nБджіл по дві поверни!"
+msgstr "Солодкі та дружні,\nЖовто-чорні вони!\nДо вуликів-велетнів\nДвійко бджіл поверни!"
 
 #. standingmerms-hint
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "Болотні істоти,\nЗ плавцями, зубаті!\nУсіх їх пора вже\nНа ноги підняти!"
+
+#. sleepinghounds-hint
+msgctxt "sleepinghounds-hint"
+msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
+msgstr "Носи в них вологі,\nА ікла — мов жала!\nЗнайди лише тих,\nКого пісня приспала!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "Смаколик печеться,\nДимком повіває.\nТоркнися усіх —\nХай кожне палає!"
