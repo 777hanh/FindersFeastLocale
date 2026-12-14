@@ -80,3 +80,8 @@ msgstr "Burnu en ıslak,\ndişi en sivri olan!\nBir tek onları bul,\nninniyle u
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "Közde kızarır ikramlar,\nsıcacık duman tüter.\nHepsini yakma vakti,\nbir dürtmek yeter!"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "Ne tuhaf şapkalar!\nAltları kat kat dolu!\nToplayalım bol bol,\nbir düzine, keyif dolu!"
