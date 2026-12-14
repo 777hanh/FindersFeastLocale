@@ -75,3 +75,8 @@ msgstr "Lũ ở đầm lầy,\nĐầy vây, hay cắn!\nCùng sắp xếp chúng
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "Mũi thì ướt nhất,\nRăng nanh sắc thay.\nChỉ tìm những con,\nĐược ru ngủ say!"
+
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "Thức ngon đem nướng,\nMùi khói ấm nồng.\nĐến lúc thắp hết,\nKhều chúng là xong!"
