@@ -82,4 +82,4 @@ msgstr "Un dolcetto da abbrustolire,\ne un po' di fumo da far salire!\nToccateli
 #. mushrooms-hint
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
-msgstr "Strani cappelli dalle fitte lamelle,\nspuntano a terra come tante ombrelle!\nCercateli tutti con attenzione,\nuna dozzina per la collezione!"
+msgstr "Hanno un cappello, ma non lo sanno indossare,\ntra muschi e foglie li potete trovare!\nCercateli tutti con attenzione,\nuna dozzina per la collezione!"
