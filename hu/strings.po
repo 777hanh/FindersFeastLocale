@@ -100,6 +100,6 @@ msgstr "Legfurább helyeken!\nTeli töltve lemezekkel!\nSzedjünk rengeteget bel
 #. bearger-hint
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
-msgstr "A legszőrösebb álomszuszék,\nnyugodtan Hibernál a földön.\nKeltsük fel a nagy fenevadat,\negy Kakókuszos hanggal!"
+msgstr "A legszőrösebb álomszuszék,\nnyugodtan hibernál a földön.\nKeltsük fel a nagy fenevadat,\negy Kókuszfóniás hanggal!"
 
 
