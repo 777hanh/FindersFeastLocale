@@ -93,3 +93,8 @@ msgstr "Угощенье на костре,\nТёплый дым витает.\n
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "Под шляпками обнаружена\nСпорщиков целая дюжина!\nО чём они спорят?\nТы срежь их под корень!"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "Тут лохматый здоровяк\nВ спячку лёг напрасно.\nПоднять его поможет\nКокос взрывоопасный!"
