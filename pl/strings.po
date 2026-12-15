@@ -93,3 +93,8 @@ msgstr "Smakołyki do opiekania,\nCiepły zapach dymu wkoło!\nCzas rozpalić ws
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "Dziwne to pokoje,\nBlaszek w nich bez liku!\nZbierz tuzin dla zabawy,\nMój drogi pomocniku!"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "Kudłaty śpioch na ziemi leży,\nW zimowym śnie pogrążony.\nZróbmy potworny hałas,\nNiech olbrzym zostanie zbudzony!"
