@@ -92,4 +92,9 @@ msgstr "Une douceur à fondre,\nl'odeur de fumée.\nIl est temps de les allumés
 #. mushrooms-hint
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
-msgstr "Les plus étranges des champis!\nRempli jusqu'aux lamelles!\nLRécupérons-en copieusement,\nune douzaine pour l'amusement!"
+msgstr "Les plus étranges des champis!\nRemplis jusqu'aux lamelles!\nRécupérons-en copieusement,\nune douzaine pour l'amusement!"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "Le dormeur le plus velouté,\nhibernant comme un mort.\nRéveillons cette grosse bébête,\navec une cocophonie sonore!"
