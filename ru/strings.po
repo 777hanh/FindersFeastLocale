@@ -72,12 +72,12 @@ msgstr "Внутри темнота\nВ этих шатких стенах.\nД�
 #. beehives-hint
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
-msgstr "Трудяги и просто умнички\nВ чёрно-желтых курточках.\nВ домиках БОЛЬШИХ живут!\nИ только ПАРАМИ поют!"
+msgstr "Чёрно-жёлтые детуны,\nОтдых им неведом.\nУ крупных домиков они\nСтанцуют пускай дуэтом!"
 
 #. standingmerms-hint
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
-msgstr "Те болотные твари,\nв чешуе и с клыками!\nВсех построим мы в ряд —\nпусть стоят прямо сами!"
+msgstr "Не свинюшки, не лягушки,\nА неведомы зверюшки.\nМирно спят средь камышей —\nПоднимай их поскорей!"
 
 #. sleepinghounds-hint
 msgctxt "sleepinghounds-hint"
@@ -87,9 +87,9 @@ msgstr "Мокрый нос\nИ острый клык.\nНайди лишь те
 #. campfires-hint
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
-msgstr "Угощенье на костре,\nТёплый дым витает.\nВремя все зажечь скорей —\nТыкни, пусть пылают!"
+msgstr "Угощенье на костре,\nТёплый дым витает.\nВремя всё зажечь скорей —\nТыкни, пусть пылают!"
 
 #. mushrooms-hint
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
-msgstr "Вот так чудеса!\nШляпками всё скрыто!\nСрежем за глаза —\nдюжину сердито!"
+msgstr "Под шляпками обнаружена\nСпорщиков целая дюжина!\nО чём они спорят?\nТы срежь их под корень!"
