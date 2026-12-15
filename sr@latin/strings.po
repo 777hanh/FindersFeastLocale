@@ -93,3 +93,8 @@ msgstr "Poslastica za pečenje,\ntopao miris, kao dim!\nSvima im treba paljenje,
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "Čudnih li plodova!\nPuni su do listova!\nNaberimo ih podosta,\nda ih tuca u zanosu osta!"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "Spavač najdlakaviji,\nna tlu je u hibernaciji!\nProbudimo zverku veliku\nuz kokosoničnu muziku!"
