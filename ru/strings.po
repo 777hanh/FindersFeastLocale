@@ -72,7 +72,7 @@ msgstr "Внутри темнота\nВ этих шатких стенах.\nД�
 #. beehives-hint
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
-msgstr "Чёрно-жёлтые детуны,\nОтдых им неведом.\nУ крупных домиков они\nСтанцуют пускай дуэтом!"
+msgstr "Чёрно-жёлтые летуны,\nОтдых им неведом.\nУ крупных домиков они\nСтанцуют пускай дуэтом!"
 
 #. standingmerms-hint
 msgctxt "standingmerms-hint"
