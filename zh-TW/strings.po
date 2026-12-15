@@ -93,3 +93,8 @@ msgstr "烤點零嘴香噴噴，\n徐徐青煙繞身旁。\n該把營火全點�
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "小小蘑菇撐圓傘，\n傘下菌褶排成行。\n大家一起來採菇，\n湊滿一打樂哈哈！"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "椰子繩子不可少，\n炸藥也得找一找。\n巧製椰彈轟隆響，\n巨獸驚醒睡意消！"

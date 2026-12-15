@@ -93,3 +93,8 @@ msgstr "點心烘甲芳貢貢，\n燒燒煙味四界放。\n是時共火攏點�
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "菇仔生甲真稀奇，\n大蕊細蕊排做堆。\n做伙來挽鬥歡喜，\n挽滿十二笑微微！"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "椰子索仔攏揣來，\n炸藥嘛著揣來排。\n鬥做椰彈轟一聲，\n大獸睏醒目睭開！"

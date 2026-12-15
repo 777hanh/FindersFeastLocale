@@ -93,3 +93,8 @@ msgstr "간식을 노릇하게 굽고,\n따스한 연기 냄새를 맡아 봐.\n
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "참 별난 버섯 방!\n주름이 빼곡히 찼네!\n넉넉히 모아 보자,\n열두 개면 신나겠지!"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "야자 열매 밧줄에 화약 더하고,\n뚝딱뚝딱 야자 폭탄 만들어 봐.\n쿨쿨 자는 큰 짐승을 깨워 보자,\n펑펑 터질 폭탄 소리 들려줘 봐!"
