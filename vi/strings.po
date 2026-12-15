@@ -80,3 +80,8 @@ msgstr "Mũi thì ướt nhất,\nRăng nanh sắc thay.\nChỉ tìm những con
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "Món ngon đem nướng chín,\nKhói thơm ấm, hương bùi.\nĐến lúc thắp hết cả,\nKhều cho lửa cháy vui!"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "Mũ gì chẳng có ai đội? \nQuanh thân gỗ rỗng mọc đầy! \nRủ nhau đi hái cho vui, \nMười hai chiếc, mang về đây!"
