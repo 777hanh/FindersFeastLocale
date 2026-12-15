@@ -97,3 +97,9 @@ msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plent
 msgstr "Legfurább helyeken!\nTeli töltve lemezekkel!\nSzedjünk rengeteget belőle,\nTucatnyit kedvtelésből!"
 
  
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "A legszőrősebb álomszuszék,\nnyugodtan Hibernál a földön.\nKeltsük fel a nagy fenevadat,\negy Szimfónikus hanggal!"
+
+
