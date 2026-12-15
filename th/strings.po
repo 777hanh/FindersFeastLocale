@@ -92,4 +92,4 @@ msgstr "ของอร่อยรอปิ้ง\nกลิ่นควัน�
 #. mushrooms-hint
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
-msgstr "ห้องอะไร ช่างแปลกตา!\nครีบแน่นจนแทบล้นไป!\nมาช่วยกันเก็บให้ครบโหล\nสิบสองดอกให้ชื่นใจ!"
+msgstr "หมวกใบจิ๋วโผล่พ้นดิน\nใต้หมวกมีครีบเรียงราย!\nมาช่วยกันตามเก็บทีละดอก\nให้ครบสิบสอง อย่าให้ขาดหาย!"
