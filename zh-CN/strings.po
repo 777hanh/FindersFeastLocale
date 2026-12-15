@@ -83,3 +83,8 @@ msgstr "烤点零嘴香喷喷，\n烟熏味儿暖心窝。\n是时候全部点�
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "菇里菇怪的小屋！\n里头塞得满满当当！\n咱们多采一些，\n凑满一打喜洋洋！"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "一身乱毛瞌睡虫，\n趴在地上冬眠中。\n快把大野兽叫醒，\n来上一声轰隆隆！"
