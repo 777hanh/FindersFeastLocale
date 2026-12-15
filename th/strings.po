@@ -93,3 +93,8 @@ msgstr "ของอร่อยรอปิ้ง\nกลิ่นควัน�
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "หมวกใบจิ๋วโผล่พ้นดิน\nใต้หมวกมีครีบเรียงราย!\nมาช่วยกันตามเก็บทีละดอก\nให้ครบสิบสอง อย่าให้ขาดหาย!"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "เจ้าขนฟูนอนขด\nจำศีลนิ่งอยู่บนพื้น\nมาช่วยกันปลุกเจ้ายักษ์\nส่งเสียงอึกทึกให้มันตื่น!"
