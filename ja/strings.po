@@ -93,3 +93,8 @@ msgstr "あぶって食べるごちそう、\nあったかいけむりのかお�
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "いちばん奇妙なキノコたち！\nヒダまでぎっしり詰まってる！\nたっぷりどっさり集めよう、\nワクワク求めて1ダース！"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "ココナッツ、ロープに火薬を足して、\nトントン作ろう、ココネード！\nぐっすり冬眠大きなケモノ、\nドカンと爆音起こしちゃおう！"
