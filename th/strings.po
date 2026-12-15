@@ -88,3 +88,8 @@ msgstr "จมูกเปียกชื้น\nเขี้ยวคมวา�
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
 msgstr "ของอร่อยรอปิ้ง\nกลิ่นควันอุ่นลอยมา\nมาช่วยกันจุดให้ครบทุกกอง\nเขี่ยสักทีให้ไฟลุกจ้า!"
+
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "ห้องอะไร ช่างแปลกตา!\nครีบแน่นจนแทบล้นไป!\nมาช่วยกันเก็บให้ครบโหล\nสิบสองดอกให้ชื่นใจ!"
