@@ -93,3 +93,8 @@ msgstr "En røget duft,\nDu kan stege en sild.\nSå klik på dem alle,\nOg tænd
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "De mærkligste hatte!\nEt netværk under jord!\nLad os samle dem alle,\nFind tolv til vort bord!"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "Så søvnig og blød!\nMen med en næve ret grum!\nLad os vække bæstet,\nMed et kæmpe ka-bum!"
