@@ -98,3 +98,8 @@ msgstr "Чудні капелюшки\nНа ніжках стоять!\nДван
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "Кудлатий дрімайло\nЗаліг зимувати.\nЗмайструй коконату —\nПора йому встати!"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "Рівнини зовуть —\nДе там пильнувати!\nЧи наших телят\nДо снаги одшукати?"
