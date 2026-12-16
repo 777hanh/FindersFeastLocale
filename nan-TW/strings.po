@@ -102,4 +102,4 @@ msgstr "椰子索仔攏揣來，\n炸藥嘛著揣來排。\n鬥做椰彈轟一�
 #. beefalo-hint
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
-msgstr "草埔踅踅看東西，\n草堆牛囝倒頭栽。\n四跤朝天出袂去，\n鬥陣共伊救出來！"
+msgstr "草埔踅踅四界看，\n草堆牛囝倒頭栽。\n四跤朝天出袂去，\n鬥陣共伊救出來！"
