@@ -102,4 +102,4 @@ msgstr "Кудлатий дрімайло\nЗаліг зимувати.\nЗма�
 #. beefalo-hint
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
-msgstr "Рівнини зовуть —\nДе там пильнувати!\nЧи наших малят\nДо снаги одшукати?"
+msgstr "Рівнини зовуть —\nДе там пильнувати!\nЧи наших телят\nДо снаги одшукати?"
