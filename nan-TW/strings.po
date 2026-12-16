@@ -98,3 +98,8 @@ msgstr "菇仔生甲真稀奇，\n大蕊細蕊排做堆。\n做伙來挽鬥歡�
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "椰子索仔攏揣來，\n炸藥嘛著揣來排。\n鬥做椰彈轟一聲，\n大獸睏醒目睭開！"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "草埔踅踅看東西，\n草堆牛囝倒頭栽。\n四跤朝天出袂去，\n鬥陣共伊救出來！"
