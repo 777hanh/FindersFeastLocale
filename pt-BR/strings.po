@@ -98,3 +98,8 @@ msgstr "Que lugares mais estranhos!\nCogumelos a transbordar!\nVamos colher bast
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "O dorminhoco mais peludo,\nhibernando no chão.\nVamos acordar a grande fera,\ncom um barulho de trovão!"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "Um passeio pelo campo,\né fácil se distrair.\nAjude a procurar,\nnossos bezerros vamos reunir!"
