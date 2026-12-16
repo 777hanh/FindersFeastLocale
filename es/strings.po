@@ -14,7 +14,7 @@ msgstr "Créditos de traducciones"
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Spanish contributions so far by Bombobbit and CarlosRojasCu
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr "Español por [CarlosRojasCu](https://github.com/CarlosRojasCu) y [Bombobbit](https://github.com/Bombobbit)."
+msgstr "Español por [Bombobbit](https://github.com/Bombobbit) y [CarlosRojasCu](https://github.com/CarlosRojasCu)."
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
@@ -27,74 +27,74 @@ msgstr "Traducciones de la comunidad:"
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
-msgstr "¡Astillas y tablones!\n¡Un contenedor tan grandioso!\n¡Seguros de que las encuentras,\npor toda la arena!"
+msgstr "¡Astillas y tablones!\n¡Un contenedor colosal!\n¡Seguros de que las encuentras,\npor todo el arenal!"
 
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
-msgstr "Pequeñas esferas redondas\nTodas acogidas en verdor\n¡Tan fáciles de recoger,\nel número es dieciséis!"
+msgstr "Esferitas redonditas\nQue el verde ha de esconder\n¡Se recogen facilitas,\ndieciséis has de ver!"
 
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
-msgstr "Tan fríos en el suelo,\nun asunto frágil.\n¡Muévelos de vuelta a casa,\nbajo la alta mirada de mamá!"
+msgstr "En el suelo, congelados,\nson delicados de tratar.\n¡Llévalos bien resguardados,\ndonde mamá los pueda cuidar!"
 
 #. rabbitholes-hint
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
-msgstr "¡Esos ladrones de orejas largas!\n¡Hartos de zanahorias hasta reventar!\nPara proteger todas tus raíces,\n¡mándalos de vuelta a su agujero!"
+msgstr "¡Orejas largas, ladrones!\n¡Zanahorias hasta reventar!\n¡Protege nuestras plantaciones,\nal agujero hazlos regresar!"
 
 #. gingerbread-hint
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
-msgstr "¡Una casita dulce,\nrepleta de golosinas!\n¡No hace falta ser maleducado,\ntres toques en cada puerta!"
+msgstr "¡Una casita de turrón,\ncon gomitas a montón!\n¡Llama sólo con razón,\ntoca tres veces cada portón!"
 
 #. goldveins-hint
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
-msgstr "¡Oh, piedras resplandecientes,\nun tesoro divino!\n¡Antes de empezar la labor,\nuna herramienta debo de encontrar!"
+msgstr "¡Oh, piedras resplandecientes,\ndivinas y relucientes!\n¡Para poder trabajar,\nuna herramienta hemos de hallar!"
 
 #. spiderlogs-hint
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
-msgstr "Aquí dentro está oscuro;\nantes era tan alto.\nPor favor, averigua dónde estoy,\nde lado tras la caída."
+msgstr "Adentro está oscuro\nY hasta el cielo fue su lumbre\nPor favor, encuentra mi escondedero,\nde lado tras el derrumbe."
 
 #. snowballs-hint
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
-msgstr "¡Lucha imposible,\nno es suficiente!\n¡Encuentra toda la munición,\nesa cosa fría y redonda!"
+msgstr "¡Lucha imposible,\nfalta munición!\n¡Busca lo derretible,\nlo que es frío y redondón!"
 
 #. pighouses-hint
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
-msgstr "Demasiada oscuridad ahí dentro,\nentre esas tablas destartaladas\n¡Vamos a iluminarlos,\npara ganarnos su agradecimiento!"
+msgstr "Adentro hay tanta oscuridad,\ntras las tablas gastadas.\n¡Démosles claridad,\ny habrá gracias cantadas!"
 
 #. beehives-hint
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
-msgstr "¡Organizadas y dulces!\n¡Naranja, negro y esas alas!\n¡En los panales más grandes,\ntrae los dúos a cantar!"
+msgstr "¡Dulces y organizadas!\n¡Con alas, son negras y anaranjadas!\n¡A los panales mayores,\ntrae un dúo para cantares!"
 
 #. standingmerms-hint
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
-msgstr "¡Esas criaturas de los pantanos,\ntodo aletas y mordiscos!\n¡Vamos a organizarlas\ny a ponerlas bien erguidas!"
+msgstr "¡Del pantano, los bichitos,\ntodo aletas y dientes!\n¡Ordenémoslos derechitos,\nhazlos obedientes!"
 
 #. sleepinghounds-hint
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
-msgstr "¡De nariz bien húmeda,\ny colmillos afilados!\n¡Busca solo a aquellos,\na quienes se les cantó una nana!"
+msgstr "¡De nariz bien mojada,\ny afilado colmillo!\n¡Búscalos si tienen almohada,\ntras un dulce estribillo!"
 
 #. campfires-hint
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
-msgstr "Un manjar para tostar,\nun cálido aroma a humo.\n¡Es hora de encenderlos todos,\nasí que dales un toque!"
+msgstr "Un manjar para tostar,\ny humo que perfumar.\n¡Es hora de encender,\ny a todos hacer arder!"
 
 #. mushrooms-hint
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
-msgstr "¡Qué lugar tan extraño!\n¡Está lleno hasta el tope de ellos!\n¡Recojamos un montón,\nuna docena para así disfrutarlos!"
+msgstr "¡Qué lugar tan peculiar!\n¡Habitan pequeños con sombrero!\n¡Juntemos sin parar,\nuna docena antes de enero!"
 
 #. bearger-hint
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
-msgstr "El durmiente más peludo,\nhibernando en el suelo.\n¡Despertemos la gran bestia\n¡con un sonido cocofónico!"
+msgstr "Peludo dormilón,\nyace en tierra, muy bufónico.\n¡Despertemos al grandulón,\ncon un sonido cocofónico!"
