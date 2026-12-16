@@ -98,3 +98,8 @@ msgstr "참 별난 버섯 방!\n주름이 빼곡히 찼네!\n넉넉히 모아 �
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "야자 열매 밧줄에 화약 더하고,\n뚝딱뚝딱 야자 폭탄 만들어 봐.\n쿨쿨 자는 큰 짐승을 깨워 보자,\n펑펑 터질 폭탄 소리 들려줘 봐!"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "건초 더미 속에 머리 처박은 채,\n송아지가 거꾸로 콕 박혔다네!\n하늘 향해 버둥대는 발을 찾아,\n어서 꺼내 달라며 도움 청하네!"
