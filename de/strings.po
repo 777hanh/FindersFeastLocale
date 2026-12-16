@@ -100,3 +100,8 @@ msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "Der zotteligste Schläfer,\nauf dem Boden überwinternd.\nLasst uns das große Biest wecken,\nmit einem gewaltigen Kokosklang!"
 # Keeping the coconut pun and changing "cocophonous" to "gewaltig" = "mighty" to keep the loud sound idea.
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "Ein Streifzug durch das Flachland,\nist ach so ablenkend.\nBitte hilf uns beim Suchen,\nunsere Kälber müssen geborgen werden!"
