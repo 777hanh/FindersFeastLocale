@@ -98,3 +98,8 @@ msgstr "奇菌如傘，\n傘下褶生。\n多採為樂，\n十二乃成！"
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "椰實與繩，\n火藥亦備。\n合製椰彈，\n轟驚獸寐！"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "犢陷草堆，\n首下蹄揮。\n共尋相救，\n脫困而歸！"
