@@ -98,3 +98,8 @@ msgstr "หมวกใบจิ๋วโผล่พ้นดิน\nใต้�
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "เจ้าขนฟูนอนขด\nจำศีลนิ่งอยู่บนพื้น\nมาช่วยกันปลุกเจ้ายักษ์\nส่งเสียงอึกทึกให้มันตื่น!"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "เดินเตร่ไปกลางทุ่ง\nเพลินจนใจลอยไปไกล\nมาช่วยกันตามหาลูกวัว\nแล้วพาออกมาให้ปลอดภัย!"
