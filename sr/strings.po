@@ -98,3 +98,8 @@ msgstr "Чудних ли плодова!\nПуни су до листова!\n�
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "Спавач најдлакавији,\nна тлу је у хибернацији!\nПробудимо зверку велику\nуз кокосоничну музику!"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "Лутање низијама голим,\nометајуће, баш не волим!\nПомози за проналажење,\nмладунчад треба извлачење!"
