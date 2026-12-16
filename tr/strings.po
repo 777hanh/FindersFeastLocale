@@ -85,3 +85,8 @@ msgstr "Közde kızarır ikramlar,\nsıcacık duman tüter.\nHepsini yakma vakti
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "Ne tuhaf şapkalar!\nAltları kat kat dolu!\nToplayalım bol bol,\nbir düzine, keyif dolu!"
+
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "En tüylü uykucu,\nyerde kış uykusunda horlar.\nKoca canavar uyansın diye,\nhindistan cevizi patlar!"
