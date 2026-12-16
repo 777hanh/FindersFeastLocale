@@ -24,62 +24,92 @@ msgctxt "locale-group-community"
 msgid "Community translations:"
 msgstr "Překlady od komunity:"
 
+#. Day 1
 #. beachcrates-hint
 msgctxt "beachcrates-hint"
 msgid "Splinters and planks!\nA container so grand!\nWe're sure you can find them,\nthroughout all the sand!"
 msgstr "Pod palmami v písku\nskrývají se dárky\nz prken a hřebíků\njsou jejich obálky!"
 
+#. Day 2
 #. pickableberries-hint
 msgctxt "pickableberries-hint"
 msgid "Little round globes\nAll nestled in green\nSo easy to pick,\nthe number's sixteen!"
 msgstr "Malinkých kuliček\nukrytých v zelené\nšestnáct teď posbírej\na odměna tě nemine!"
 
+#. Day 3
 #. tallbirdeggs-hint
 msgctxt "tallbirdeggs-hint"
 msgid "So cold on the ground,\na fragile affair.\nMove them back home,\nunder mother's high glare!"
 msgstr "Na zemi je jim zima,\nkřehké jsou jako sklo.\nVrať je zpátky do hnízda,\nkde matka bdí vysoko!"
 
+#. Day 4
 #. rabbitholes-hint
 msgctxt "rabbitholes-hint"
 msgid "Those long eared of thieves!\nOn carrots so full!\nTo protect all our roots,\nsend them back in the hole!"
 msgstr "Dlouhouší zlodějíčci,\npro mrkev zkáza, mor.\nChraň sněhuláků nosy,\npošli je zpátky do nor!"
 
+#. Day 5
 #. gingerbread-hint
 msgctxt "gingerbread-hint"
 msgid "A sweet little home,\nwith gumdrops galore!\nNo need to be rude,\nthree knocks on each door!"
 msgstr "Slaďoučké obydlí\nse střechou z perníku,\ntřikrát naň zaklepej,\nnež vezmeš za kliku!"
 
+#. Day 6
 #. goldveins-hint
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
 msgstr "Popadni náčiní\na začni těžit\nblyštivé kameny\nnež začne sněžit."
 
+#. Day 7
 #. spiderlogs-hint
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
 msgstr "Než můj úkryt na zem spadl,\nbýval v lese vysoký,\nteď je v něm jen tma a zima,\njá vím, kde jsem - víš to ty?"
 
+#. Day 8
 #. snowballs-hint
 msgctxt "snowballs-hint"
 msgid "Impossible fight,\nnot nearly enough!\nFind all ammunition,\nthat cold and round stuff!"
 msgstr "Studená munice\ntak bílá a čistá,\nnajdi jí nejvíce\na výhra je jistá!"
 
+#. Day 9
 #. pighouses-hint
 msgctxt "pighouses-hint"
 msgid "Too darkened inside,\no' these rickety planks.\nLet's get them lit up,\nto earn all their thanks!"
 msgstr "Potemnělá stavení,\nkterým prkna vržou,\ns trochou světla mnohem lépe\nvypadati můžou."
 
+#. Day 10
 #. beehives-hint
 msgctxt "beehives-hint"
 msgid "Organized and sweet!\nOrange, black, and those wings!\nAt the biggest of combs,\nbring a duo to sing!"
 msgstr "Ty největší úly přece\nnejlepší maj včely,\nve dvou se to lépe táhne,\nv tom je úspěch celý."
 
+#. Day 11
 #. standingmerms-hint
 msgctxt "standingmerms-hint"
 msgid "Those swampiest things,\nall fins with a bite!\nLet's all organize them,\nand make them upright!"
 msgstr "Z bažin zlouny šupinaté\npostav pěkně do latě,\nty zelené stvůry z mokřad\nodmění tě bohatě!"
 
+#. Day 12
 #. sleepinghounds-hint
 msgctxt "sleepinghounds-hint"
 msgid "Wettest of nose,\nand the sharpest of fang.\nFind only the ones,\nthat a lullaby sang!"
 msgstr "Mokrý čenich, dlouhé tesáky,\npacky s drápy co drápou,\nhledáme jenom ty fešáky,\nco v klidu si chrápou."
+
+#. Day 13
+#. campfires-hint
+msgctxt "campfires-hint"
+msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
+msgstr "Ohromnou radost\nWillow teď udělej,\nvyhaslé ohně\nkliknutím rozdělej!"
+
+#. Day 14
+#. mushrooms-hint
+msgctxt "mushrooms-hint"
+msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
+msgstr "Kdo hledá, najde je.\nKošíků chlouby.\nTucet jich posbírej\na máš zas houby!"
+
+#. Day 15
+#. bearger-hint
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "Kokos, lano a střelný prach,\nchrápe dál podzimní pán.\nVyzkoumej bombu, odpal ji - křach!\nOn odměnu nadělí nám!"
