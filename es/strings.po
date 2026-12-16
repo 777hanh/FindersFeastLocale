@@ -52,7 +52,7 @@ msgstr "¡Una casita de turrón,\ncon gomitas a montón!\n¡Llama sólo con raz�
 #. goldveins-hint
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
-msgstr "¡Oh, piedras resplandecientes,\ndivinas y relucientes!\n¡Para poder trabajar,\nuna herramienta hay de hallar!"
+msgstr "¡Oh, piedras resplandecientes,\ndivinas y relucientes!\n¡Para poder trabajar,\nla herramienta hemos de hallar!"
 
 #. spiderlogs-hint
 msgctxt "spiderlogs-hint"
