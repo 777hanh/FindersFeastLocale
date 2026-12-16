@@ -102,4 +102,4 @@ msgstr "Så søvnig og blød!\nMen med en næve ret grum!\nLad os vække bæstet
 #. beefalo-hint
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
-msgstr "De hyggede sig på sletterne,\nMen nu er stemningen presset.\nHjælp os med at søge;\ngGrav kalvene fri fra græsset! "
+msgstr "De hyggede sig på sletterne,\nMen nu er stemningen presset.\nHjælp os med at søge;\nGrav kalvene fri fra græsset! "
