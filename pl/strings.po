@@ -97,4 +97,9 @@ msgstr "Dziwne to pokoje,\nBlaszek w nich bez liku!\nZbierz tuzin dla zabawy,\nM
 #. bearger-hint
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
-msgstr "Kudłaty śpioch na ziemi leży,\nW zimowym śnie pogrążony.\nZróbmy potworny hałas,\nNiech olbrzym zostanie zbudzony!"
+msgstr "Kudłaty śpioch na ziemi leży,\nW zimowym śnie pogrążony.\nZróbmy ko-koszmarny hałas,\nNiech olbrzym zostanie zbudzony!"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "Wędrówka po równinach\nTak bardzo nas rozprasza!\nOdszukaj i sprowadź cielęta,\nTo wielka prośba nasza!"
