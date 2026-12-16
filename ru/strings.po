@@ -98,3 +98,8 @@ msgstr "Под шляпками обнаружена\nСпорщиков цел�
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "Тут лохматый здоровяк\nВ спячку лёг напрасно.\nПоднять его поможет\nКокос взрывоопасный!"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "По саваннам гуляя -\nВсе вокруг отвлекают.\nПомоги-ка найти\nТелят, что в прятки играют!"
