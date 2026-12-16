@@ -102,4 +102,9 @@ msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "A legszőrösebb álomszuszék,\nnyugodtan hibernál a földön.\nKeltsük fel a nagy fenevadat,\negy Kókuszfóniás hanggal!"
 
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "Barangolás a réten,\nez hát annyira zavaró.\nKeresni kérlek segíts,\nBorjúinkat ki kell bányászni!\n"
+
 
