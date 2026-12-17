@@ -105,3 +105,8 @@ msgstr "Der zotteligste Schläfer,\nauf dem Boden überwinternd.\nLasst uns das 
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "Ein Streifzug durch das Flachland,\nist ach so ablenkend.\nBitte hilf uns beim Suchen,\nunsere Kälber müssen geborgen werden!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "Wir sind so groß und furchteinflößend,\nEinige nadelige Freunde!\nSieh, ob du uns finden kannst,\nunter all dem Grün!"
