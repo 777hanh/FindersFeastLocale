@@ -103,3 +103,8 @@ msgstr "Spavač najdlakaviji,\nna tlu je u hibernaciji!\nProbudimo zverku veliku
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "Lutanje nizijama golim,\nometajuće, baš ne volim!\nPomozi za pronalaženje,\nmladunčad treba izvlačenje!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "Mi smo strašni divovi,\npravi četinarski drugovi!\nKako da nas nađeš gledaj,\nsilnom se zelenilu ne daj!"
