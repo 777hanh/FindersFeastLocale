@@ -102,4 +102,9 @@ msgstr "Peludo dormilón,\nyace en tierra, muy bufónico.\n¡Despertemos al gran
 #. beefalo-hint
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
-msgstr "Andando por la pradera,\nes fácil distraerse.\n¡Por favor, busca dondequiera,\nlas crías deben aparecerse!"
+msgstr "Andando por la pradera,\nes fácil distraerse.\n¡Por favor, busca dondequiera,\nlas crías deben extraerse!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "¡Somos grandes y tan temibles,\nAlgunos amigos coníferos!\nBúsquennos, si son hábiles,\nentre verdes altaneros!"
