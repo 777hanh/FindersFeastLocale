@@ -107,4 +107,8 @@ msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "Barangolás a réten,\nez hát annyira zavaró.\nKeresni kérlek segíts,\nBorjúinkat ki kell bányászni!"
 
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "Nagyok és néha rémesek,\nnéhány tűlevelű barátod!\ntalálj meg minket ha tudsz,\nrejtőzködve a fenyvesek közt!"
 
