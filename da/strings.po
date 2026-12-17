@@ -107,4 +107,4 @@ msgstr "De hyggede sig på sletterne,\nMen nu er stemningen presset.\nHjælp os 
 #. treeguards-hint
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
-msgstr "Vi er skovens vogtere;\nKegler - farlige og høje!\nFind os blandt det grønne.\nSkynd dig - vis lidt møje!"
+msgstr "Vi er skovens vogtere;\nNåletræer - farlige og høje!\nFind os blandt det grønne.\nSkynd dig - vis lidt møje!"
