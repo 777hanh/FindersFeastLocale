@@ -98,3 +98,13 @@ msgstr "Les plus étranges des champis!\nRemplis jusqu'aux lamelles!\nRécupéro
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "Le dormeur le plus velouté,\nhibernant comme un mort.\nRéveillons cette grosse bébête,\navec une cocophonie sonore!"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "Les balades dans les plaines,\nsont ô, si distrayantes.\nS'il vous plait, aidez-nous et cherchez,\nnos veaux ont besoin d'aide!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "Nous sommes si grands et effrayants,\nQuelques amis conifère!\nVoyons si vous pouvez nous trouver,\nau travers de tout ce vert!"

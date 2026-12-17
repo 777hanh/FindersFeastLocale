@@ -90,3 +90,8 @@ msgstr "Mũ gì chẳng có ai đội? \nQuanh thân gỗ rỗng mọc đầy! \
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "Quái thú lông xù đang ngủ say, \nGom đồ đem tới cỗ máy này. \nChế thứ gì nổ vang trời đất, \nCho gã khổng lồ choàng tỉnh ngay!"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "Mải mê rong ruổi giữa đồng hoang, \nBê con khuất bóng giữa cỏ vàng. \nVạch từng bụi cỏ tìm cho kỹ, \nĐưa chúng về đàn, chớ muộn màng!"

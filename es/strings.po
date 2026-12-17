@@ -52,12 +52,12 @@ msgstr "¡Una casita de turrón,\ncon gomitas a montón!\n¡Llama sólo con raz�
 #. goldveins-hint
 msgctxt "goldveins-hint"
 msgid "O' glittering stones,\nto harvest, divine!\nBefore work can begin,\na tool we must find!"
-msgstr "¡Oh, piedras resplandecientes,\ndivinas y relucientes!\n¡Para poder trabajar,\nuna herramienta hemos de hallar!"
+msgstr "¡Oh, piedras resplandecientes,\ndivinas y relucientes!\n¡Para poder trabajar,\nla herramienta hemos de hallar!"
 
 #. spiderlogs-hint
 msgctxt "spiderlogs-hint"
 msgid "Inside here is dark\nAnd it was once so tall\nPlease find out where I'm hidden,\nsideways from the fall."
-msgstr "Adentro está oscuro\nY hasta el cielo fue su lumbre\nPor favor, encuentra mi escondedero,\nde lado tras el derrumbe."
+msgstr "Adentro sin lucero\nY hasta el cielo fue su lumbre\nPor favor, busca mi escondedero,\nde lado tras el derrumbe."
 
 #. snowballs-hint
 msgctxt "snowballs-hint"
@@ -92,9 +92,19 @@ msgstr "Un manjar para tostar,\ny humo que perfumar.\n¡Es hora de encender,\ny 
 #. mushrooms-hint
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
-msgstr "¡Qué lugar tan peculiar!\n¡Habitan pequeños con sombrero!\n¡Juntemos sin parar,\nuna docena antes de enero!"
+msgstr "¡Qué bosque tan peculiar!\n¡Habitan pequeños con sombrero!\n¡Juntemos sin parar,\nuna docena antes de enero!"
 
 #. bearger-hint
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "Peludo dormilón,\nyace en tierra, muy bufónico.\n¡Despertemos al grandulón,\ncon un sonido cocofónico!"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "Andando por la pradera,\nes fácil distraerse.\n¡Por favor, busca dondequiera,\nlas crías deben extraerse!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "¡Somos grandes y tan temibles,\nAlgunos amigos coníferos!\nBúsquennos, si son hábiles,\nentre verdes altaneros!"
