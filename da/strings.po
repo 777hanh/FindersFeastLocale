@@ -103,3 +103,8 @@ msgstr "Så søvnig og blød!\nMen med en næve ret grum!\nLad os vække bæstet
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "De hyggede sig på sletterne,\nMen nu er stemningen presset.\nHjælp os med at søge;\nGrav kalvene fri fra græsset! "
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "Vi er skovens vogtere;\nKegler - farlige og høje!\nFind os blandt det grønne.\nSkynd dig - vis lidt møje!"
