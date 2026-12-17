@@ -113,3 +113,9 @@ msgstr "Kdo hledá, najde je.\nKošíků chlouby.\nTucet jich posbírej\na máš
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "Kokos, lano a střelný prach,\nchrápe dál podzimní pán.\nVyzkoumej bombu, odpal ji - křach!\nOn odměnu nadělí nám!"
+
+#. Day 16
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "Na savaně v kupce sena\ntelátka si skotačí\nvyhrabej je prosím zcela\nsama na to nestačí."
