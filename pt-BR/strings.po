@@ -103,3 +103,8 @@ msgstr "O dorminhoco mais peludo,\nhibernando no chão.\nVamos acordar a grande 
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "Um passeio pelo campo,\né fácil se distrair.\nAjude a procurar,\nnossos bezerros vamos reunir!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "Somos grandes e assustadores,\nAmigos dos pinheiros!\nTente nos encontrar,\nEntre árvores e canteiros!"
