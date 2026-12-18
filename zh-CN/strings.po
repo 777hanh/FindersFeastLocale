@@ -143,3 +143,8 @@ msgstr "先别急着刀斧入库！\n这趟差事得找几把才行。\n砍光�
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "照着说明书来探索！\n噢，那可真是壮观！\n从底到顶依次找，\n两只手可以互换！"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "我们个个泄了气，\n都想好好透透气。\n可别给我们充太满，\n不然“砰”！千万留意！"
