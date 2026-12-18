@@ -118,3 +118,8 @@ msgstr "工具快快收集齐！\n这片地形不牢固。\n建起堡垒高又�
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "你觉得能找到我？\n满身鹿角一只眼？\n我藏得可真是妙，\n有胆就来瞧一瞧！"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "每日训练没着落，\n少了它我可受不住。\n找齐壶铃、实心球、哑铃，\n我就又生龙活虎！"

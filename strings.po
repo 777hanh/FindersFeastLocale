@@ -120,3 +120,8 @@ msgstr "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortr
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
