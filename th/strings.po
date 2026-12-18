@@ -108,3 +108,8 @@ msgstr "เดินเตร่ไปกลางทุ่ง\nเพลิน�
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "พวกเราตัวโต น่าผวา\nเป็นเพื่อนพ้องของต้นสน\nลองมองหาพวกเราดูสิ\nท่ามกลางไม้เขียวสุดสายตา!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "ฟองอะไรผุดเต็มบึงกว้าง\nใต้น้ำมีเจ้าตัวน่าผวา!\nมาช่วยกันเยือนหนองน้ำ\nปลุกพวกเราให้โผล่ขึ้นมา!"
