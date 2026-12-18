@@ -130,3 +130,8 @@ msgstr "A missing routine,\nthat I can't live without.\nFind bell, ball and weig
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
