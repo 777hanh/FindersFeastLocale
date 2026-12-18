@@ -95,3 +95,8 @@ msgstr "En tüylü uykucu,\nyerde kış uykusunda horlar.\nKoca canavar uyansın
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "Ovada gezinmekten\naklımız hep havada!\nYardım et, her yeri ara,\nyavrular mahsur orada!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "Kocaman ve ürkütücüyüz,\niğne yapraklı dostlarız!\nBakalım bulabilecek misin,\nyeşillerin arasında saklıyız!"
