@@ -108,3 +108,8 @@ msgstr "Um passeio pelo campo,\né fácil se distrair.\nAjude a procurar,\nnosso
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "Somos grandes e assustadores,\nAmigos dos pinheiros!\nTente nos encontrar,\nEntre árvores e canteiros!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "O que são todas essas bolhas?\nHá monstros no fundo!\nVenha visitar os pântanos,\ne nos faça emergir num segundo!"
