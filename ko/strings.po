@@ -108,3 +108,8 @@ msgstr "건초 더미 속에 머리 처박은 채,\n송아지가 거꾸로 콕 �
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "우린 아주 커다랗고 무섭다네!\n뾰족뾰족 바늘잎의 친구라네!\n초록빛이 가득한 곳 숨어 있지,\n어디 한번 우리들을 찾아볼래?"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "보글보글 저 거품은 무엇일까?\n물밑에는 무서운 게 숨어 있네!\n이 늪으로 우리들을 찾아와 봐,\n숨 쉬러 물 위로 나오게 해 줄래?"
