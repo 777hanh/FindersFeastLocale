@@ -103,3 +103,8 @@ msgstr "椰子繩子不可少，\n炸藥也得找一找。\n巧製椰彈轟隆�
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "平原漫步望四方，\n乾草堆裡誰在藏？\n小牛倒栽蹄亂晃，\n快來救牠回身旁！"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "身形高大真威風，\n針葉好友藏林中。\n四下盡是青青綠，\n看看能否覓行蹤！"

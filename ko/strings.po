@@ -103,3 +103,8 @@ msgstr "야자 열매 밧줄에 화약 더하고,\n뚝딱뚝딱 야자 폭탄 �
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "건초 더미 속에 머리 처박은 채,\n송아지가 거꾸로 콕 박혔다네!\n하늘 향해 버둥대는 발을 찾아,\n어서 꺼내 달라며 도움 청하네!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "우린 아주 커다랗고 무섭다네!\n뾰족뾰족 바늘잎의 친구라네!\n초록빛이 가득한 곳 숨어 있지,\n어디 한번 우리들을 찾아볼래?"
