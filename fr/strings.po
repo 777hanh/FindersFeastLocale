@@ -107,4 +107,9 @@ msgstr "Les balades dans les plaines,\nsont ô, si distrayantes.\nS'il vous plai
 #. treeguards-hint
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
-msgstr "Nous sommes si grands et effrayants,\nQuelques amis conifère!\nVoyons si vous pouvez nous trouver,\nau travers de tout ce vert!"
+msgstr "Nous sommes si grands et effrayants,\nQuelques amis conifères!\nVoyons si vous pouvez nous trouver,\nau travers de tout ce vert!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "Quelles sont toutes ces bulles?\nEn dessous s'y cache une terreur!\nVenez visiter ces marais,\nFaites-nous remonter pour de l'air!"
