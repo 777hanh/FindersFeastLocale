@@ -150,3 +150,8 @@ msgstr "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP 
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"

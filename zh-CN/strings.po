@@ -148,3 +148,8 @@ msgstr "照着说明书来探索！\n噢，那可真是壮观！\n从底到顶�
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "我们个个泄了气，\n都想好好透透气。\n可别给我们充太满，\n不然“砰”！千万留意！"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "一切为了女王陛下！\n井井有条好安排！\n替她凑齐一打孩子，\n再把她本尊点出来！"
