@@ -153,3 +153,8 @@ msgstr "我们个个泄了气，\n都想好好透透气。\n可别给我们充�
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "一切为了女王陛下！\n井井有条好安排！\n替她凑齐一打孩子，\n再把她本尊点出来！"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "几份吓人的零嘴！\n多喂她一些吧！\n吃顿怪物大餐，\n她就会长得好大！"
