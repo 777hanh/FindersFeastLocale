@@ -108,3 +108,8 @@ msgstr "Рівнини зовуть —\nДе там пильнувати!\nЧи
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "Ми грізні й могутні,\nСоснові брати!\nУ зелені лісу\nНас спробуй знайти!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "Що там булькоче?\nПід тванню — біда!\nЗайди на болото —\nНас вимани з дна!"
