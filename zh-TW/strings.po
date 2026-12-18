@@ -108,3 +108,8 @@ msgstr "平原漫步望四方，\n乾草堆裡誰在藏？\n小牛倒栽蹄亂�
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "身形高大真威風，\n針葉好友藏林中。\n四下盡是青青綠，\n看看能否覓行蹤！"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "水面泡泡冒不停，\n底下藏著怪東西。\n快來沼澤走一趟，\n喚咱上來透口氣！"
