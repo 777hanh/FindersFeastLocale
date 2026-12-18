@@ -108,3 +108,8 @@ msgstr "Wędrówka po równinach\nTak bardzo nas rozprasza!\nOdszukaj i sprowad�
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "Wielcy, groźni, choć przyjaźni,\nIgły zamiast liści mamy!\nSpróbuj nas znaleźć wśród zieleni,\nTo właśnie tam się ukrywamy!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "Skąd te wszystkie bąbelki?\nPod wodą groza się skrywa!\nOdwiedź nasze mokradła,\nNiech każdy z nas wypływa!"
