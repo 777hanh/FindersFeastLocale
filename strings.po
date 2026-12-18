@@ -110,3 +110,8 @@ msgstr "What are all those bubbles?\nUnderneath is a scare!\nCome visit these ma
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
