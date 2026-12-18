@@ -103,3 +103,8 @@ msgstr "Тут лохматый здоровяк\nВ спячку лёг нап�
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "По саваннам гуляя -\nВсе вокруг отвлекают.\nПомоги-ка найти\nТелят, что в прятки играют!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "Размером поражающие, ужас внушающие\nДрузья из хвойных лесов!\nПопробуй найди ты нас среди\nЗелёных природы тонов!"
