@@ -85,6 +85,7 @@ msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plent
 msgstr "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 
 #. bearger-hint
+# cocophonous = A portmanteau of coconut + cacophonous
 msgctxt "bearger-hint"
 msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
 msgstr "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
