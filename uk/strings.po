@@ -107,4 +107,4 @@ msgstr "Рівнини зовуть —\nДе там пильнувати!\nЧи
 #. treeguards-hint
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
-msgstr "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "Ми грізні й могутні,\nСоснові брати!\nУ зелені лісу\nНас спробуй знайти!"
