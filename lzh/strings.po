@@ -103,3 +103,8 @@ msgstr "椰實與繩，\n火藥亦備。\n合製椰彈，\n轟驚獸寐！"
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "犢陷草堆，\n首下蹄揮。\n共尋相救，\n脫困而歸！"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "巨軀可畏，\n針葉友儔。\n隱於叢綠，\n試向林求！"
