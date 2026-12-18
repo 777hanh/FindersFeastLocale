@@ -108,3 +108,8 @@ msgstr "草原ぶらりとお散歩中、\nついつい気が散っちゃうの�
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "われら大きくおっかない、\n針葉樹のなかまたち！\nさあ、さがしにきてごらん、\n生い茂るみどりの中から！"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "あのぶくぶくはなあに？\n下にはコワ〜いものが！\nこの沼地へと遊びにおいで、\nぼくらに息継ぎさせておくれ！"
