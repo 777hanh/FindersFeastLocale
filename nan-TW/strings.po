@@ -108,3 +108,8 @@ msgstr "草埔踅踅四界看，\n草堆牛囝倒頭栽。\n四跤朝天出袂�
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "大漢閣惡真厲害，\n針葉朋友招你來。\n藏佇青翠樹林內，\n看覓幾擺揣出來！"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "水泡仔對佗位來，\n下底有物欲嚇你。\n來湳仔地踅一擺，\n叫阮浮起來換氣！"

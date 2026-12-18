@@ -108,3 +108,8 @@ msgstr "犢陷草堆，\n首下蹄揮。\n共尋相救，\n脫困而歸！"
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "巨軀可畏，\n針葉友儔。\n隱於叢綠，\n試向林求！"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "水泡紛起，\n下藏怪異。\n試臨沼澤，\n喚出換氣！"
