@@ -103,3 +103,8 @@ msgstr "เจ้าขนฟูนอนขด\nจำศีลนิ่งอ�
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "เดินเตร่ไปกลางทุ่ง\nเพลินจนใจลอยไปไกล\nมาช่วยกันตามหาลูกวัว\nแล้วพาออกมาให้ปลอดภัย!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "พวกเราตัวโต น่าผวา\nเป็นเพื่อนพ้องของต้นสน\nลองมองหาพวกเราดูสิ\nท่ามกลางไม้เขียวสุดสายตา!"
