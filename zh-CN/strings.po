@@ -113,3 +113,8 @@ msgstr "我们肚子有点饿，\n一群乌鸦满天过！\n去找我们爱吃�
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "工具快快收集齐！\n这片地形不牢固。\n建起堡垒高又大，\n一场雨来全融化！"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "你觉得能找到我？\n满身鹿角一只眼？\n我藏得可真是妙，\n有胆就来瞧一瞧！"
