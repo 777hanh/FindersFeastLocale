@@ -107,4 +107,4 @@ msgstr "По саваннам гуляя -\nВсе вокруг отвлекаю
 #. treeguards-hint
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
-msgstr "Размером поражающие, ужас внушающие\nДрузья из хвойных лесов!\nПопробуй найди, ты нас, среди\nЗелёных природы тонов!"
+msgstr "Размером поражающие, ужас внушающие\nДрузья из хвойных лесов!\nПопробуй найди ты нас среди\nЗелёных природы тонов!"
