@@ -103,3 +103,8 @@ msgstr "咱们又大又吓人，\n针叶林里好朋友！\n看看谁能把咱�
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "那些泡泡是个啥？\n底下藏着大惊吓！\n快来沼泽走一趟，\n让咱上来透口气！"
+
+#. crows-hint
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "我们肚子有点饿，\n一群乌鸦满天过！\n去找我们爱吃的，\n地上散着一大堆"
