@@ -110,3 +110,8 @@ msgstr "Ein Streifzug durch das Flachland,\nist ach so ablenkend.\nBitte hilf un
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "Wir sind so groß und furchteinflößend,\nEinige nadelige Freunde!\nSieh, ob du uns finden kannst,\nunter all dem Grün!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "Was sind all diese Blasen?\nDarunter ist ein Schreck!\nKomm besuch diese Sümpfe,\nbring uns dazu, nach Luft zu schnappen!"
