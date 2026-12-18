@@ -108,3 +108,8 @@ msgstr "По саваннам гуляя -\nВсе вокруг отвлекаю
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "Размером поражающие, ужас внушающие\nДрузья из хвойных лесов!\nПопробуй найди ты нас среди\nЗелёных природы тонов!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "Что за пузыри повсюду?\nСтрах таится под водой!\nПосети нашу запруду —\nСделаем мы вдох большой!"
