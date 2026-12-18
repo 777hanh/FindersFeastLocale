@@ -114,4 +114,4 @@ msgstr "Wir sind so groß und furchteinflößend,\nEinige nadelige Freunde!\nSie
 #. marshmerms-hint
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
-msgstr "Was sind all diese Blasen?\nDartuner ist ein Schreck!\nKomm besuch diese Sümpfe,\nbring uns dazu, nach Luft zu schnappen!"
+msgstr "Was sind all diese Blasen?\nDarunter ist ein Schreck!\nKomm besuch diese Sümpfe,\nbring uns dazu, nach Luft zu schnappen!"
