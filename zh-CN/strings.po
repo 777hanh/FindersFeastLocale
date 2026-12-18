@@ -98,3 +98,8 @@ msgstr "平原上面来闲逛，\n逛得人人直分神。\n快来帮忙找一�
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "咱们又大又吓人，\n针叶林里好朋友！\n看看谁能把咱找，\n绿色丛中藏得好！"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "那些泡泡是个啥？\n底下藏着大惊吓！\n快来沼泽走一趟，\n让咱上来透口气！"

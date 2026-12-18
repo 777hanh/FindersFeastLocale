@@ -95,3 +95,8 @@ msgstr "Quái thú lông xù đang ngủ say, \nGom đồ đem tới cỗ máy n
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "Mải mê rong ruổi giữa đồng hoang, \nBê con khuất bóng giữa cỏ vàng. \nVạch từng bụi cỏ tìm cho kỹ, \nĐưa chúng về đàn, chớ muộn màng!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "Cao lớn, trông mà phát khiếp, \nLá kim tua tủa đầy cành. \nĐố bạn tìm ra chúng tớ \nGiữa muôn vàn tán cây xanh!"

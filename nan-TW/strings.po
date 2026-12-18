@@ -103,3 +103,8 @@ msgstr "椰子索仔攏揣來，\n炸藥嘛著揣來排。\n鬥做椰彈轟一�
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
 msgstr "草埔踅踅四界看，\n草堆牛囝倒頭栽。\n四跤朝天出袂去，\n鬥陣共伊救出來！"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "大漢閣惡真厲害，\n針葉朋友招你來。\n藏佇青翠樹林內，\n看覓幾擺揣出來！"
