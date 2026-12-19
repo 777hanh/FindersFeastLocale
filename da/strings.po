@@ -108,3 +108,13 @@ msgstr "De hyggede sig på sletterne,\nMen nu er stemningen presset.\nHjælp os 
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "Vi er skovens vogtere;\nNåletræer - farlige og høje!\nFind os blandt det grønne.\nSkynd dig - vis lidt møje!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "Hvor kommer boblerne fra?\nNoget uhyggeligt under dem venter.\nKom besøg os i mosen\n- Så op til luften du os henter!"
+
+#. crows-hint
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "Vi er så sultne\nAt flokken kunne begå et mord!\nFind hvad vi trænger til;\nStrøet rundt på jord!"
