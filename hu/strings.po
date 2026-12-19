@@ -115,5 +115,5 @@ msgstr "Nagyok és néha rémesek,\nnéhány tűlevelű barátod!\ntalálj meg m
 #. marshmerms-hint
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
-msgstr "mi ez a sok buborék\nalatta rémségek bújnak!\nGyere látogass meg a mocsarat,\nCsalogass minket fel levegőért!"
+msgstr "mi ez a sok buborék\nalatta rémségek bújnak!\nGyere, látogasd meg a mocsarat,\nCsalogass minket fel levegőért!"
 
