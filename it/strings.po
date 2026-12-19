@@ -83,3 +83,24 @@ msgstr "Un dolcetto da abbrustolire,\ne un po' di fumo da far salire!\nToccateli
 msgctxt "mushrooms-hint"
 msgid "The strangest of rooms!\nFilled right to the gills!\nLet's gather a plenty,\na dozen for thrills!"
 msgstr "Hanno un cappello, ma non lo sanno indossare,\ntra muschi e foglie li potete trovare!\nCercateli tutti con attenzione,\nuna dozzina per la collezione!"
+
+#. bearger-hint
+# cocophonous = A portmanteau of coconut + cacophonous
+msgctxt "bearger-hint"
+msgid "The shaggiest sleeper,\nhibernating the ground.\nLet's wake the big beastie,\nwith a cocophonous sound!"
+msgstr "Quel bestione peloso dorme beato,\nsul terreno si è acciambellato!\nPer svegliarlo fate baccano,\ncon le noci di cocco alla mano!"
+
+#. beefalo-hint
+msgctxt "beefalo-hint"
+msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
+msgstr "Vagare in pianura è un vero piacere,\nma i nostri piccoli non riusciamo più a vedere!\nCercate dappertutto i piccolini,\ntirate fuori quei birichini!"
+
+#. treeguards-hint
+msgctxt "treeguards-hint"
+msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
+msgstr "Siamo giganti, alti e minacciosi,\nci mimetizziamo tra i boschi frondosi!\nSe ci volete scovare,\ntra le conifere dovete cercare!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "Quante bolle nell'acqua stagnante,\nsotto si cela qualcosa di inquietante!\nVenite in palude senza esitare,\ne fateci emergere per respirare!"
