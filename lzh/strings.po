@@ -113,3 +113,9 @@ msgstr "巨軀可畏，\n針葉友儔。\n隱於叢綠，\n試向林求！"
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "水泡紛起，\n下藏怪異。\n試臨沼澤，\n喚出換氣！"
+
+#. crows-hint
+# A murder of crows is the English term for a group of crows
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "群鴉腹餒，\n振翅將臨。\n所嗜穀種，\n散地可尋！"
