@@ -121,6 +121,6 @@ msgstr "mi ez a sok buborék\nalatta rémségek bújnak!\nGyere, látogasd meg a
 # A murder of crows is the English term for a group of crows
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
-msgstr "Picit éhesek vagyunk már,\na halál híre közeleg!\nTaláld meg mire éhezünk mi,\na földre szanaszéjjel szórva!"
+msgstr "Picit éhesek vagyunk már,\nrajzunk a halál hírével!\nTaláld meg mire éhezünk mi,\na földre szanaszéjjel szórva!"
 
 
