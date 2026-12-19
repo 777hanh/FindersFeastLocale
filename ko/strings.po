@@ -113,3 +113,9 @@ msgstr "우린 아주 커다랗고 무섭다네!\n뾰족뾰족 바늘잎의 친�
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "보글보글 저 거품은 무엇일까?\n물밑에는 무서운 게 숨어 있네!\n이 늪으로 우리들을 찾아와 봐,\n숨 쉬러 물 위로 나오게 해 줄래?"
+
+#. crows-hint
+# A murder of crows is the English term for a group of crows
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "배가 살짝 출출하네,\n까마귀 떼가 날아오네!\n우리가 먹고 싶은 씨앗을 찾아봐,\n땅 위 여기저기 흩어져 있네!"
