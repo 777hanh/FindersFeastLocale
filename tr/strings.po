@@ -100,3 +100,13 @@ msgstr "Ovada gezinmekten\naklımız hep havada!\nYardım et, her yeri ara,\nyav
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "Kocaman ve ürkütücüyüz,\niğne yapraklı dostlarız!\nBakalım bulabilecek misin,\nyeşillerin arasında saklıyız!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "Nedir bu baloncuklar?\nAltında korkunç bir şey var!\nBir uğra bataklığa,\nbizi yüzeye çıkar!"
+
+#. crows-hint
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "Biraz acıktık galiba,\nkarga sürüsü yolda!\nCanımızın çektiğini bul,\nyere saçılmış orda burda!"
