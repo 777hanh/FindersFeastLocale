@@ -108,3 +108,8 @@ msgstr "Лутање низијама голим,\nометајуће, баш н
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "Ми смо страшни дивови,\nправи четинарски другови!\nКако да нас нађеш гледај,\nсилном се зеленилу не дај!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "Шта су сви ти мехурови?\nИспод се крију страхови!\nГле мочвара, имаш ли слуха,\nдај да удахнемо ваздуха!"
