@@ -100,3 +100,8 @@ msgstr "Mải mê rong ruổi giữa đồng hoang, \nBê con khuất bóng gi�
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "Cao lớn, trông mà phát khiếp, \nLá kim tua tủa đầy cành. \nĐố bạn tìm ra chúng tớ \nGiữa muôn vàn tán cây xanh!"
+
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "Bọt gì sủi mãi chẳng ngơi?\nDưới đầm, quái dữ đang bơi lượn lờ.\nĐố ai dám tới gần bờ,\nNhử cho bọn tớ bất ngờ ngoi lên!"
