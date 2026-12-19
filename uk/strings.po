@@ -113,3 +113,9 @@ msgstr "Ми грізні й могутні,\nСоснові брати!\nУ з�
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "Що там булькоче?\nПід тванню — біда!\nЗайди на болото —\nНас вимани з дна!"
+
+#. crows-hint
+# A murder of crows is the English term for a group of crows
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "Зграя лине поклювати,\nГоді вже ловити ґав!\nНа землі шукай поживу —\nТи її лиш не проґав!"
