@@ -112,3 +112,8 @@ msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
 msgstr "Nagyok és néha rémesek,\nnéhány tűlevelű barátod!\ntalálj meg minket ha tudsz,\nrejtőzködve a fenyvesek közt!"
 
+#. marshmerms-hint
+msgctxt "marshmerms-hint"
+msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
+msgstr "mi ez a sok buborék\nalatta rémségek bújnak!\nGyere látogass meg a mocsarat,\nCsalogass minket fel levegőért!"
+
