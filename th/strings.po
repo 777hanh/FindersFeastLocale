@@ -113,3 +113,8 @@ msgstr "พวกเราตัวโต น่าผวา\nเป็นเพ
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "ฟองอะไรผุดเต็มบึงกว้าง\nใต้น้ำมีเจ้าตัวน่าผวา!\nมาช่วยกันเยือนหนองน้ำ\nปลุกพวกเราให้โผล่ขึ้นมา!"
+
+#. crows-hint
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "เจ้ากาหิวจนปากสั่น\nพากันบินพลันเป็นฝูง!\nหาของกินที่เราโปรดปราน\nที่โรยเกลื่อนบนพื้นให้ที!"
