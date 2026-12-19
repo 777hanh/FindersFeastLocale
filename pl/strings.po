@@ -113,3 +113,9 @@ msgstr "Wielcy, groźni, choć przyjaźni,\nIgły zamiast liści mamy!\nSpróbuj
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "Skąd te wszystkie bąbelki?\nPod wodą groza się skrywa!\nOdwiedź nasze mokradła,\nNiech każdy z nas wypływa!"
+
+#. crows-hint
+# A murder of crows is the English term for a group of crows
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "Mały głód nas dopada,\nNadlatuje wron gromada!\nZnajdź przysmaki upragnione,\nTu, na ziemi rozrzucone!"
