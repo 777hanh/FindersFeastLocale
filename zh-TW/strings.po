@@ -113,3 +113,9 @@ msgstr "身形高大真威風，\n針葉好友藏林中。\n四下盡是青青�
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "水面泡泡冒不停，\n底下藏著怪東西。\n快來沼澤走一趟，\n喚咱上來透口氣！"
+
+#. crows-hint
+# A murder of crows is the English term for a group of crows
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "肚子微餓咕咕叫，\n成群烏鴉就要到！\n快找種子填肚子，\n散落地上仔細瞧！"
