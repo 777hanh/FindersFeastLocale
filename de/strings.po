@@ -115,3 +115,14 @@ msgstr "Wir sind so groß und furchteinflößend,\nEinige nadelige Freunde!\nSie
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "Was sind all diese Blasen?\nDarunter ist ein Schreck!\nKomm besuch diese Sümpfe,\nbring uns dazu, nach Luft zu schnappen!"
+
+#. crows-hint
+# A murder of crows is the English term for a group of crows
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "Wir verspüren ein wenig Hunger,\neine Meute ist unterwegs!\nFinde wonach wir uns sehnen\nüber den Boden verstreut!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "Sammel all deine Werkzeuge!\nAuf dem lockeren Grund.\nDann baue Festungen\nDie im Regen zerfallen!"
