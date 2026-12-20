@@ -118,3 +118,8 @@ msgstr "Что за пузыри повсюду?\nСтрах таится под
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "Проголодались мы слегка,\nВоронья стая уж близка!\nНа землю погляди скорей:\nТам корм рассыпан для гостей!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "Собери-ка инструменты!\nТам, где зыбко и сыпуче.\nСтрой царей апартаменты,\nХоть дождь размоет эти кучи!"
