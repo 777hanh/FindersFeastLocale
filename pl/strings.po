@@ -119,3 +119,8 @@ msgstr "Skąd te wszystkie bąbelki?\nPod wodą groza się skrywa!\nOdwiedź nas
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "Mały głód nas dopada,\nNadlatuje wron gromada!\nZnajdź przysmaki upragnione,\nTu, na ziemi rozrzucone!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "Zbierz wszystkie narzędzia,\nGdzie grunt niepewny bywa!\nWznieś tam wspaniałe fortece,\nKtóre deszcz z łatwością zmywa!"
