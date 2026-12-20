@@ -117,3 +117,10 @@ msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "mi ez a sok buborék\nalatta rémségek bújnak!\nGyere, látogasd meg a mocsarat,\nCsalogass minket fel levegőért!"
 
+#. crows-hint
+# A murder of crows is the English term for a group of crows
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "Picit éhesek vagyunk most.\nVarjúrajunk gyorsan közeleg!\nTaláld meg, mi kell nekünk,\nFöldre szórva szanaszéjjel!"
+
+

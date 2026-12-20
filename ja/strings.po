@@ -113,3 +113,9 @@ msgstr "われら大きくおっかない、\n針葉樹のなかまたち！\n�
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "あのぶくぶくはなあに？\n下にはコワ〜いものが！\nこの沼地へと遊びにおいで、\nぼくらに息継ぎさせておくれ！"
+
+#. crows-hint
+# A murder of crows is the English term for a group of crows
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "ちょっぴりつつきたい気分、\nカラスの群れがやってくる！\nぼくらの好物見つけておくれ、\n地面にちらばってるはずさ！"

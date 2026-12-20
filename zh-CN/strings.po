@@ -108,3 +108,8 @@ msgstr "那些泡泡是个啥？\n底下藏着大惊吓！\n快来沼泽走一�
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "我们肚子有点饿，\n一群乌鸦满天过！\n去找我们爱吃的，\n地上散着一大堆"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "工具快快收集齐！\n这片地形不牢固。\n建起堡垒高又大，\n一场雨来全融化！"

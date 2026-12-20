@@ -113,3 +113,9 @@ msgstr "Ми смо страшни дивови,\nправи четинарск�
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "Шта су сви ти мехурови?\nИспод се крију страхови!\nГле мочвара, имаш ли слуха,\nдај да удахнемо ваздуха!"
+
+#. crows-hint
+# A murder of crows is the English term for a group of crows
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "Треба нам нека храна,\nстиже јато врана!\nЖудња наша да буде нађена,\nпо земљи је распршена!"
