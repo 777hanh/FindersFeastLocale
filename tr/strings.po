@@ -110,3 +110,8 @@ msgstr "Nedir bu baloncuklar?\nAltında korkunç bir şey var!\nBir uğra batakl
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "Biraz acıktık galiba,\nkarga sürüsü yolda!\nCanımızın çektiğini bul,\nyere saçılmış orda burda!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "Topla tüm aletlerini\nşu oynak zeminden!\nSonra kaleler yap,\nyağmurda eriyip giden!"
