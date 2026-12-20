@@ -87,7 +87,7 @@ msgstr "Носи в них вологі,\nА ікла — мов жала!\nЗн
 #. campfires-hint
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
-msgstr "Смаколик печеться,\nДимком повіває.\nТоркнися усіх —\nХай кожне палає!"
+msgstr "Підсмажмо смаколик,\nХай дим повіває!\nТоркнися усіх —\nХай кожне палає!"
 
 #. mushrooms-hint
 msgctxt "mushrooms-hint"
