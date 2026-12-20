@@ -113,3 +113,8 @@ msgstr "Размером поражающие, ужас внушающие\nДр
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "Что за пузыри повсюду?\nСтрах таится под водой!\nПосети нашу запруду —\nСделаем мы вдох большой!"
+
+#. crows-hint
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "Проголодались мы слегка,\nВоронья стая уж близка!\nНа землю погляди скорей:\nТам корм рассыпан для гостей!"
