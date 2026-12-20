@@ -122,4 +122,4 @@ msgstr "Проголодались мы слегка,\nВоронья стая �
 #. sandcastles-hint
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
-msgstr "Собери-ка инструменты!\nТам где зыбко и сыпуче.\nСтрой царей апартаменты,\nХоть дождь размоет эти кучи!"
+msgstr "Собери-ка инструменты!\nТам, где зыбко и сыпуче.\nСтрой царей апартаменты,\nХоть дождь размоет эти кучи!"
