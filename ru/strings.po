@@ -117,4 +117,4 @@ msgstr "Что за пузыри повсюду?\nСтрах таится под
 #. crows-hint
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
-msgstr "Мы голодны, летим сюда —\nВоронья стая, мы беда!\nНайди, что сможем поклевать.\nПодсказка: можно их сажать."
+msgstr "Проголодались мы слегка,\nВоронья стая уж близка!\nНа землю погляди скорей:\nТам корм рассыпан для гостей!"
