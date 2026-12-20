@@ -119,3 +119,8 @@ msgstr "Quelles sont toutes ces bulles?\nEn dessous s'y cache une terreur!\nVene
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "Nous avons un petit creux,\nune volée approche!\nTrouvez ce que nous désirons\nSemés à travers le sol!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "Récupérez vos outils!\nSur le terrain instable.\nPuis construisez des citadelles\nQui fondent sous la pluie!"
