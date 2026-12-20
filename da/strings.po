@@ -122,4 +122,4 @@ msgstr "Vi er så sultne\nAt flokken kunne begå et mord!\nFind hvad vi trænger
 #. sandcastles-hint
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
-mgstr "Find dit værktøj frem\nOg tag ud til sandet.\nByg dig en fæstning,\nDer kan vaskes væk i vandet!"
+msgstr "Find dit værktøj frem\nOg tag ud til sandet.\nByg dig en fæstning,\nDer kan vaskes væk i vandet!"
