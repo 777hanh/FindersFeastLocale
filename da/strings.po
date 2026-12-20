@@ -118,3 +118,8 @@ msgstr "Hvor kommer boblerne fra?\nNoget uhyggeligt under dem venter.\nKom besø
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "Vi er så sultne\nAt flokken kunne begå et mord!\nFind hvad vi trænger til;\nStrøet rundt på jord!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+mgstr "Find dit værktøj frem\nOg tag ud til sandet.\nByg dig en fæstning,\nDer kan vaskes væk i vandet!"
