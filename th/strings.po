@@ -118,3 +118,8 @@ msgstr "ฟองอะไรผุดเต็มบึงกว้าง\nใ�
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "เจ้ากาหิวจนปากสั่น\nพากันบินพลันเป็นฝูง!\nหาของกินที่เราโปรดปราน\nที่โรยเกลื่อนบนพื้นให้ที!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "จงคว้าเครื่องมือทั้งหมดที่มี\nบนผืนปฐพีอันแสนเปราะบาง\nแล้วก่อร่างสร้างป้อมปราการ\nที่จะมลายหายไปในสายฝน!"
