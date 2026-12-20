@@ -119,3 +119,8 @@ msgstr "보글보글 저 거품은 무엇일까?\n물밑에는 무서운 게 숨
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "배가 살짝 출출하네,\n까마귀 떼가 날아오네!\n우리가 먹고 싶은 씨앗을 찾아봐,\n땅 위 여기저기 흩어져 있네!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "필요한 도구들을 모두 챙겨 봐!\n발밑 땅은 이리저리 흔들리네!\n높다랗게 요새들을 세워 보자,\n비가 오면 스르르 다 무너지네!"
