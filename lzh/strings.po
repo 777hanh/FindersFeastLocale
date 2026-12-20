@@ -119,3 +119,8 @@ msgstr "水泡紛起，\n下藏怪異。\n試臨沼澤，\n喚出換氣！"
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "群鴉腹餒，\n振翅將臨。\n所嗜穀種，\n散地可尋！"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "諸器備齊，\n浮沙為基。\n築城立壘，\n雨至盡夷！"
