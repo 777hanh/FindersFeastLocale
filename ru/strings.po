@@ -123,3 +123,8 @@ msgstr "Проголодались мы слегка,\nВоронья стая �
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "Собери-ка инструменты!\nТам, где зыбко и сыпуче.\nСтрой царей апартаменты,\nХоть дождь размоет эти кучи!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Ты уверен, что найдёшь?\nРога два, а глаз... один?\nВ прятках очень я хорош -\nПускай размером исполин."
