@@ -124,3 +124,8 @@ msgstr "腹肚枵枵想欲食，\n烏鴉成陣欲飛來。\n緊揣種子予阮�
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "家私攏總款予好，\n沙地鬆鬆起城堡。\n鬥陣共城堆懸懸，\n雨水一落攏沖倒！"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "你敢揣我揣會著？\n鹿角獨目是招牌。\n我囥甲你揣袂著，\n看你幾擺揣出來！"
