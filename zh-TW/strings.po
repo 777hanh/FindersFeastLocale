@@ -119,3 +119,8 @@ msgstr "水面泡泡冒不停，\n底下藏著怪東西。\n快來沼澤走一�
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "肚子微餓咕咕叫，\n成群烏鴉就要到！\n快找種子填肚子，\n散落地上仔細瞧！"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "工具樣樣準備好，\n鬆軟地上築城堡。\n高牆堡壘堆起來，\n一場雨落全沖倒！"

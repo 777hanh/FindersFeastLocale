@@ -87,7 +87,7 @@ msgstr "Носи в них вологі,\nА ікла — мов жала!\nЗн
 #. campfires-hint
 msgctxt "campfires-hint"
 msgid "A treat to toast,\na warm smell of smoke.\nIt's time to light them all,\nso give them a poke!"
-msgstr "Смаколик печеться,\nДимком повіває.\nТоркнися усіх —\nХай кожне палає!"
+msgstr "Підсмажмо смаколик,\nХай дим повіває!\nТоркнися усіх —\nХай кожне палає!"
 
 #. mushrooms-hint
 msgctxt "mushrooms-hint"
@@ -119,3 +119,8 @@ msgstr "Що там булькоче?\nПід тванню — біда!\nЗай
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "Зграя лине поклювати,\nГоді вже ловити ґав!\nНа землі шукай поживу —\nТи її лиш не проґав!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "Готуй інструменти —\nПісок під ногами!\nЗведи тут фортеці,\nЩо змиє дощами!"

@@ -119,3 +119,8 @@ msgstr "水泡仔對佗位來，\n下底有物欲嚇你。\n來湳仔地踅一�
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "腹肚枵枵想欲食，\n烏鴉成陣欲飛來。\n緊揣種子予阮食，\n散佇塗跤四界是！"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "家私攏總款予好，\n沙地鬆鬆起城堡。\n鬥陣共城堆懸懸，\n雨水一落攏沖倒！"
