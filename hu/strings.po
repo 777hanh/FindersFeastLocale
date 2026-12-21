@@ -124,3 +124,7 @@ msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nst
 msgstr "Picit éhesek vagyunk most.\nVarjúrajunk gyorsan közeleg!\nTaláld meg, mi kell nekünk,\nFöldre szórva szanaszéjjel!"
 
 
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "Vedd kezedbe eszközeidet!\nKészülj bizonytalan terepre.\nTán építs egy erődítményt\nami elmúlik az esőben!"
