@@ -126,3 +126,8 @@ msgstr "Wir verspüren ein wenig Hunger,\nein Schwarm ist im Anflug!\nFinde, won
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "Sammel all deine Werkzeuge!\nAuf dem lockeren Grund.\nDann baue Festungen\nDie im Regen zerfallen!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Denkst du, du kannst mich finden?\nAlle Geweihe, ein Auge?\nIch habe mich gut versteckt,\nalso versuch es doch!"
