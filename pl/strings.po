@@ -124,3 +124,8 @@ msgstr "Mały głód nas dopada,\nNadlatuje wron gromada!\nZnajdź przysmaki upr
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "Zbierz wszystkie narzędzia,\nGdzie grunt niepewny bywa!\nWznieś tam wspaniałe fortece,\nKtóre deszcz z łatwością zmywa!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Czy zdołasz mnie odnaleźć?\nWielkie poroże i jedno oko mam!\nUkryłem się znakomicie,\nSpróbuj odnaleźć mnie sam!"
