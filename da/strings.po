@@ -123,3 +123,8 @@ msgstr "Vi er så sultne\nAt flokken kunne begå et mord!\nFind hvad vi trænger
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "Find dit værktøj frem\nOg tag ud til sandet.\nByg dig en fæstning,\nDer kan vaskes væk i vandet!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Tror du at du kan finde mig?\nGevir, og øje kun et!\nJeg har gemt mig ret godt,\nDet bliver ikke let!"
