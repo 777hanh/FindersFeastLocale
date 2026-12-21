@@ -124,3 +124,8 @@ msgstr "배가 살짝 출출하네,\n까마귀 떼가 날아오네!\n우리가 �
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "필요한 도구들을 모두 챙겨 봐!\n발밑 땅은 이리저리 흔들리네!\n높다랗게 요새들을 세워 보자,\n비가 오면 스르르 다 무너지네!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "과연 너는 나를 찾아낼 수 있니?\n사슴뿔에 눈은 딱 하나뿐이야!\n꼭꼭 숨어 흔적조차 안 보이지,\n어디 한번 나를 찾아 도전해 봐!"
