@@ -119,3 +119,8 @@ msgstr "Šta su svi ti mehurovi?\nIspod se kriju strahovi!\nGle močvara, imaš 
 msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "Treba nam neka hrana,\nstiže jato vrana!\nŽudnja naša da bude nađena,\npo zemlji je raspršena!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "Sakupi sve alate žestoke!\nNa terenu nestabilnom!\nZatim sagradi kule visoke,\nrastvorene kišom običnom!"
