@@ -131,3 +131,9 @@ msgstr "Sammel all deine Werkzeuge!\nAuf dem lockeren Grund.\nDann baue Festunge
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "Denkst du, du kannst mich finden?\nMit Geweih und einem Auge?\nIch habe mich gut versteckt,\nalso versuch es doch!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "Eine fehlende Routine,\nohne die ich nicht leben kann.\nFinde Hantel, Ball und Gewichte,\nund ich werde da sein!"
+# Since "bell" refers to a kettlebell and in Germany we have no different word for kettlebells I translated it as a "Hantel" = "dumbbell"
