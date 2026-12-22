@@ -129,3 +129,8 @@ msgstr "Reúna suas ferramentas!\nNum terreno que pode ceder.\nErga grandes fort
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "Será que consegue me encontrar?\nChifres e um só olho a brilhar!\nMe escondi muito bem,\nmas não custa tentar!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "Uma rotina que perdi,\nsem ela não sei viver.\nAche o sino, a bola e os pesos,\ne logo vão me ver!"
