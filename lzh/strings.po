@@ -124,3 +124,8 @@ msgstr "群鴉腹餒，\n振翅將臨。\n所嗜穀種，\n散地可尋！"
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "諸器備齊，\n浮沙為基。\n築城立壘，\n雨至盡夷！"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "能覓吾蹤？\n鹿角獨瞳。\n藏身甚巧，\n且試爾功！"

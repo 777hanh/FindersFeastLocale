@@ -102,12 +102,12 @@ msgstr "Тут лохматый здоровяк\nВ спячку лёг нап�
 #. beefalo-hint
 msgctxt "beefalo-hint"
 msgid "A roam on the plains,\nis oh, so distracting.\nPlease help out and search,\nour calves need extracting!"
-msgstr "По саваннам гуляя -\nВсе вокруг отвлекают.\nПомоги-ка найти\nТелят, что в прятки играют!"
+msgstr "Телят потеряли,\nГуляя в степи.\nМой друг, отыскать их\nТы нам помоги!"
 
 #. treeguards-hint
 msgctxt "treeguards-hint"
 msgid "We are big and so fearsome,\nSome coniferous friends!\nSee if you can come find us,\namongst all the greens!"
-msgstr "Размером поражающие, ужас внушающие\nДрузья из хвойных лесов!\nПопробуй найди ты нас среди\nЗелёных природы тонов!"
+msgstr "Мы — грозные гиганты\nИ все родны по хвое!\nС тобой играем в прятки\nВ вечнозелёном доле."
 
 #. marshmerms-hint
 msgctxt "marshmerms-hint"
@@ -122,4 +122,9 @@ msgstr "Проголодались мы слегка,\nВоронья стая �
 #. sandcastles-hint
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
-msgstr "Собери-ка инструменты!\nТам, где зыбко и сыпуче.\nСтрой царей апартаменты,\nХоть дождь размоет эти кучи!"
+msgstr "Бери инструменты, строитель,\nИ пять крепостей возведи!\nТвой труд не забудут великий,\nПока не прольются дожди."
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Ты уверен, что найдёшь?\nРога два, а глаз... один?\nВ прятках очень я хорош —\nПусть размером исполин."

@@ -124,3 +124,8 @@ msgstr "肚子微餓咕咕叫，\n成群烏鴉就要到！\n快找種子填肚�
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "工具樣樣準備好，\n鬆軟地上築城堡。\n高牆堡壘堆起來，\n一場雨落全沖倒！"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "自認眼尖找得到？\n鹿角獨眼是記號。\n藏身巧妙難發現，\n不妨動身瞧一瞧！"

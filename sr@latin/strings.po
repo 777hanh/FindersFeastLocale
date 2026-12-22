@@ -124,3 +124,8 @@ msgstr "Treba nam neka hrana,\nstiže jato vrana!\nŽudnja naša da bude nađena
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "Sakupi sve alate žestoke!\nNa terenu nestabilnom!\nZatim sagradi kule visoke,\nrastvorene kišom običnom!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Moš li me naći, misliš li?\nRogovi i oko, vidiš li?\nSakrio sam se vešto,\npokušaj uraditi nešto!"

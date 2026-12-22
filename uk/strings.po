@@ -124,3 +124,8 @@ msgstr "Зграя лине поклювати,\nГоді вже ловити ґ
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "Готуй інструменти —\nПісок під ногами!\nЗведи тут фортеці,\nЩо змиє дощами!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Весь рогатий, одноокий,\nЗаховався я нівроку!\nТи ж в обидва поглядай —\nНу ж бо, спробуй, відшукай!"

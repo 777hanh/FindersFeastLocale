@@ -113,3 +113,19 @@ msgstr "Somos grandes e assustadores,\nAmigos dos pinheiros!\nTente nos encontra
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "O que são todas essas bolhas?\nHá monstros no fundo!\nVenha visitar os pântanos,\ne nos faça emergir num segundo!"
+
+#. crows-hint
+# A murder of crows is the English term for a group of crows
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "Estamos com uma fominha,\num bando de corvos esfomeado!\nProcure o que desejamos,\npelo chão está espalhado!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "Reúna suas ferramentas!\nNum terreno que pode ceder.\nErga grandes fortalezas\nQue a chuva vai dissolver!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Será que consegue me encontrar?\nChifres e um só olho a brilhar!\nMe escondi muito bem,\nmas não custa tentar!"
