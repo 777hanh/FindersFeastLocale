@@ -129,3 +129,8 @@ msgstr "Zbierz wszystkie narzędzia,\nGdzie grunt niepewny bywa!\nWznieś tam ws
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "Czy zdołasz mnie odnaleźć?\nWielkie poroże i jedno oko mam!\nUkryłem się znakomicie,\nSpróbuj odnaleźć mnie sam!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "Bez treningu żyć nie mogę,\nJuż mi ćwiczeń brakuje!\nZnajdź odważnik, piłkę i hantle,\nA wkrótce tu zawędruję!"
