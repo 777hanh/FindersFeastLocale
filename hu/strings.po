@@ -127,4 +127,11 @@ msgstr "Picit éhesek vagyunk most.\nVarjúrajunk gyorsan közeleg!\nTaláld meg
 #. sandcastles-hint
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
-msgstr "Vedd kezedbe eszközeidet!\nKészülj bizonytalan terepre.\nTán építs egy erődítményt\nami elmúlik az esőben!"
+msgstr "Vedd kezedbe minden eszközöd!\nKészülj bizonytalan terepre.\nAztán építs egy erődítményt\nami elmúlik az esőben!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Azt hiszed meg tudsz találni?\nAgancsos, alatta fél szem?\nElbújtam de furfangosan,\nszóval próbálj rám találni!"
+
+
