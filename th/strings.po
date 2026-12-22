@@ -128,3 +128,8 @@ msgstr "จงคว้าเครื่องมือทั้งหมดท
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "คิดว่าจะหาข้าเจอหรือเปล่า?\nเขาเต็มหัว ตาเดียวเท่านั้น\nข้าซ่อนตัวเนียนที่สุดแล้ว\nลองมาหากันดูสักครั้งสิ!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "กิจวัตรอันแสนรักได้เลือนหาย\nมิอาจวายอาลัยแม้สักหน!\nจงหาเบล ลูกบอล ตุ้มทั้งหลาย\nแล้วข้าจะคืนกายเป็นยอดคน!"
