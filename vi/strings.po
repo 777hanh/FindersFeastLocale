@@ -114,3 +114,8 @@ msgstr "Bụng ta đang đói cồn cào,\nBầy quạ sắp kéo ào ào về �
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "Gom mau đủ hết đồ nghề,\nTìm trên bãi cát bốn bề lung lay.\nDựng xây thành quách thật dày,\nMưa rơi một trận, tan ngay tức thì!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Liệu ngươi tìm thấy ta không,\nĐầu đầy gạc lớn, một tròng mắt thôi?\nTa đây ẩn kỹ lắm rồi,\nThử tìm xem nhé, ta ngồi chờ ngươi!"
