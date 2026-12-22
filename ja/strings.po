@@ -124,3 +124,8 @@ msgstr "ちょっぴりつつきたい気分、\nカラスの群れがやって�
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "道具をそろえて用意しよう！\nぐらぐらする地面の上で。\nそれからとりでを築こう、\n雨でとけてしまうけど！"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "ぼくを見つけられるかな？\n立派なツノに、ひとつ目の。\nとってもうまく隠れたよ、\nさあ、ためしてごらん！"
