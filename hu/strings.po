@@ -123,7 +123,6 @@ msgctxt "crows-hint"
 msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
 msgstr "Picit éhesek vagyunk most.\nVarjúrajunk gyorsan közeleg!\nTaláld meg, mi kell nekünk,\nFöldre szórva szanaszéjjel!"
 
-
 #. sandcastles-hint
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
@@ -134,4 +133,9 @@ msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "Azt hiszed meg tudsz találni?\nAgancsos, alatta fél szem?\nElbújtam de furfangosan,\nszóval próbálj rám találni!"
 
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "Hiányzik már az edzés,\nSzenvedés nélküle élni!\nLabda golyó és kis súlyzó,\ns életnek lesz újra értelme!"
 
