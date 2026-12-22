@@ -128,3 +128,8 @@ msgstr "Find dit værktøj frem\nOg tag ud til sandet.\nByg dig en fæstning,\nD
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "Tror du at du kan finde mig?\nGevir, og øje kun et!\nJeg har gemt mig ret godt,\nDet bliver ikke let!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "En manglende rutine\nSom jeg ikke kan leve uden!\nFind min bold og to vægte,\nEllers får du en på tuden!"
