@@ -124,3 +124,13 @@ msgstr "Nous avons un petit creux,\nune volée approche!\nTrouvez ce que nous d�
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "Récupérez vos outils!\nSur le terrain instable.\nPuis construisez des citadelles\nQui fondent sous la pluie!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Pensez-vous pouvoir me trouver?\nDes bois, un œil?\nJe me suis si bien cachée,\nDonc tentez de me trouver!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "Une routine ratée,\nsans laquelle je ne peux vivre.\nTrouvez une bell, une balle et des poids,\net je serais là!"
