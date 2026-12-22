@@ -124,3 +124,13 @@ msgstr "¡Nos ruge el apetito,\nnuestra bandada atacará!\n¡Buscad algo exquisi
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "¡Prepara tu equipamiento!\nSobre tierra inestable.\nAlza fortalezas de cuento\n¡Que la lluvia las deshace!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "¿Me podrás hallar?\n¿Astas y un ojo?\n¡Me supe bien ocultar,\ninténtalo a tu antojo!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "Perdí una rutina,\nsin ella no hay vigor.\nBusca pesa, balón y mancuerna,\n¡y volveré mejor!"
