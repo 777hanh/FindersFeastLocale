@@ -142,6 +142,6 @@ msgstr "Hiányzik már az edzés,\nSzenvedés nélküle élni!\nLabda golyó és
 #. willow-hint
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
-msgstr "Sokkal szelídebb az átlagnál.\nfáklyák földbe szúrva,\nmit eszközöm fényessé tesz.\ncsak egy egyszerű kattanással!"
+msgstr "Sokkal szelídebb az átlagnál.\nFáklyák földbe szúrva,\nmit eszközöm fényessé tesz.\nCsak egy egyszerű kattanással!"
 
 
