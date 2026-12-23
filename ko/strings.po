@@ -129,3 +129,8 @@ msgstr "필요한 도구들을 모두 챙겨 봐!\n발밑 땅은 이리저리 �
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "과연 너는 나를 찾아낼 수 있니?\n사슴뿔에 눈은 딱 하나뿐이야!\n꼭꼭 숨어 흔적조차 안 보이지,\n어디 한번 나를 찾아 도전해 봐!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "매일 하던 운동을 못 하고 있어,\n운동 없인 단 하루도 못 산다네!\n케틀벨과 메디신볼 아령 찾아,\n모두 찾고 나면 내가 나타나네!"

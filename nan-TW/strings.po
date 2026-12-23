@@ -129,3 +129,8 @@ msgstr "家私攏總款予好，\n沙地鬆鬆起城堡。\n鬥陣共城堆懸�
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "你敢揣我揣會著？\n鹿角獨目是招牌。\n我囥甲你揣袂著，\n看你幾擺揣出來！"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "逐工運動袂使無，\n無通練我真無奈。\n壺鈴、實心球、啞鈴，\n揣齊我就走出來！"
