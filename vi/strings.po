@@ -119,3 +119,8 @@ msgstr "Gom mau đủ hết đồ nghề,\nTìm trên bãi cát bốn bề lung 
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "Liệu ngươi tìm thấy ta không,\nĐầu đầy gạc lớn, một tròng mắt thôi?\nTa đây ẩn kỹ lắm rồi,\nThử tìm xem nhé, ta ngồi chờ ngươi!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "Thiếu đi bài tập mỗi ngày,\nCơ bắp ngứa ngáy, thân này chịu sao!\nTìm chuông, bóng, tạ đưa vào,\nTa liền xuất hiện, gầm gào khoe cơ!"
