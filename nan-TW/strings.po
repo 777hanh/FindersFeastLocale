@@ -134,3 +134,8 @@ msgstr "你敢揣我揣會著？\n鹿角獨目是招牌。\n我囥甲你揣袂�
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "逐工運動袂使無，\n無通練我真無奈。\n壺鈴、實心球、啞鈴，\n揣齊我就走出來！"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "火顧牢牢袂亂來，\n信號彈佇塗跤擺。\n手中家私撥看覓，\n喀嚓一下火就來！"
