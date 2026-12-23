@@ -137,4 +137,4 @@ msgstr "Тренировки каждый день —\nБез них я обе�
 #. willow-hint
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
-msgstr "Обычно в руках а сейчас на земле.\nМы воткнуты, не шелохнуться.\nЧтоб засияли мы ярко во мгле,\nНадо искрой нас коснуться!"
+msgstr "Обычно в руках, а сейчас на земле.\nМы воткнуты, не шелохнуться.\nЧтоб засияли мы ярко во мгле,\nНадо искрой нас коснуться!"
