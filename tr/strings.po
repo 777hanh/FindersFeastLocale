@@ -115,3 +115,13 @@ msgstr "Biraz acıktık galiba,\nkarga sürüsü yolda!\nCanımızın çektiğin
 msgctxt "sandcastles-hint"
 msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
 msgstr "Topla tüm aletlerini\nşu oynak zeminden!\nSonra kaleler yap,\nyağmurda eriyip giden!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Sence bulabilir misin beni?\nBoynuzlar, tek göz: işte ben!\nUstaca saklandım,\nhaydi, bir dene sen!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "Kayıp bir rutinim var,\nonsuz yaşayamam ben!\nBul kettlebell'i, topu, dambılı,\nçıkıp gelirim hemen!"
