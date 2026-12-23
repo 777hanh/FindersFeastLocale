@@ -134,3 +134,8 @@ msgstr "Moš li me naći, misliš li?\nRogovi i oko, vidiš li?\nSakrio sam se v
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "Nedostaje navika, sramota,\nbez nje mi nema života!\nNađi zvono, loptu, tegove\ni vraćam se u redove!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "Pitomiji od drugih!\nŠtapova li uspravnih!\nMoj uređaj jača svetlost,\nklik i škljoc daju radost!"
