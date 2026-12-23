@@ -129,3 +129,8 @@ msgstr "工具樣樣準備好，\n鬆軟地上築城堡。\n高牆堡壘堆起�
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "自認眼尖找得到？\n鹿角獨眼是記號。\n藏身巧妙難發現，\n不妨動身瞧一瞧！"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "每日訓練不能少，\n少了器材真苦惱。\n壺鈴、實心球、啞鈴，\n找齊我就來報到！"
