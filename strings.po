@@ -125,3 +125,8 @@ msgstr "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most f
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"

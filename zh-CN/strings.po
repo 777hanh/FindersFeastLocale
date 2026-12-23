@@ -123,3 +123,8 @@ msgstr "你觉得能找到我？\n满身鹿角一只眼？\n我藏得可真是�
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "每日训练没着落，\n少了它我可受不住。\n找齐壶铃、实心球、哑铃，\n我就又生龙活虎！"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "比平时乖顺多了。\n地上插着根根木棒。\n我的宝贝能让它们更亮，\n“咔哒”一声，火苗就旺！"
