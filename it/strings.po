@@ -124,7 +124,7 @@ msgstr "Ho un occhio soltanto e corna ramificate,\nle mie tracce sono ben cancel
 #. wolfgang-hint
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
-msgstr "Mi manca la mia routine abituale,\nsenza allenarmi sto proprio male!\nCercate campana, palla e pesi,\ne mi troverete pronto agli esercizi!"
+msgstr "Mi manca la mia routine abituale,\nsenza allenarmi sto proprio male!\nUna palla, un kettlebell e dei pesi cercate,\ne le mie energie saranno recuperate!"
 
 #. willow-hint
 msgctxt "willow-hint"
