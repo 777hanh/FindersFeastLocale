@@ -134,3 +134,8 @@ msgstr "Será que consegue me encontrar?\nChifres e um só olho a brilhar!\nMe e
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "Uma rotina que perdi,\nsem ela não sei viver.\nAche o kettlebell, a bola e os pesos,\ne logo vão me ver!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "Mais dócil que o normal.\nGravetos fincados no chão.\nMeu aparelho pode iluminá-los,\nbasta um clique e uma ignição!"
