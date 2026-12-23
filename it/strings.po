@@ -104,3 +104,29 @@ msgstr "Siamo giganti, alti e minacciosi,\nci mimetizziamo tra i boschi frondosi
 msgctxt "marshmerms-hint"
 msgid "What are all those bubbles?\nUnderneath is a scare!\nCome visit these marshes,\nmake us come up for air!"
 msgstr "Quante bolle nell'acqua stagnante,\nsotto si cela qualcosa di inquietante!\nVenite in palude senza esitare,\ne fateci emergere per respirare!"
+
+#. crows-hint
+# A murder of crows is the English term for a group of crows
+msgctxt "crows-hint"
+msgid "We feel a mite peckish,\na murder's inbound!\nFind what we're craving\nstrewn over the ground!"
+msgstr "Ci è venuto un certo languorino,\nuno stormo di corvi è già vicino!\nCercate a terra il cibo che ci attira,\nsparso qua e là, fin dove lo sguardo gira!"
+
+#. sandcastles-hint
+msgctxt "sandcastles-hint"
+msgid "Gather up all your tools!\nOn the unstable terrain.\nThen build up fortresses\nThat dissolve in the rain!"
+msgstr "Raccogliete gli attrezzi, si va a scavare,\nsulla sabbia instabile bisogna lavorare.\nCostruite fortezze, castelli imponenti,\nche la pioggia dissolve in pochi momenti!"
+
+#. deerclops-hint
+msgctxt "deerclops-hint"
+msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
+msgstr "Ho un occhio soltanto e corna ramificate,\nle mie tracce sono ben cancellate.\nMi sono nascosto con astuzia e abilità,\nprovate a trovarmi: chi ci riuscirà?"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "Mi manca la mia routine abituale,\nsenza allenarmi sto proprio male!\nCercate campana, palla e pesi,\ne mi troverete pronto agli esercizi!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "Fiamme tranquille, più docili del normale,\nsu pali conficcati, pronte a brillare.\nIl mio accendino le può ravvivare,\nbasta un clic per farle illuminare!"
