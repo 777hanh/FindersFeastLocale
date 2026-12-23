@@ -134,3 +134,8 @@ msgstr "Czy zdołasz mnie odnaleźć?\nWielkie poroże i jedno oko mam!\nUkryłe
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "Bez treningu żyć nie mogę,\nJuż mi ćwiczeń brakuje!\nZnajdź odważnik, piłkę i hantle,\nA wkrótce tu zawędruję!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "Spokojniejsze niż zwykle,\nPatyki w ziemi tkwią.\nGdy zapalniczką pstryknę,\nJasnym blaskiem lśnią!"

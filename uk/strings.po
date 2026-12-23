@@ -129,3 +129,13 @@ msgstr "Готуй інструменти —\nПісок під ногами!\n
 msgctxt "deerclops-hint"
 msgid "Do you think you can find me?\nAll antlers, one eye?\nI've hidden most finely,\nso give it a try!"
 msgstr "Весь рогатий, одноокий,\nЗаховався я нівроку!\nТи ж в обидва поглядай —\nНу ж бо, спробуй, відшукай!"
+
+#. wolfgang-hint
+msgctxt "wolfgang-hint"
+msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
+msgstr "Без вправ моїх звичних\nПрожити не в силі!\nЗнайди мені м'ячик,\nГантелю та гирі!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "Трохи стримаю запал —\nОн там палиць навтикали.\nМаю штучку — нею клац,\nЛиш би трохи засіяли!"
