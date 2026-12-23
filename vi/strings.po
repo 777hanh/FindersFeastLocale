@@ -123,4 +123,4 @@ msgstr "Liệu ngươi tìm thấy ta không,\nĐầu đầy gạc lớn, một 
 #. wolfgang-hint
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
-msgstr "Thiếu đi bài tập mỗi ngày,\nCơ bắp ngứa ngáy, thân này chịu sao!\nTìm chuông, bóng, tạ đưa vào,\nTa liền xuất hiện, gầm gào khoe cơ!"
+msgstr "Thiếu bài tập nặng sống sao đây,\nCơ bắp sục sôi, ngứa cả tay!\nTạ ấm, bóng, tạ mau kiếm đủ,\nLực sĩ hùng dũng hiện ra ngay!"
