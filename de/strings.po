@@ -14,7 +14,7 @@ msgstr "Übersetzungs Credits"
 #. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. 
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr "Deutsche Übersetzung von [Exubitor](https://github.com/Exubitor)."
+msgstr "Deutsche Übersetzung von [Exubitor](https://steamcommunity.com/id/Exubitor-/)."
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
@@ -143,3 +143,7 @@ msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "Zahmer als die Norm.\nStehende Pfähle im Boden.\nMein Gerät kann sie entflammen,\nmit einem klickschnippenden Geräusch!"
 
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "Die wildeste Verfolgungsjagd!\nIch renne über das gesamte Gelände!\nAußer Puste nach 6 Mal,\nwerde ich mich auf den Boden setzen."
