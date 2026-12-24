@@ -124,3 +124,8 @@ msgstr "Liệu ngươi tìm thấy ta không,\nĐầu đầy gạc lớn, một 
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "Thiếu bài tập nặng sống sao đây,\nCơ bắp sục sôi, ngứa cả tay!\nTạ ấm, bóng, tạ mau kiếm đủ,\nLực sĩ hùng dũng hiện ra ngay!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "Nhẹ đô hơn hẳn mọi khi,\nCọc cây cắm đất đứng lì chán ghê!\nSẵn tay bật lửa sáng ngời,\nQuẹt kêu cái tách, rực trời lên ngay!"
