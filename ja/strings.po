@@ -134,3 +134,8 @@ msgstr "ぼくを見つけられるかな？\n立派なツノに、ひとつ目�
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "なくなっちゃったルーティン、\nこれなしじゃ生きられない。\nベルとボール、おもりを探せ、\nそしたらオレ様登場だ！"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "いつもよりはずっと控えめ。\n地面に立ってる木の棒たち。\nあたしの道具で明るくしちゃえ、\nカチッ、シュッと弾く音で！"
