@@ -138,3 +138,8 @@ msgstr "กิจวัตรอันแสนรักได้เลือน
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "วันนี้ใจเย็น ไม่เล่นใหญ่อย่างเก่า\nไม้ยืนเหงาปักรอเธออยู่นั่น!\nเพียงดีดแชะเดียว ของเล่นของเรา\nก็ปลุกความเหงาให้สว่างพลัน!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "ไล่กันจ้าละหวั่นทั่วไพร\nข้าไวจนใครก็ตามไม่ทัน!\nครบหกเมื่อไร ข้าหกล้มไป\nนอนแผ่หมดใจอยู่ตรงนั้น!"
