@@ -130,3 +130,8 @@ msgstr "Kayıp bir rutinim var,\nonsuz yaşayamam ben!\nBul kettlebell'i, topu, 
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "Her zamankinden uslu,\ntoprağa saplı çubuklar.\nAletim aydınlatır onları,\nbir çıt sesi, yanar ışıklar!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "Ne çılgın bir kovalamaca!\nHer yere uçar, kaçarım!\nAltı kez bulunca beni,\nyorulup yere konarım!"
