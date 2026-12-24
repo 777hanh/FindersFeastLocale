@@ -139,3 +139,9 @@ msgstr "Uma rotina que perdi,\nsem ela não sei viver.\nAche o kettlebell, a bol
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "Mais dócil que o normal.\nGravetos fincados no chão.\nMeu aparelho pode iluminá-los,\nbasta um clique e uma ignição!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "A mais selvagem perseguição!\nVou correndo sem parar!\nDepois de seis descobertas,\nno chão vou me sentar!"
+
