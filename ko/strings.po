@@ -139,3 +139,8 @@ msgstr "매일 하던 운동을 못 하고 있어,\n운동 없인 단 하루도 
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "길들여진 불꽃이라 얌전하네,\n신호탄이 땅 위에 놓여 있다네!\n손안 도구 엄지로 살짝 켜 주지,\n딸깍 소리 한 번에 빛이 난다네!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "정신없이 저 거위를 쫓아 보자!\n나는 자꾸 여기저기 옮겨 다녀,\n여섯 번을 찾고 나면 지친다네,\n그제야 땅 위에 내려앉는다네!"
