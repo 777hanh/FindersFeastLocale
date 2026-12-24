@@ -143,3 +143,7 @@ msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "Zahmer als die Norm.\nStehende Pfähle im Boden.\nMein Gerät kann sie entflammen,\nmit einem klickschnippenden Geräusch!"
 
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "Die wildeste Verfolgungsjagd!\nIch renne über das gesamte Gelände!\nAußer Puste nach 6 Mal,\nwerde ich mich auf den Boden setzen."
