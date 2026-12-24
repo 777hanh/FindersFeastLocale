@@ -139,3 +139,8 @@ msgstr "Nedostaje navika, sramota,\nbez nje mi nema života!\nNađi zvono, loptu
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "Pitomiji od drugih!\nŠtapova li uspravnih!\nMoj uređaj jača svetlost,\nklik i škljoc daju radost!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "Najluđa je ova vija!\nKretaću se, jer mi prija!\nUmoran nakon šest puta,\nsešću da snaga ne odluta!"
