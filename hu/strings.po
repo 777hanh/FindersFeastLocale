@@ -144,4 +144,9 @@ msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "Sokkal szelídebb az átlagnál.\nFáklyák földbe szúrva,\nmit eszközöm fényessé tesz.\nCsak egy egyszerű kattanással!"
 
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "Gyere a Fogócskák legvadabbjára!\nösszevissza fogok rohanni!\nHat találat után kifáradok.\nS lefekszem a földre pihenni."
+
 
