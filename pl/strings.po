@@ -139,3 +139,8 @@ msgstr "Bez treningu żyć nie mogę,\nJuż mi ćwiczeń brakuje!\nZnajdź odwa�
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "Spokojniejsze niż zwykle,\nPatyki w ziemi tkwią.\nGdy zapalniczką pstryknę,\nJasnym blaskiem lśnią!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "Czeka cię szalona gonitwa!\nBędę biegał bez wytchnienia!\nGdy znajdziesz mnie sześć razy,\nSiądę na ziemi ze zmęczenia!"
