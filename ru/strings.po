@@ -138,3 +138,8 @@ msgstr "Тренировки каждый день —\nБез них я обе�
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "Обычно в руках, а сейчас на земле.\nМы воткнуты, не шелохнуться.\nЧтоб засияли мы ярко во мгле,\nНадо искрой нас коснуться!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "Ко мне подкрадёшься!\nЯ стремглав убегу-сь!\nНо шесть раз ты коснёшься,\nИ я больше не гусь."
