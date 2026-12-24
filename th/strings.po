@@ -133,3 +133,8 @@ msgstr "คิดว่าจะหาข้าเจอหรือเปล่
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "กิจวัตรอันแสนรักได้เลือนหาย\nมิอาจวายอาลัยแม้สักหน!\nจงหาเบล ลูกบอล ตุ้มทั้งหลาย\nแล้วข้าจะคืนกายเป็นยอดคน!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "วันนี้ใจเย็น ไม่เล่นใหญ่อย่างเก่า\nไม้ยืนเหงาปักรอเธออยู่นั่น!\nเพียงดีดแชะเดียว ของเล่นของเรา\nก็ปลุกความเหงาให้สว่างพลัน!"

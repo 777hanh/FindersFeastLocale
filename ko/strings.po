@@ -134,3 +134,8 @@ msgstr "과연 너는 나를 찾아낼 수 있니?\n사슴뿔에 눈은 딱 하�
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "매일 하던 운동을 못 하고 있어,\n운동 없인 단 하루도 못 산다네!\n케틀벨과 메디신볼 아령 찾아,\n모두 찾고 나면 내가 나타나네!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "길들여진 불꽃이라 얌전하네,\n신호탄이 땅 위에 놓여 있다네!\n손안 도구 엄지로 살짝 켜 주지,\n딸깍 소리 한 번에 빛이 난다네!"

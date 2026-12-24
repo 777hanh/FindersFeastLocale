@@ -125,3 +125,8 @@ msgstr "Sence bulabilir misin beni?\nBoynuzlar, tek göz: işte ben!\nUstaca sak
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "Kayıp bir rutinim var,\nonsuz yaşayamam ben!\nBul kettlebell'i, topu, dambılı,\nçıkıp gelirim hemen!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "Her zamankinden uslu,\ntoprağa saplı çubuklar.\nAletim aydınlatır onları,\nbir çıt sesi, yanar ışıklar!"

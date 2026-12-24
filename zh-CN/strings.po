@@ -128,3 +128,8 @@ msgstr "每日训练没着落，\n少了它我可受不住。\n找齐壶铃、�
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "比平时乖顺多了。\n地上插着根根木棒。\n我的宝贝能让它们更亮，\n“咔哒”一声，火苗就旺！"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "追只野鹅满场忙！\n我会不停换地方！\n被找到六回就累瘫，\n我就落到地面上。"

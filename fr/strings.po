@@ -133,4 +133,9 @@ msgstr "Pensez-vous pouvoir me trouver?\nDes bois, un œil?\nJe me suis si bien 
 #. wolfgang-hint
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
-msgstr "Une routine ratée,\nsans laquelle je ne peux vivre.\nTrouvez une bell, une balle et des poids,\net je serais là!"
+msgstr "Une routine ratée,\nsans laquelle je ne peux vivre.\nTrouvez une bell, une balle et des poids,\net je serai là!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "Plus fade que la norme.\nDes bâtons plantés dans le sol.\nMon outil peut les illuminés,\navec un cliquetis, et un bruit claquant!"

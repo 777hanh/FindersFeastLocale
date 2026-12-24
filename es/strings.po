@@ -134,3 +134,8 @@ msgstr "¿Me podrás hallar?\n¿Astas y un ojo?\n¡Me supe bien ocultar,\nintén
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "Perdí una rutina,\nsin ella no hay vigor.\nBusca pesa, balón y mancuerna,\n¡y volveré mejor!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "Más mansos que de costumbre,\npalos en tierra plantados.\n¡Con un clic, mi aparatito\nlos dejará iluminados!"
