@@ -139,3 +139,8 @@ msgstr "逐工運動袂使無，\n無通練我真無奈。\n壺鈴、實心球�
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "火顧牢牢袂亂來，\n信號彈佇塗跤擺。\n手中家私撥看覓，\n喀嚓一下火就來！"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "追鵝追甲四界行，\n我會逐擺換所在。\n揣著六擺就無力，\n才佇塗跤坐落來！"
