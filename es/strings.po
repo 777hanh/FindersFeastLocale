@@ -139,3 +139,8 @@ msgstr "Perdí una rutina,\nsin ella no hay vigor.\nBusca pesa, balón y mancuer
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "Más mansos que de costumbre,\npalos en tierra plantados.\n¡Con un clic, mi aparatito\nlos dejará iluminados!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "¡La más loca cacería!\n¡Por doquier me moveré!\nY tras el sexto hallazgo,\nen el suelo quedaré."
