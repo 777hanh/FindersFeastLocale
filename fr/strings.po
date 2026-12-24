@@ -138,4 +138,9 @@ msgstr "Une routine ratée,\nsans laquelle je ne peux vivre.\nTrouvez une bell, 
 #. willow-hint
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
-msgstr "Plus fade que la norme.\nDes bâtons plantés dans le sol.\nMon outil peut les illuminés,\navec un cliquetis, et un bruit claquant!"
+msgstr "Plus fade que la norme.\nDes bâtons plantés dans le sol.\nMon outil peut les illuminer,\navec un cliquetis, et un bruit claquant!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "La plus folle des chasses!\nJe bougerais de partout!\nFatigué après être trouvé six fois,\nJe me reposerais à terre."
