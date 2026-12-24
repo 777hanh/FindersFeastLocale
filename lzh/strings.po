@@ -139,3 +139,8 @@ msgstr "日課有闕，\n無之難支。\n鈴球重器，\n備則吾至！"
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "火馴不狂，\n號炬置壤。\n掌中輕撥，\n一響生光！"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "逐鵝奔忙，\n吾徙四方。\n六遇力竭，\n乃歇地上！"

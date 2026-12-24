@@ -139,3 +139,8 @@ msgstr "每日訓練不能少，\n少了器材真苦惱。\n壺鈴、實心球�
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "火苗乖乖不亂燒，\n地上信號彈擺好。\n掌中小物輕輕撥，\n喀嚓一響火光跳！"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "追隻野鵝四處忙，\n我會不停換地方。\n找到六回力氣盡，\n乖乖停在地面上！"
