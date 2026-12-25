@@ -144,3 +144,8 @@ msgstr "Spokojniejsze niż zwykle,\nPatyki w ziemi tkwią.\nGdy zapalniczką pst
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "Czeka cię szalona gonitwa!\nBędę biegał bez wytchnienia!\nGdy znajdziesz mnie sześć razy,\nSiądę na ziemi ze zmęczenia!"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "Nie zakopuj toporków!\nKilka przyda się w sam raz!\nWytnij brązowy zagajnik,\nA zjawa odwiedzi nas!"
