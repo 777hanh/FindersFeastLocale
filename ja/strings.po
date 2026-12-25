@@ -139,3 +139,8 @@ msgstr "なくなっちゃったルーティン、\nこれなしじゃ生きら�
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "いつもよりはずっと控えめ。\n地面に立ってる木の棒たち。\nあたしの道具で明るくしちゃえ、\nカチッ、シュッと弾く音で！"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "ハチャメチャな追いかけっこ！\nバサバサ、ガーガー、駆け回る！\n6回見つかりゃヘトヘトさ、\n地面にぺたんと座り込む。"
