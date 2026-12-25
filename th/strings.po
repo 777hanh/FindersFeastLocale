@@ -143,3 +143,8 @@ msgstr "วันนี้ใจเย็น ไม่เล่นใหญ่�
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "ไล่กันจ้าละหวั่นทั่วไพร\nข้าไวจนใครก็ตามไม่ทัน!\nครบหกเมื่อไร ข้าหกล้มไป\nนอนแผ่หมดใจอยู่ตรงนั้น!"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "ขวานอย่าเพิ่งฝังให้เสียของ\nหามาหลายเล่มให้พร้อมสรรพ!\nโค่นดงไม้สีน้ำตาลที่หม่นหมอง\nแล้ววิญญาณน้อยจะหวนกลับ!"
