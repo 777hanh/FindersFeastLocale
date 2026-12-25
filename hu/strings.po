@@ -149,4 +149,9 @@ msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "Gyere a Fogócskák legvadabbjára!\nösszevissza fogok rohanni!\nHat találat után kifáradok.\nS lefekszem a földre pihenni."
 
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "Ne ásd el a bárdot!\nSzedj össze párat most.\nTisztítsd ki a barna ligetet,\nehhez a jelenéshez."
+
 
