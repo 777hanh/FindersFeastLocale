@@ -144,3 +144,8 @@ msgstr "Más mansos que de costumbre,\npalos en tierra plantados.\n¡Con un clic
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "¡La más loca cacería!\n¡Por doquier me moveré!\nY tras el sexto hallazgo,\nen el suelo quedaré."
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "¡No entierres aún el hacha!\nBusca varias para esta misión.\nTala una arboleda marrón,\npor esta única aparición."
