@@ -143,3 +143,8 @@ msgstr "Обычно в руках, а сейчас на земле.\nМы во�
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "Ко мне подкрадёшься!\nЯ стремглав убегу-сь!\nНо шесть раз ты коснёшься,\nИ я больше не гусь."
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "Не закапывай топор!\nПару раз найти прийдётся.\nБурый им расчисти бор,\nПризрак милый улыбнётся."
