@@ -133,3 +133,8 @@ msgstr "比平时乖顺多了。\n地上插着根根木棒。\n我的宝贝能�
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "追只野鹅满场忙！\n我会不停换地方！\n被找到六回就累瘫，\n我就落到地面上。"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "先别急着刀斧入库！\n这趟差事得找几把才行。\n砍光那片褐色树丛，\n只为这一个幽灵。"

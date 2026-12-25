@@ -135,3 +135,8 @@ msgstr "More tame than the norm.\nStanding sticks in the ground.\nMy device can 
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
