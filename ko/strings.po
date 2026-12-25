@@ -144,3 +144,8 @@ msgstr "길들여진 불꽃이라 얌전하네,\n신호탄이 땅 위에 놓여 
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "정신없이 저 거위를 쫓아 보자!\n나는 자꾸 여기저기 옮겨 다녀,\n여섯 번을 찾고 나면 지친다네,\n그제야 땅 위에 내려앉는다네!"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "손도끼를 아직 넣어 두지 마라!\n이번에는 도끼 몇 자루 찾아 봐.\n갈색 작은 숲을 모두 베어 내자,\n오직 그 유령 하나만 도와주자!"
