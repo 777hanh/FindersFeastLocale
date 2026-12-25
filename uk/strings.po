@@ -143,4 +143,9 @@ msgstr "Трохи стримаю запал —\nОн там палиць на�
 #. woodie-hint
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
-msgstr "Шалена гонитва!\nМене не зловити!\nЯк знайдеш ушосте —\nПрисяду спочити!"
+msgstr "Шалена звірина\nНа крилах несеться!\nЗнайди її вшосте —\nГонитва минеться!"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "Ти сокири відшукай —\nОн ялини побуріли!\nВесь гайок до пнів зрубай,\nЩоб примару ми зустріли!"
