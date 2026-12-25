@@ -144,3 +144,8 @@ msgstr "Pitomiji od drugih!\nŠtapova li uspravnih!\nMoj uređaj jača svetlost,
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "Najluđa je ova vija!\nKretaću se, jer mi prija!\nUmoran nakon šest puta,\nsešću da snaga ne odluta!"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "Ne zakopavaj tu sekiricu!\nTreba nekoliko za misiju!\nProkrči smeđu šumicu,\nza ovu duhovnu iluziju!"
