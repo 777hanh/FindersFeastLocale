@@ -129,3 +129,8 @@ msgstr "Thiếu bài tập nặng sống sao đây,\nCơ bắp sục sôi, ngứ
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
 msgstr "Nhẹ đô hơn hẳn mọi khi,\nCọc cây cắm đất đứng lì chán ghê!\nSẵn tay bật lửa sáng ngời,\nQuẹt kêu cái tách, rực trời lên ngay!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "Rượt theo bóng ngỗng khắp nơi,\nTa luôn đổi chỗ, rong chơi chạy hoài!\nSáu lần rượt đuổi mệt nhoài,\nHết hơi đáp đất, thở dài chịu thua."
