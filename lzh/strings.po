@@ -144,3 +144,8 @@ msgstr "火馴不狂，\n號炬置壤。\n掌中輕撥，\n一響生光！"
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "逐鵝奔忙，\n吾徙四方。\n六遇力竭，\n乃歇地上！"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "斧毋遽藏，\n數柄須尋。\n褐林盡伐，\n為彼幽魂！"
