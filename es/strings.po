@@ -149,3 +149,8 @@ msgstr "¡La más loca cacería!\n¡Por doquier me moveré!\nY tras el sexto hal
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "¡No entierres aún el hacha!\nBusca varias para esta misión.\nTala una arboleda marrón,\npor esta única aparición."
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "¡DESCUBRIMIENTO INSTRUCTIVO!\n¡OH, QUÉ MOMENTOS MEMORABLES!\nORDENA DE ABAJO HASTA ARRIBA,\n¡CON MANOS INTERCAMBIABLES!"
