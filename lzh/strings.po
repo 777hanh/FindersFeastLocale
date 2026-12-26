@@ -149,3 +149,8 @@ msgstr "逐鵝奔忙，\n吾徙四方。\n六遇力竭，\n乃歇地上！"
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "斧毋遽藏，\n數柄須尋。\n褐林盡伐，\n為彼幽魂！"
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "搜尋令已下！\n首軀足雙手！\n目標凡五件！\n悉數覓勿漏！"
