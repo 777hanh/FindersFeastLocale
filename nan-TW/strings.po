@@ -149,3 +149,8 @@ msgstr "追鵝追甲四界行，\n我會逐擺換所在。\n揣著六擺就無�
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "斧頭毋通先囥好，\n幾支揣齊鬥陣來。\n褐色樹林攏剉倒，\n替彼幽靈清所在！"
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "搜尋指令傳出來！\n頭、身、跤佮兩隻手！\n五件目標揣出來！\n攏總揣齊才會使！"
