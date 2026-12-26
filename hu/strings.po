@@ -154,4 +154,9 @@ msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "Ne ásd el a bárdot!\nSzedj össze párat most.\nTisztítsd ki a barna ligetet,\nehhez a jelenéshez."
 
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "FELFEDEZÉSI ÚTMUTATÓ!\nO. VALÓ ÉLETNÉL NAGYSZERŰBB!\nRENDSZEREZVE  ALULRÓL FELÜLRE,\nFELVÁLTHATÓ KEZEKKEL!"
+
 
