@@ -152,3 +152,8 @@ msgstr "Die wildeste Verfolgungsjagd!\nIch renne über das gesamte Gelände!\nAu
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "Vergrab nicht die Axt!\nFinde ein paar für diese Aufgabe.\nRode einen braunen Hain,\nfür diese eine Erscheinung."
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "LEHRREICHE ENTDECKUNG!\nOH, DAS WIRD GROSSARTIG!\nORDNE VON UNTEN NACH OBEN,\nMIT AUSTAUSCHBAREN HÄNDEN!"
