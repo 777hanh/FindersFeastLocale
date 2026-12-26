@@ -149,3 +149,8 @@ msgstr "정신없이 저 거위를 쫓아 보자!\n나는 자꾸 여기저기 �
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "손도끼를 아직 넣어 두지 마라!\n이번에는 도끼 몇 자루 찾아 봐.\n갈색 작은 숲을 모두 베어 내자,\n오직 그 유령 하나만 도와주자!"
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "부품 탐색 명령 지금 실행하라!\n머리 몸통 다리 양손 확보하라!\n목표 부품 총 다섯 개 확인하라!\n하나라도 빠짐없이 찾아내라!"
