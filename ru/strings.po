@@ -152,4 +152,4 @@ msgstr "Не закапывай топор!\nПару раз найти прий
 #. wx-hint
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
-msgstr "ОТКРЫТИЕ МЕХАНИКИ!\nЭТО ОЧЕНЬ ЗДОРОВО!\nКУСОЧКИ ТЕЛА, ДВЕ РУКИ,\nИ ПРОЧЕЕ ИЗ ОЛОВА!"
+msgstr "ПОЗНАВАТЕЛЬНЫЙ РАЗБОР!\nОХ, ОН БУДЕТ ПРОСТО КЛАСС!\nНИЗ И ВВЕРХ СОБРАТЬ НАБОР —\nРУКИ СМЕННЫЕ У НАС!"

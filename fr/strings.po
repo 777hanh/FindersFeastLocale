@@ -143,4 +143,14 @@ msgstr "Plus fade que la norme.\nDes bâtons plantés dans le sol.\nMon outil pe
 #. woodie-hint
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
-msgstr "La plus folle des chasses!\nJe bougerais de partout!\nFatigué après être trouvé six fois,\nJe me reposerais à terre."
+msgstr "La plus folle des chasses!\nJe bougerai de partout!\nFatigué après être trouvé six fois,\nJe me reposerai à terre."
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "N'enterrez pas cette hache!\nTrouvez-en quelques-unes pour cette mission.\nDébarasse les corps bruns,\npour cette apparition."
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "INSTRUCTION DE DÉCOUVERTE!\nOH, ÇA SERA SI GRANDIOSE!\nDE L'ORDRE DU BAS VERS LE HAUT,\nAVEC DES MAINS INTERCHANGEABLE!"
