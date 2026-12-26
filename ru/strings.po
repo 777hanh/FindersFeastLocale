@@ -148,3 +148,8 @@ msgstr "Ко мне подкрадёшься!\nЯ стремглав убегу-
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "Не закапывай топор!\nПару раз найти прийдётся.\nБурый им расчисти бор,\nПризрак милый улыбнётся."
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "ПОЗНАВАТЕЛЬНЫЙ РАЗБОР!\nОХ, ОН БУДЕТ ПРОСТО КЛАСС!\nНИЗ И ВВЕРХ СОБРАТЬ НАБОР —\nРУКИ СМЕННЫЕ У НАС!"

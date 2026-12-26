@@ -140,3 +140,8 @@ msgstr "Ne çılgın bir kovalamaca!\nHer yere uçar, kaçarım!\nAltı kez bulu
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "Baltayı gömme sakın!\nBirkaç tane bul, iş başına!\nKahverengi koruyu temizle,\nbu tek hayaletin hatırına!"
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "ÖĞRETİCİ KEŞİF!\nAH, MUHTEŞEM OLACAK!\nALTTAN ÜSTE SIRALA,\nELLER HER YANA UYACAK!"

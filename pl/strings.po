@@ -149,3 +149,8 @@ msgstr "Czeka cię szalona gonitwa!\nBędę biegał bez wytchnienia!\nGdy znajdz
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "Nie zakopuj toporków!\nKilka przyda się w sam raz!\nWytnij brązowy zagajnik,\nA zjawa odwiedzi nas!"
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "POUCZAJĄCE ODKRYCIE!\nWIELKIE DZIEŁO PRZED NAMI!\nUPORZĄDKUJ OD DOŁU DO GÓRY,\nPOSŁUGUJĄC SIĘ WYMIENNYMI RĘKAMI!"
