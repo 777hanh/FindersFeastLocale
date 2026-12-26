@@ -134,3 +134,8 @@ msgstr "Nhẹ đô hơn hẳn mọi khi,\nCọc cây cắm đất đứng lì ch
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "Rượt theo bóng ngỗng khắp nơi,\nTa luôn đổi chỗ, rong chơi chạy hoài!\nSáu lần rượt đuổi mệt nhoài,\nHết hơi đáp đất, thở dài chịu thua."
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "Rìu này chớ vội cất đi,\nTìm thêm vài chiếc, có gì khó đâu.\nChặt quang cả rặng thông nâu,\nĐể hồn ma ẩn bấy lâu hiện hình."
