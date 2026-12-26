@@ -144,3 +144,8 @@ msgstr "火顧牢牢袂亂來，\n信號彈佇塗跤擺。\n手中家私撥看�
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "追鵝追甲四界行，\n我會逐擺換所在。\n揣著六擺就無力，\n才佇塗跤坐落來！"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "斧頭毋通先囥好，\n幾支揣齊鬥陣來。\n褐色樹林攏剉倒，\n替彼幽靈清所在！"

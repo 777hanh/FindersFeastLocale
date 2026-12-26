@@ -144,3 +144,8 @@ msgstr "火苗乖乖不亂燒，\n地上信號彈擺好。\n掌中小物輕輕�
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
 msgstr "追隻野鵝四處忙，\n我會不停換地方。\n找到六回力氣盡，\n乖乖停在地面上！"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "斧頭先別急著藏，\n多找幾把來幫忙。\n褐色小林全砍淨，\n替那幽靈清個場！"
