@@ -153,3 +153,8 @@ msgstr "ขวานอย่าเพิ่งฝังให้เสียข
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "บี๊บ! พบคู่มือแล้วมนุษย์\nงานนี้จะเลิศเลอเกินคาดหมาย!\nเรียงจากฐานขึ้นไปจนสูงสุด\nเปลี่ยนมือสลับได้ตามสบาย!"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "ใจแฟบแฟบ อยากได้ใจฟู\nขอลมสักฟู่ให้พองตัว!\nแต่อย่าสูบเพลินจนลืมดู\nเดี๋ยวโป้ง! ตกใจกันทั่ว!"
