@@ -148,9 +148,14 @@ msgstr "La plus folle des chasses!\nJe bougerai de partout!\nFatigué après êt
 #. wendy-hint
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
-msgstr "N'enterrez pas cette hache!\nTrouvez-en quelques-unes pour cette mission.\nDébarassez les bosquets bruns,\npour cette apparition."
+msgstr "N'enterrez pas cette hache!\nTrouvez-en quelques-unes pour cette mission.\nDébarrassez les bosquets bruns,\npour cette apparition."
 
 #. wx-hint
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "INSTRUCTION DE DÉCOUVERTE!\nOH, ÇA SERA SI GRANDIOSE!\nDE L'ORDRE DU BAS VERS LE HAUT,\nAVEC DES MAINS INTERCHANGEABLES!"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "Nous sommes dégonflés,\net on pourrait tous prendre de l'air.\nNe nous faites pas déborder,\nSinon on pète! alors, faites attention!"
