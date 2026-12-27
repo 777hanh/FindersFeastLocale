@@ -149,3 +149,8 @@ msgstr "Најлуђа је ова вија!\nКретаћу се, јер ми �
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "Не закопавај ту секирицу!\nТреба неколико за мисију!\nПрокрчи смеђу шумицу,\nза ову духовну илузију!"
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "ОТКРИЋЕ ЕДУКАТИВНО!\nО, БИЋЕ ТАКО ИМПОЗАНТНО!\nПОРЕЂАЈ КАО У РЕДОВИМА,\nСА ЗАМЕНЉИВИМ УДОВИМА!"
