@@ -158,4 +158,4 @@ msgstr "ОТКРИЋЕ ЕДУКАТИВНО!\nО, БИЋЕ ТАКО ИМПОЗА
 #. wes-hint
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
-msgstr "Као да се нешто издувало,\nсвима треба ваздуха мало!\nНе препуни нас никако,\nпази, јер пуцамо итекако!"
+msgstr "Као да се нешто издувало,\nсвима треба ваздуха мало!\nНе препуни нас никако,\nпази, јер пуцамо и те како!"
