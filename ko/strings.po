@@ -154,3 +154,8 @@ msgstr "손도끼를 아직 넣어 두지 마라!\n이번에는 도끼 몇 자�
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "부품 탐색 명령 지금 실행하라!\n머리 몸통 다리 양손 확보하라!\n목표 부품 총 다섯 개 확인하라!\n하나라도 빠짐없이 찾아내라!"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "바람 빠진 풍선들이 납작하네,\n공기 조금 채워 주길 기다리네.\n알맞게만 채운 다음 멈춰 주자,\n너무 많이 넣으면 펑 터진다네!"
