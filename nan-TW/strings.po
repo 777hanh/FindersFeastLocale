@@ -154,3 +154,8 @@ msgstr "斧頭毋通先囥好，\n幾支揣齊鬥陣來。\n褐色樹林攏剉�
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "搜尋指令傳出來！\n頭、身、跤佮兩隻手！\n五件目標揣出來！\n攏總揣齊才會使！"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "氣球消風扁一片，\n鬥相共來灌寡氣。\n灌氣適量就好勢，\n過量磅破著細膩！"
