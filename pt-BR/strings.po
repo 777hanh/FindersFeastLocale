@@ -149,3 +149,8 @@ msgstr "A mais selvagem perseguição!\nVou correndo sem parar!\nDepois de seis 
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "Não enterre esse machado!\nEncontre alguns para esta missão.\nCortes as árvores amarronzadas,\npara esta aparição"
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "UMA DESCOBERTA GENIAL!\nÓ, VAI FICAR SENSACIONAL!\nMONTE DE BAIXO ATÉ O TOPO,\nCOM AS MÃOS EM POSIÇÃO IDEAL!"
