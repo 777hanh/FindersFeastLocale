@@ -159,4 +159,9 @@ msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "FELFEDEZÉSI ÚTMUTATÓ!\nÓ, EZ IGAZÁN NAGYSZERŰ LESZ!\nRENDSZEREZVE  ALULRÓL FELÜLRE,\nFELVÁLTHATÓ KEZEKKEL!"
 
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "Le vagyunk eressztve,\nférne belém egy kis levegőt\nDe ne tölts túl minket,\nmer kipukkanunk, óvatosan!"
+
 
