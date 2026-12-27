@@ -154,3 +154,8 @@ msgstr "Не закопавај ту секирицу!\nТреба неколи�
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "ОТКРИЋЕ ЕДУКАТИВНО!\nО, БИЋЕ ТАКО ИМПОЗАНТНО!\nПОРЕЂАЈ КАО У РЕДОВИМА,\nСА ЗАМЕНЉИВИМ УДОВИМА!"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "Као да се нешто издувало,\nсвима треба ваздуха мало!\nНе препуни нас никако,\nпази, јер пуцамо и те како!"
