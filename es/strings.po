@@ -11,10 +11,10 @@ msgctxt "locale-credits-title"
 msgid "Localization Credits"
 msgstr "Créditos de traducciones"
 
-#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Spanish contributions so far by Bombobbit and CarlosRojasCu
+#. Text crediting the translators of each language. Feel free to adjust names and add a link per name if desired. Spanish contributions so far by Bombobbit, CarlosRojasCu and KanuSaru
 msgctxt "locale-credits-text"
 msgid "English and Simplified Chinese by [Klei](https://www.klei.com/)."
-msgstr "Español por [Bombobbit](https://github.com/Bombobbit) y [CarlosRojasCu](https://github.com/CarlosRojasCu)."
+msgstr "Español por [Bombobbit](https://github.com/Bombobbit), [CarlosRojasCu](https://github.com/CarlosRojasCu) y [KanuSaru](https://github.com/KanuSaru)."
 
 msgctxt "locale-group-klei"
 msgid "Klei translations:"
@@ -154,3 +154,8 @@ msgstr "¡No entierres aún el hacha!\nBusca varias para esta misión.\nTala una
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "¡DESCUBRIMIENTO INSTRUCTIVO!\n¡OH, QUÉ MOMENTOS MEMORABLES!\nORDENA DE ABAJO HASTA ARRIBA,\n¡CON MANOS INTERCAMBIABLES!"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "Andamos desinflados,\ny a todos nos falta aire al respirar.\nNo nos llenes demasiado,\n¡cuidado, que podemos estallar!"
