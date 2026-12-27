@@ -154,3 +154,8 @@ msgstr "斧頭先別急著藏，\n多找幾把來幫忙。\n褐色小林全砍�
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "搜尋指令已啟動！\n頭、身、腿部加雙手！\n目標鎖定共五件！\n全數找齊勿遺漏！"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "氣球扁扁，無精打采，\n幫忙打氣，打到剛好。\n千萬記得，別打太滿，\n砰的一聲，嚇你一跳！"
