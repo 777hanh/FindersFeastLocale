@@ -132,24 +132,29 @@ msgstr "Ты уверен, что найдёшь?\nРога два, а глаз.
 #. wolfgang-hint
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
-msgstr "Тренировки каждый день —\nБез них я обессилю!\nНайди-ка ты мою гантель,\nА ещё мяч и гирю!"
+msgstr "Тренировки каждый день —\nБез них я обессилю!\nПомоги найти гантель,\nА также мяч и гирю!"
 
 #. willow-hint
 msgctxt "willow-hint"
 msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
-msgstr "Обычно в руках, а сейчас на земле.\nМы воткнуты, не шелохнуться.\nЧтоб засияли мы ярко во мгле,\nНадо искрой нас коснуться!"
+msgstr "Инструмент ты мой найди,\nЗажигательный и яркий!\nА затем ты подожги\nВ землю воткнутые палки!"
 
 #. woodie-hint
 msgctxt "woodie-hint"
 msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
-msgstr "Ко мне подкрадёшься!\nЯ стремглав убегу-сь!\nНо шесть раз ты коснёшься,\nИ я больше не гусь."
+msgstr "Безумные салки,\nПопробуй поймать!\nШесть раз пробегусь,\nПотом сяду опять."
 
 #. wendy-hint
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
-msgstr "Не закапывай топор!\nПару раз найти прийдётся.\nБурый им расчисти бор,\nПризрак милый улыбнётся."
+msgstr "Не закапывай топор!\nПару раз найти придётся.\nБурый им расчисти бор,\nПризрак милый улыбнётся."
 
 #. wx-hint
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
-msgstr "ПОЗНАВАТЕЛЬНЫЙ РАЗБОР!\nОХ, ОН БУДЕТ ПРОСТО КЛАСС!\nНИЗ И ВВЕРХ СОБРАТЬ НАБОР —\nРУКИ СМЕННЫЕ У НАС!"
+msgstr "СОБЕРИ ВСЕ ДЕТАЛИ,\nЧТО МНЕ ПРИНАДЛЕЖАЛИ!\nПРИКАЗ ПОВЕЛИТЕЛЯ!\n(О, БУДЕТ ОН ВНУШИТЕЛЕН!)"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "Сдулся наш энтузиазм...\nВот бы воздуха глоток.\nНо не переполни нас,\nИль услышишь ты хлопок!"
