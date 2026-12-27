@@ -154,3 +154,8 @@ msgstr "Nie zakopuj toporków!\nKilka przyda się w sam raz!\nWytnij brązowy za
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "POUCZAJĄCE ODKRYCIE!\nWIELKIE DZIEŁO PRZED NAMI!\nUPORZĄDKUJ OD DOŁU DO GÓRY,\nPOSŁUGUJĄC SIĘ WYMIENNYMI RĘKAMI!"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "Uszło z nas powietrze,\nPrzyda się nadmuchanie!\nLecz nie dmuchaj zbyt mocno,\nBo pękniemy niespodziewanie!"
