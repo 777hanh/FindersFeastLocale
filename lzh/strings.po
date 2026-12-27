@@ -154,3 +154,8 @@ msgstr "斧毋遽藏，\n數柄須尋。\n褐林盡伐，\n為彼幽魂！"
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "搜尋令已下！\n首軀足雙手！\n目標凡五件！\n悉數覓勿漏！"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "氣球已癟，\n宜補其氣。\n適量即止，\n過滿則裂！"
