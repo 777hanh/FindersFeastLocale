@@ -162,6 +162,6 @@ msgstr "FELFEDEZÉSI ÚTMUTATÓ!\nÓ, EZ IGAZÁN NAGYSZERŰ LESZ!\nRENDSZEREZVE 
 #. wes-hint
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
-msgstr "Le vagyunk eressztve,\nférne belém egy kis levegőt\nDe ne tölts túl minket,\nmer kipukkanunk, óvatosan!"
+msgstr "Le vagyunk eressztve,\nférne belénk egy kis levegő.\nDe ne tölts túl minket,\nmer kipukkanunk, óvatosan!"
 
 
