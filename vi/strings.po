@@ -139,3 +139,8 @@ msgstr "Rượt theo bóng ngỗng khắp nơi,\nTa luôn đổi chỗ, rong ch�
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "Rìu này chớ vội cất đi,\nTìm thêm vài chiếc, có gì khó đâu.\nChặt quang cả rặng thông nâu,\nĐể hồn ma ẩn bấy lâu hiện hình."
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "KHÁM PHÁ LỜI CHỈ DẪN!\nỒ, RỰC RỠ BIẾT BAO!\nXẾP TỪ ĐÁY LÊN ĐỈNH,\nHAI TAY HOÁN ĐỔI NHAU!"
