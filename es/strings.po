@@ -159,3 +159,8 @@ msgstr "¡DESCUBRIMIENTO INSTRUCTIVO!\n¡OH, QUÉ MOMENTOS MEMORABLES!\nORDENA D
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "Andamos desinflados,\ny a todos nos falta aire al respirar.\nNo nos llenes demasiado,\n¡cuidado, que podemos estallar!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "¡Todo es por la monarca!\n¡Qué gran organización!\nQue sus hijos sean doce,\n¡y luego elige su ubicación!"
