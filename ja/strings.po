@@ -159,3 +159,8 @@ msgstr "＊学習になる発見！＊\n＊おぉ、なんと素晴らしい！�
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "しぼんでしょんぼり、\nみんな空気がほしいんだ。\nでも入れすぎ注意！\nパンッと割れてしまうから！"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "すべては女王さまのため！\n一糸乱れぬ統率を！\n子どもを1ダースにそろえ、\n女王さまに報告を！"
