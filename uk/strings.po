@@ -159,3 +159,8 @@ msgstr "ДИВО ТЕХНІКИ ПІЗНАЙ!\nВІДТВОРИ ТРІУМФ Н�
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "Щось ми занепали духом,\nТи життя у нас вдихни!\nТа необережним дмухом\nНас на клапті не рвани!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "Королева всіх скликає!\nХай дванадцятко малят\nПо усій землі гуляє!\nМатці — звістку про парад!"
