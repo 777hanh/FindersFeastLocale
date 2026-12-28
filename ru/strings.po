@@ -158,3 +158,8 @@ msgstr "СОБЕРИ ВСЕ ДЕТАЛИ,\nЧТО МНЕ ПРИНАДЛЕЖАЛ�
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "Сдулся наш энтузиазм...\nВот бы воздуха глоток.\nНо не переполни нас,\nИль услышишь ты хлопок!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "Всё для монарха!\nОрганизуй ситуацию!\nСобери детей дюжину —\nВыбери матери локацию!"
