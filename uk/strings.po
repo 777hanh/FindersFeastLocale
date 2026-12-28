@@ -149,3 +149,13 @@ msgstr "Шалена звірина\nНа крилах несеться!\nЗна
 msgctxt "wendy-hint"
 msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
 msgstr "Ти сокири відшукай —\nОн ялини побуріли!\nВесь гайок до пнів зрубай,\nЩоб примару ми зустріли!"
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "ДИВО ТЕХНІКИ ПІЗНАЙ!\nВІДТВОРИ ТРІУМФ НАУКИ!\nЗНИЗУ ДОГОРИ СКЛАДАЙ,\nЯК ЗАВГОДНО КРІПИ РУКИ!"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "Щось ми занепали духом,\nТи життя у нас вдихни!\nТа необережним дмухом\nНас на клапті не рвани!"
