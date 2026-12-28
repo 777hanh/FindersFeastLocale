@@ -163,3 +163,7 @@ msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "Wir fühlen uns schlapp,\nein wenig Luft täte uns allen gut.\nBitte überfüll uns nicht,\nsonst platzen wir! Also sei vorsichtig!"
 
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "Alles für den Monarchen!\nEine organisierte Situation!\nMache ihre Kinder zu einem Dutzend,\ndann wähle ihren Standort!"
