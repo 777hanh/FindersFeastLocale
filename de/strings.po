@@ -157,3 +157,9 @@ msgstr "Vergrab nicht die Axt!\nFinde ein paar für diese Aufgabe.\nRode einen b
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "LEHRREICHE ENTDECKUNG!\nOH, DAS WIRD GROSSARTIG!\nORDNE VON UNTEN NACH OBEN,\nMIT AUSTAUSCHBAREN HÄNDEN!"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "Wir fühlen uns schlapp,\nein wenig Luft täte uns allen gut.\nBitte überfüll uns nicht,\nsonst platzen wir! Also sei vorsichtig!"
+
