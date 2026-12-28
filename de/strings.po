@@ -166,4 +166,4 @@ msgstr "Wir fühlen uns schlapp,\nein wenig Luft täte uns allen gut.\nBitte üb
 #. webber-hint
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
-msgstr "Alles für den Monarchen!\nEine organisierte Situation!\nMache ihre Kinder zu einem Dutzend,\ndann wähle ihren Standort!"
+msgstr "Alles für die Monarchin!\nEine organisierte Situation!\nMache ihre Kinder zu einem Dutzend,\ndann wähle ihren Standort!"
