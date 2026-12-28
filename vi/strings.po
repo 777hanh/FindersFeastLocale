@@ -144,3 +144,8 @@ msgstr "Rìu này chớ vội cất đi,\nTìm thêm vài chiếc, có gì khó 
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "KHÁM PHÁ LỜI CHỈ DẪN!\nỒ, RỰC RỠ BIẾT BAO!\nXẾP TỪ ĐÁY LÊN ĐỈNH,\nHAI TAY HOÁN ĐỔI NHAU!"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "Bọn mình xẹp lép hết hơi,\nCần thêm chút khí, bạn ơi, thổi đầy.\nXin đừng lỡ thổi quá tay,\nKẻo \"bùm\" một tiếng, nổ ngay coi chừng!"
