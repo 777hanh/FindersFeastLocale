@@ -159,3 +159,8 @@ msgstr "POUCZAJĄCE ODKRYCIE!\nWIELKIE DZIEŁO PRZED NAMI!\nUPORZĄDKUJ OD DOŁU
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "Uszło z nas powietrze,\nPrzyda się nadmuchanie!\nLecz nie dmuchaj zbyt mocno,\nBo pękniemy niespodziewanie!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "Wszystko dla królowej!\nCzas na porządkowanie!\nNiech ma tuzin dzieci,\nPotem wybierz, gdzie stanie!"
