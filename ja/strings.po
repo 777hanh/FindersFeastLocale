@@ -154,3 +154,8 @@ msgstr "オノを収めるのはまだ早い！\nいくつか探そう任務の�
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "＊学習になる発見！＊\n＊おぉ、なんと素晴らしい！＊\n＊下から上へ順番に、＊\n＊取り替え可能な手をつけて！＊"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "しぼんでしょんぼり、\nみんな空気がほしいんだ。\nでも入れすぎ注意！\nパンッと割れてしまうから！"
