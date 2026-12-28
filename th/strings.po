@@ -158,3 +158,8 @@ msgstr "บี๊บ! พบคู่มือแล้วมนุษย์\n�
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "ใจแฟบแฟบ อยากได้ใจฟู\nขอลมสักฟู่ให้พองตัว!\nแต่อย่าสูบเพลินจนลืมดู\nเดี๋ยวโป้ง! ตกใจกันทั่ว!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "งานนี้เพื่อนางพญา\nชักใยจัดแถวอย่าให้พลาด!\nพาลูกสิบสองตัวมา\nแล้วชี้รังใหม่ให้องค์นาถ!"
