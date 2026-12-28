@@ -164,4 +164,9 @@ msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "Le vagyunk eressztve,\nférne belénk egy kis levegő.\nDe ne tölts túl minket,\nmer kipukkanunk, óvatosan!"
 
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "Az uralkodóért mindent!\nSzervezet lesz itt minden!\nGyermekei legyen egy tucat,\nés mutasd a királynő helyét!"
+
 
