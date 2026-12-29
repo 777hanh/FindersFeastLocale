@@ -145,3 +145,13 @@ msgstr "Baltayı gömme sakın!\nBirkaç tane bul, iş başına!\nKahverengi kor
 msgctxt "wx-hint"
 msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
 msgstr "ÖĞRETİCİ KEŞİF!\nAH, MUHTEŞEM OLACAK!\nALTTAN ÜSTE SIRALA,\nELLER HER YANA UYACAK!"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "Sönük ve keyifsiziz,\nbiraz hava alsak, oluruz rahat.\nAma fazla şişirme sakın,\nyoksa patlarız! Aman, dikkat!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "Her şey kraliçe için!\nHer şey düzen içinde!\nYavrularını bir düzine yap,\nsonra göster, o nerede!"
