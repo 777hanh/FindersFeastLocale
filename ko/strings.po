@@ -159,3 +159,8 @@ msgstr "부품 탐색 명령 지금 실행하라!\n머리 몸통 다리 양손 �
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "바람 빠진 풍선들이 납작하네,\n공기 조금 채워 주길 기다리네.\n알맞게만 채운 다음 멈춰 주자,\n너무 많이 넣으면 펑 터진다네!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "모든 것은 여왕님을 위해서다!\n차근차근 질서 있게 준비하자!\n아이들을 열두 마리 모은 다음,\n여왕 있는 자릴 찾아 눌러 보자!"

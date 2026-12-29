@@ -159,3 +159,8 @@ msgstr "搜尋指令已啟動！\n頭、身、腿部加雙手！\n目標鎖定�
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "氣球扁扁，無精打采，\n幫忙打氣，打到剛好。\n千萬記得，別打太滿，\n砰的一聲，嚇你一跳！"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "一切為了女王忙，\n有條有理來安排。\n孩子湊滿十二隻，\n再把女王點出來！"
