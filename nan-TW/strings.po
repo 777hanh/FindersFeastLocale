@@ -164,3 +164,8 @@ msgstr "氣球消風扁一片，\n鬥相共來灌寡氣。\n灌氣適量就好�
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "為著女王鬥陣來，\n有條有理好安排。\n囡仔湊齊十二隻，\n才共女王點出來！"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "驚人點心款出來，\n加餵幾份好款待。\n怪物大餐食落腹，\n食甲大隻真厲害！"
