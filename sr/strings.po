@@ -159,3 +159,8 @@ msgstr "ОТКРИЋЕ ЕДУКАТИВНО!\nО, БИЋЕ ТАКО ИМПОЗА
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "Као да се нешто издувало,\nсвима треба ваздуха мало!\nНе препуни нас никако,\nпази, јер пуцамо и те како!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "За краљицу држимо страну!\nНека буде све по плану!\nТуцу деце јој направимо\nи њену позицију изаберимо!"
