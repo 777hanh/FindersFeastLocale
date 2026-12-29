@@ -167,3 +167,8 @@ msgstr "Wir fühlen uns schlapp,\nein wenig Luft täte uns allen gut.\nBitte üb
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "Alles für die Monarchin!\nEine organisierte Situation!\nMache ihre Kinder zu einem Dutzend,\ndann wähle ihren Standort!"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "Ein paar gruselige Snacks!\nBitte fütter sie reichlich!\nSo wird sie groß,\ndank einem monströsen Mittagessen!"
