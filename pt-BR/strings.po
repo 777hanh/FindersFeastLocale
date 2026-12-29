@@ -164,3 +164,8 @@ msgstr "Estamos murchinhos,\nprecisamos de um pouco de ar.\nMas não nos encha d
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "Tudo pela majestade!\nÉ preciso organização!\nFaça uma dúzia de filhotes,\ne escolha sua localização!"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "Uns petiscos assustadores!\nDê a ela de montão!\nÉ assim que ela cresce,\ncom uma monstruosa refeição!"
