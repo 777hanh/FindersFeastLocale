@@ -164,3 +164,8 @@ msgstr "氣球扁扁，無精打采，\n幫忙打氣，打到剛好。\n千萬�
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "一切為了女王忙，\n有條有理來安排。\n孩子湊滿十二隻，\n再把女王點出來！"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "嚇人點心準備好，\n多餵幾份吃個飽。\n怪物大餐吃下肚，\n轉眼身形大不少！"
