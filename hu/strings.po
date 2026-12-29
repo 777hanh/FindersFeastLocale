@@ -169,4 +169,9 @@ msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "Az uralkodóért mindent!\nSzervezett lesz itt minden!\nGyermekeiből legyen egy tucat,\nés mutasd a királynő helyét!"
 
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "Néhány ijesztő rágcsa!\nKérlek adjál neki bőven!\nHiszen nagyra növekszik,\nha eszik a szőrnyű ebédből!"
+
 
