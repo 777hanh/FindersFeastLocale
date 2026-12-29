@@ -164,3 +164,8 @@ msgstr "Као да се нешто издувало,\nсвима треба в�
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "За краљицу држимо страну!\nНека буде све по плану!\nТуцу деце јој направимо\nи њену позицију изаберимо!"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "Ужина у језивом стилу!\nДај јој да једе гомилу!\nМонструозни ручак тај,\nона од њега расте, знај!"
