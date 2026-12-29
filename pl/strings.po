@@ -163,9 +163,9 @@ msgstr "Uszło z nas powietrze,\nPrzyda się nadmuchanie!\nLecz nie dmuchaj zbyt
 #. webber-hint
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
-msgstr "Wszystko dla królowej!\nCzas na porządkowanie!\nNiech ma tuzin dzieci,\nWskaż, gdzie stoi – to zadanie!"
+msgstr "Wszystko dla królowej!\nCzas na porządki!\nZgromadź tuzin jej dzieci,\nPotem wskaż, gdzie stoi!"
 
 #. walter-hint
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
-msgstr "Kilka strasznych przekąsek!\nNiech się naje należycie!\nPo potwornym obiedzie\nUrośnie niesamowicie!"
+msgstr "Kilka strasznych przekąsek!\nNakarm ją nimi obficie!\nPo potwornym obiedzie\nUrośnie niesamowicie!"
