@@ -163,3 +163,8 @@ msgstr "ใจแฟบแฟบ อยากได้ใจฟู\nขอลม
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "งานนี้เพื่อนางพญา\nชักใยจัดแถวอย่าให้พลาด!\nพาลูกสิบสองตัวมา\nแล้วชี้รังใหม่ให้องค์นาถ!"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "มาช่วยกันเสิร์ฟของว่างสยอง\nให้เจ้าตูบสาวกินจนพุงกาง!\nมื้อปีศาจนี้ถ้าเธอได้ลอง\nเดี๋ยวตัวโตคับฟ้าจนบังทาง!"
