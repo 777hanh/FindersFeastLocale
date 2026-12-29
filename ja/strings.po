@@ -164,3 +164,8 @@ msgstr "しぼんでしょんぼり、\nみんな空気がほしいんだ。\n�
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "すべては女王さまのため！\n一糸乱れぬ統率を！\n子どもを1ダースにそろえ、\n女王さまに報告を！"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "コワ〜いおやつを見つけたら、\nあの子に山盛り食べさせて！\nモリモリ大きくなるんだよ、\nモンスター級のランチでね！"
