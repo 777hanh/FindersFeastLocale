@@ -164,3 +164,8 @@ msgstr "Andamos desinflados,\ny a todos nos falta aire al respirar.\nNo nos llen
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "¡Todo es por la monarca!\n¡Qué gran organización!\nQue sus hijos sean doce,\n¡y luego elige su ubicación!"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "¡Bocaditos de terror!\n¡Dale muchos, por favor!\nAsí crece un montón,\n¡con un monstruoso atracón!"
