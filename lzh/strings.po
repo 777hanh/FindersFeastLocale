@@ -159,3 +159,8 @@ msgstr "搜尋令已下！\n首軀足雙手！\n目標凡五件！\n悉數覓勿
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "氣球已癟，\n宜補其氣。\n適量即止，\n過滿則裂！"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "悉為女王，\n行事有章。\n聚子十二，\n乃指其王！"
