@@ -149,3 +149,8 @@ msgstr "KHÁM PHÁ LỜI CHỈ DẪN!\nỒ, RỰC RỠ BIẾT BAO!\nXẾP TỪ �
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "Bọn mình xẹp lép hết hơi,\nCần thêm chút khí, bạn ơi, thổi đầy.\nXin đừng lỡ thổi quá tay,\nKẻo \"bùm\" một tiếng, nổ ngay coi chừng!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "Một lòng vì Đấng Nữ hoàng!\nTrước sau ngăn nắp, gọn gàng chẳng sai!\nGom đàn con đủ mười hai,\nRồi tìm đúng chỗ của ngài, chọn ngay!"
