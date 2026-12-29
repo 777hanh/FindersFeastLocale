@@ -167,4 +167,4 @@ msgstr "Всё для монарха!\nОрганизуй ситуацию!\nС�
 #. walter-hint
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
-msgstr "Пара жутких закусок!\nДля милого мясоеда!\nСтанет она исполином,\nОт ужастного обеда!"
+msgstr "Пара жутких закусок!\nДля милого мясоеда!\nСтанет она исполином,\nОт ужасного обеда!"
