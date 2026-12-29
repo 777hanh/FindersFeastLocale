@@ -164,3 +164,8 @@ msgstr "氣球已癟，\n宜補其氣。\n適量即止，\n過滿則裂！"
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "悉為女王，\n行事有章。\n聚子十二，\n乃指其王！"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "駭人小食，\n多飼勿慳。\n怪饌入腹，\n形巨可觀！"
