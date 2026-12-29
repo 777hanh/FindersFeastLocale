@@ -159,3 +159,13 @@ msgstr "INSTRUCTION DE DÉCOUVERTE!\nOH, ÇA SERA SI GRANDIOSE!\nDE L'ORDRE DU B
 msgctxt "wes-hint"
 msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
 msgstr "Nous sommes dégonflés,\net on pourrait tous prendre de l'air.\nNe nous faites pas déborder,\nSinon on pète! alors, faites attention!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "Tout pour la monarche!\nUne situation organisée!\nFaites qu'elle ait douze enfants,\npuis selectionnez sa localisation!"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "Quelques friandises effrayantes!\nNourrissez-la pleinement!\nC'est comme ça qu'elle devient géante,\nDes casse-croûtes monstrueux!"
