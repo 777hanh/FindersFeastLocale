@@ -164,3 +164,8 @@ msgstr "바람 빠진 풍선들이 납작하네,\n공기 조금 채워 주길 �
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "모든 것은 여왕님을 위해서다!\n차근차근 질서 있게 준비하자!\n아이들을 열두 마리 모은 다음,\n여왕 있는 자릴 찾아 눌러 보자!"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "무시무시한 간식을 챙겨 보자!\n그 애에게 간식 잔뜩 먹여 주자!\n괴물 같은 점심을 다 먹고 나면,\n작던 몸이 몰라보게 커진다네!"
