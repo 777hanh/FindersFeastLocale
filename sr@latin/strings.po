@@ -164,3 +164,8 @@ msgstr "Kao da se nešto izduvalo,\nsvima treba vazduha malo!\nNe prepuni nas ni
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "Za kraljicu držimo stranu!\nNeka bude sve po planu!\nTucu dece joj napravimo\ni njenu poziciju izaberimo!"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "Užina u jezivom stilu!\nDaj joj da jede gomilu!\nMonstruozni ručak taj,\nona od njega raste, znaj!"
