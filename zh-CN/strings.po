@@ -158,3 +158,8 @@ msgstr "一切为了女王陛下！\n井井有条好安排！\n替她凑齐一�
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "几份吓人的零嘴！\n多喂她一些吧！\n吃顿怪物大餐，\n她就会长得好大！"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "有张脸，有几只手，\n肚里齿轮塞得满满。\n记得备好工具，\n不然要折腾好多年！"
