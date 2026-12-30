@@ -169,3 +169,8 @@ msgstr "Wszystko dla królowej!\nCzas na porządki!\nZgromadź tuzin jej dzieci,
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "Kilka strasznych przekąsek!\nNakarm ją nimi obficie!\nPo potwornym obiedzie\nUrośnie niesamowicie!"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "Tarcza i wskazówki,\nw środku trybików bez liku.\nNarzędzia miej pod ręką,\nbo utkniesz przy nim na wieki!"
