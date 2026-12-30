@@ -168,3 +168,8 @@ msgstr "Всё для монарха!\nОрганизуй ситуацию!\nС�
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "Пара жутких закусок!\nДля милого мясоеда!\nСтанет она исполином,\nОт ужасного обеда!"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "Лицо с руками тремя,\nВнутри полно пружин.\nИ инструментами гремя,\nТы справишься за миг один!"
