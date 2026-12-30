@@ -154,3 +154,8 @@ msgstr "Bọn mình xẹp lép hết hơi,\nCần thêm chút khí, bạn ơi, t
 msgctxt "webber-hint"
 msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
 msgstr "Một lòng vì Đấng Nữ hoàng!\nTrước sau ngăn nắp, gọn gàng chẳng sai!\nGom đàn con đủ mười hai,\nRồi tìm đúng chỗ của ngài, chọn ngay!"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "Vài món vặt đáng sợ!\nCho ăn nhiều thật no!\nĂn bữa trưa quái vật,\nLà nàng lớn thật to!"
