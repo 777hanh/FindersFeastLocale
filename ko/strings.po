@@ -174,3 +174,8 @@ msgstr "무시무시한 간식을 챙겨 보자!\n그 애에게 간식 잔뜩 �
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "금시계의 바늘 빙글 돌아가네,\n그 속에는 톱니바퀴 가득하네!\n시계공의 도구 미리 챙겨 두자,\n없으면 몇 년이고 걸리겠다네!"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "마지막 생존자를 찾아 볼 차례!\n우리 모두 거의 끝에 다 왔다네!\n모두에게 잠깐씩만 들러 보자,\n이번 시즌 승리는 우리 거라네!"
