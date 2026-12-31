@@ -169,3 +169,8 @@ msgstr "一切為了女王忙，\n有條有理來安排。\n孩子湊滿十二�
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "嚇人點心準備好，\n多餵幾份吃個飽。\n怪物大餐吃下肚，\n轉眼身形大不少！"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "金錶指針轉圈圈，\n滿滿齒輪藏裡面。\n鐘錶工具先備好，\n免得忙上好幾年！"
