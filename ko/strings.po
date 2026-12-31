@@ -169,3 +169,8 @@ msgstr "모든 것은 여왕님을 위해서다!\n차근차근 질서 있게 준
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "무시무시한 간식을 챙겨 보자!\n그 애에게 간식 잔뜩 먹여 주자!\n괴물 같은 점심을 다 먹고 나면,\n작던 몸이 몰라보게 커진다네!"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "금시계의 바늘 빙글 돌아가네,\n그 속에는 톱니바퀴 가득하네!\n시계공의 도구 미리 챙겨 두자,\n없으면 몇 년이고 걸리겠다네!"
