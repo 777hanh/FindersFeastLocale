@@ -174,3 +174,8 @@ msgstr "Uns petiscos assustadores!\nDê a ela de montão!\nÉ assim que ela cres
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "Uma face com ponteiros,\nde engrenagens abarrotada.\nTraga suas ferramentas,\nou levará anos nessa empreitada!"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "O último sobrevivente!\nFalta pouco pra acabar!\nUma visitinha a todos,\ne a temporada vamos ganhar!"
