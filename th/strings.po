@@ -173,3 +173,8 @@ msgstr "มาช่วยกันเสิร์ฟของว่างสย
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "มีหน้ามีมือ แต่ไม่ใช่คน\nเฟืองเยอะปนกันจนแน่นท้อง!\nหยิบเครื่องมือมาอย่าลืมสักหน\nไม่งั้นได้ซ่อมจนแก่คาห้อง!"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "มาช่วยกันปิดฉากตอนท้าย\nอีกนิดเดียวก็ถึงเส้นชัย!\nแวะทักทุกคนอย่าให้หาย\nฤดูกาลนี้เราคว้าไว้ได้!"
