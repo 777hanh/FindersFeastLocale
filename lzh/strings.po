@@ -169,3 +169,8 @@ msgstr "悉為女王，\n行事有章。\n聚子十二，\n乃指其王！"
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "駭人小食，\n多飼勿慳。\n怪饌入腹，\n形巨可觀！"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "金錶針旋，\n齒輪密填。\n諸器先備，\n免困經年！"
