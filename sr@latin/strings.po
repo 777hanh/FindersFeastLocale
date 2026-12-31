@@ -169,3 +169,8 @@ msgstr "Za kraljicu držimo stranu!\nNeka bude sve po planu!\nTucu dece joj napr
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "Užina u jezivom stilu!\nDaj joj da jede gomilu!\nMonstruozni ručak taj,\nona od njega raste, znaj!"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "Lice s kazaljkama nekim,\nprepuno zupčanicima teškim!\nVažno je alat dobiti,\nil ćeš se godinama mučiti!"
