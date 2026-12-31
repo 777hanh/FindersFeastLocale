@@ -173,4 +173,4 @@ msgstr "Ужина у језивом стилу!\nДај јој да једе г
 #. wanda-hint
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
-msgstr "Лице с казаљкама неким,\nпрепуно зупчаницима тешким!\nВажно је алат добити,\nил ћеш се годинама мучити!"
+msgstr "Лице с казаљкама неким,\nиспуњено зупчаницима тешким!\nВажно је алат добити,\nил ћеш се годинама мучити!"

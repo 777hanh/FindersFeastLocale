@@ -173,4 +173,4 @@ msgstr "Užina u jezivom stilu!\nDaj joj da jede gomilu!\nMonstruozni ručak taj
 #. wanda-hint
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
-msgstr "Lice s kazaljkama nekim,\nprepuno zupčanicima teškim!\nVažno je alat dobiti,\nil ćeš se godinama mučiti!"
+msgstr "Lice s kazaljkama nekim,\nispunjeno zupčanicima teškim!\nVažno je alat dobiti,\nil ćeš se godinama mučiti!"
