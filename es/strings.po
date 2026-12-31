@@ -169,3 +169,13 @@ msgstr "¡Todo es por la monarca!\n¡Qué gran organización!\nQue sus hijos sea
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "¡Bocaditos de terror!\n¡Dale muchos, por favor!\nAsí crece un montón,\n¡con un monstruoso atracón!"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "Una cara con sus manos,\nde engranajes atestada.\nTen listas tus herramientas,\n¡o en años no harás nada!"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "¡Un último superviviente!\n¡Ya casi hemos terminado!\nVisita rápido a toda la gente,\n¡y la temporada habrás ganado!"
