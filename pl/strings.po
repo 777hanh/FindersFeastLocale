@@ -174,3 +174,8 @@ msgstr "Kilka strasznych przekąsek!\nNakarm ją nimi obficie!\nPo potwornym obi
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "Tarcza i wskazówki,\nw środku trybików bez liku.\nNarzędzia miej pod ręką,\nbo utkniesz przy nim na wieki!"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "Ostatni z ocalałych!\nJuż bliski finał wyprawy!\nOdwiedź wszystkich po drodze,\na sezon będzie wygrany!"
