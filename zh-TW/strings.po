@@ -174,3 +174,8 @@ msgstr "嚇人點心準備好，\n多餵幾份吃個飽。\n怪物大餐吃下�
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "金錶指針轉圈圈，\n滿滿齒輪藏裡面。\n鐘錶工具先備好，\n免得忙上好幾年！"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "最後一位冒險夥伴，\n只差一步，就能過關。\n每位朋友，都去看看，\n整季任務，全部做完！"

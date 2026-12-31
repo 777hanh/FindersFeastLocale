@@ -174,3 +174,8 @@ msgstr "驚人點心款出來，\n加餵幾份好款待。\n怪物大餐食落�
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "金錶指針咧轉動，\n內面齒輪塞滿滿。\n鐘錶家私著款好，\n無就幾年猶未完！"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "上尾一位，冒險好伴，\n閣差一步，就會過關。\n逐个朋友，攏去看覓，\n這季任務，攏總做完！"
