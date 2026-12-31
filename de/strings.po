@@ -172,3 +172,9 @@ msgstr "Alles für die Monarchin!\nEine organisierte Situation!\nMache ihre Kind
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "Ein paar gruselige Snacks!\nBitte fütter sie reichlich!\nSo wird sie groß,\ndank einem monströsen Mittagessen!"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "Ein Blatt mit einigen Zeigern,\nund vollgestopft mit Zahnrädern.\nStelle sicher, dass du Werkzeug hast,\noder du wirst für Jahre beschäftigt sein!"
+# I didn't translate literally to prevent the clock riddle being lost in translation
