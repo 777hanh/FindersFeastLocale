@@ -163,3 +163,8 @@ msgstr "几份吓人的零嘴！\n多喂她一些吧！\n吃顿怪物大餐，\n
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "有张脸，有几只手，\n肚里齿轮塞得满满。\n记得备好工具，\n不然要折腾好多年！"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "最后一位冒险家！\n眼看就要大功告成！\n挨个去串个门，\n这个节日季就稳赢！"

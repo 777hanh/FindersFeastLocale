@@ -165,3 +165,8 @@ msgstr "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nf
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"

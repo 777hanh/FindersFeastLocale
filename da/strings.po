@@ -133,3 +133,43 @@ msgstr "Tror du at du kan finde mig?\nGevir, og øje kun et!\nJeg har gemt mig r
 msgctxt "wolfgang-hint"
 msgid "A missing routine,\nthat I can't live without.\nFind bell, ball and weights,\nand I'll be about!"
 msgstr "En manglende rutine\nSom jeg ikke kan leve uden!\nFind min bold og to vægte,\nEllers får du en på tuden!"
+
+#. willow-hint
+msgctxt "willow-hint"
+msgid "More tame than the norm.\nStanding sticks in the ground.\nMy device can make brighter,\nwith a click, flicking sound!"
+msgstr "Mere tamme end normalt.\nI jorden pinde står.\nMit værktøj kan belyse,\nNår jeg på den slår!"
+
+#. woodie-hint
+msgctxt "woodie-hint"
+msgid "The wildest of chases!\nI'll move all around!\nSpent after six findings,\nI'll set on the ground."
+msgstr "Den vildeste jagt!\nLøber til jeg drypper med sved!\nFind mig seks gange,\nSå sætter jeg mig ned!"
+
+#. wendy-hint
+msgctxt "wendy-hint"
+msgid "Don't bury that hatchet!\nFind a few for this mission.\nClear out a brown copse,\nfor this one apparition."
+msgstr "Begrav ikke stridsøksen!\nFind et par stykker til denne opgave,\nRyd en brun lund,\nFor denne ene gengangers gave!"
+
+#. wx-hint
+msgctxt "wx-hint"
+msgid "INSTRUCTIONAL DISCOVERY!\nOH, IT WILL BE SO GRAND!\nORDER BOTTOM TO TOP END,\nWITH INTERCHANGEABLE HANDS!"
+msgstr "LÆRERIG OPDAGELSE!\nÅH, DET BLIVER SÅ GODT!\nSAMMENSÆT FRA TOP TIL BUND,\nMED UDSKIFTELIGE HÆNDER!"
+
+#. wes-hint
+msgctxt "wes-hint"
+msgid "Feeling deflated,\nand we could all use some air.\nPlease don't overfill us,\nlest we pop! So, beware!"
+msgstr "Vi føler so lidt flade,\nVi kunne bruge en opper!\nOverfyld os ikke -\nPas på vi ikke popper!"
+
+#. webber-hint
+msgctxt "webber-hint"
+msgid "It's all for the monarch!\nAn organized situation!\nMake her children a dozen,\nthen select her location!"
+msgstr "På dronningens befaling,\nVi arbejder organiseret!nSkaf tolv af hendes børn,\nOg fortæl at du har gjort som dikteret"
+
+#. walter-hint
+msgctxt "walter-hint"
+msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
+msgstr "Nogle skræmmende godbidder!\nGiv hende en masse!\nSådan bliver hun stor og stærk,\nFra en monster-lækker frokost!"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "En skive med hænder,\nOg proppet med mekanik.\nHusk dit værktøj;\nGå ik' i panik!"

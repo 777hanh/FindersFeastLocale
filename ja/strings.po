@@ -169,3 +169,8 @@ msgstr "すべては女王さまのため！\n一糸乱れぬ統率を！\n子�
 msgctxt "walter-hint"
 msgid "A few scary snacks!\nPlease feed her a bunch!\nIt's how she gets big,\nfrom a monstrous lunch!"
 msgstr "コワ〜いおやつを見つけたら、\nあの子に山盛り食べさせて！\nモリモリ大きくなるんだよ、\nモンスター級のランチでね！"
+
+#. wanda-hint
+msgctxt "wanda-hint"
+msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
+msgstr "お顔に針がチクタクと、\n中は歯車ぎっしりだ。\n道具をきっちり用意して、\nないと年中かかりっきり！"
