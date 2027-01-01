@@ -164,3 +164,8 @@ msgstr "Vài món vặt đáng sợ!\nCho ăn nhiều thật no!\nĂn bữa trư
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "Một khuôn mặt, mấy bàn tay,\nBánh răng nhét kín, chất đầy bên trong.\nĐồ nghề nhớ sắm cho xong,\nKẻo ngồi cặm cụi dài dòng nhiều năm!"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "Còn một người nữa!\nSắp xong hết rồi!\nGhé thăm tất cả,\nThắng mùa lễ thôi!"
