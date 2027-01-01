@@ -174,3 +174,8 @@ msgstr "コワ〜いおやつを見つけたら、\nあの子に山盛り食べ�
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "お顔に針がチクタクと、\n中は歯車ぎっしりだ。\n道具をきっちり用意して、\nないと年中かかりっきり！"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\nWe're almost all done!\nA quick visit to all,\nAnd the season is won!"
+msgstr "いよいよ最後のサバイバー！\nもうほとんど終わりだよ！\nみんなにさっとあいさつすれば、\n今シーズンは完全制覇！"
